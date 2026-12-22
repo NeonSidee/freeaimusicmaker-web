@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Inte på mobiler än. Använd en dator med Chrome eller Edge.",
   "Kräver en nyare Chrome eller Edge på en dator.",
   "Villkor",
+  "Den första nedladdningen avbröts. Kontrollera din anslutning och tryck på ”Skapa min låt” igen. Färdiga delar sparas.",
+  "Det finns inte tillräckligt med plats för engångsnedladdningen. Om det här är ett privat fönster (inkognito), öppna sidan i ett vanligt fönster. Annars frigör lite utrymme på enheten och tryck sedan på ”Skapa min låt” igen.",
+  "Grafikkortet slutade svara, så webbläsaren har stängt av det för den här webbplatsen. Stäng webbläsaren helt (alla fönster) och öppna den igen.",
+  "Datorn fick slut på minne för den här låten. Välj en kortare längd, stäng andra flikar och spel och försök igen.",
+  "Webbläsaren kunde inte förbereda sig för att göra låtar. Använd Chrome eller Edge på en dator med grafikacceleration påslagen.",
+  "Den här datorn är för långsam för att göra låtar här: en låt skulle ta flera timmar. En dator med ett nyare grafikkort fungerar.",
+  "Öppna sidan i Chrome eller Edge på en dator.",
+  "Telefonens webbläsare kan inte göra låtar än. Uppdatera den eller öppna sidan på en dator.",
+  "På den här datorn tar en låt ett bra tag. Håll den här sidan öppen.",
+  "Den här enheten kan inte göra låtar",
+  "Det går inte att göra låtar på den här enheten",
+  "Den här webbläsaren kan inte göra låtar än",
+  "Det går inte att göra låtar i den här webbläsaren än",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Den här texten behöver mer än $1, så vissa rader kan hoppas över. Kortare texter fungerar bäst.",
   "Musik-AI:n är sparad på den här enheten, så låtar startar snabbt. Ta bort den för att frigöra utrymme; den laddas ner igen nästa gång.",
   "En del av musik-AI:n är sparad på den här enheten. Nedladdningen fortsätter därifrån. Ta bort den för att frigöra utrymme.",
+  "Något gick fel när låten gjordes: $1",
 ];

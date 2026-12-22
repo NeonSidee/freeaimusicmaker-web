@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Nog niet op telefoons. Gebruik een computer met Chrome of Edge.",
   "Werkt met een nieuwere Chrome of Edge op een computer.",
   "Voorwaarden",
+  "De eerste download werd onderbroken. Controleer je verbinding en druk opnieuw op ‘Maak mijn nummer’. Wat al klaar is, blijft bewaard.",
+  "Er is niet genoeg ruimte voor de eenmalige download. Is dit een privévenster (incognito)? Open deze pagina dan in een gewoon venster. Zo niet, maak dan wat ruimte vrij op dit apparaat en druk opnieuw op ‘Maak mijn nummer’.",
+  "De videokaart reageerde niet meer, dus de browser heeft hem voor deze site uitgezet. Sluit de browser helemaal af (alle vensters) en open hem opnieuw.",
+  "Je computer had te weinig geheugen voor dit nummer. Kies een kortere lengte, sluit andere tabbladen en games en probeer het opnieuw.",
+  "Deze browser kon zich niet voorbereiden om nummers te maken. Gebruik Chrome of Edge op een computer, met grafische versnelling aan.",
+  "Deze computer is te traag om hier nummers te maken: één nummer zou uren duren. Een computer met een nieuwere videokaart werkt wel.",
+  "Open deze pagina in Chrome of Edge op een computer.",
+  "De browser van deze telefoon kan nog geen nummers maken. Werk hem bij of open deze pagina op een computer.",
+  "Op deze computer duurt een nummer een flinke tijd. Houd deze pagina open.",
+  "Dit apparaat kan geen nummers maken",
+  "Nummers maken kan niet op dit apparaat",
+  "Deze browser kan nog geen nummers maken",
+  "Nummers maken kan nog niet in deze browser",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Deze tekst heeft meer dan $1 nodig, dus sommige regels kunnen worden overgeslagen. Kortere teksten werken het best.",
   "De muziek-AI staat op dit apparaat, dus nummers starten snel. Verwijder hem om ruimte vrij te maken; de volgende keer wordt hij opnieuw gedownload.",
   "Een deel van de muziek-AI staat op dit apparaat. De download gaat daar verder. Verwijder hem om ruimte vrij te maken.",
+  "Er ging iets mis bij het maken van het nummer: $1",
 ];

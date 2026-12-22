@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Belum tersedia di ponsel. Gunakan komputer dengan Chrome atau Edge.",
   "Perlu Chrome atau Edge versi lebih baru di komputer.",
   "Ketentuan",
+  "Unduhan awal terputus. Periksa koneksimu lalu tekan “Buat laguku” lagi. Bagian yang sudah selesai tetap tersimpan.",
+  "Ruang untuk unduhan sekali saja tidak cukup. Jika ini jendela pribadi (incognito), buka halaman ini di jendela biasa. Jika bukan, kosongkan sebagian ruang di perangkat ini, lalu tekan “Buat laguku” lagi.",
+  "Kartu grafis berhenti merespons, jadi browser mematikannya untuk situs ini. Tutup browser sepenuhnya (semua jendela), lalu buka lagi.",
+  "Memori komputermu habis untuk lagu ini. Pilih durasi yang lebih pendek, tutup tab dan game lain, lalu coba lagi.",
+  "Browser ini gagal bersiap untuk membuat lagu. Gunakan Chrome atau Edge di komputer, dengan akselerasi grafis aktif.",
+  "Komputer ini terlalu lambat untuk membuat lagu di sini: satu lagu bisa makan waktu berjam-jam. Komputer dengan kartu grafis lebih baru akan bisa.",
+  "Buka halaman ini di Chrome atau Edge di komputer.",
+  "Browser ponsel ini belum bisa membuat lagu. Perbarui, atau buka halaman ini di komputer.",
+  "Di komputer ini satu lagu butuh waktu cukup lama. Biarkan halaman ini terbuka.",
+  "Perangkat ini tidak bisa membuat lagu",
+  "Tidak bisa membuat lagu di perangkat ini",
+  "Browser ini belum bisa membuat lagu",
+  "Belum bisa membuat lagu di browser ini",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Lirik ini butuh lebih dari $1, jadi beberapa baris mungkin terlewat. Lirik yang lebih pendek paling bagus.",
   "AI musik tersimpan di perangkat ini, jadi lagu cepat dimulai. Hapus untuk mengosongkan ruang; nanti akan diunduh lagi.",
   "Sebagian AI musik tersimpan di perangkat ini. Unduhan berlanjut dari situ. Hapus untuk mengosongkan ruang.",
+  "Ada yang salah saat membuat lagu: $1",
 ];

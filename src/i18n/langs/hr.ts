@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Još ne na mobitelima. Koristite računalo s Chromeom ili Edgeom.",
   "Treba noviji Chrome ili Edge na računalu.",
   "Uvjeti",
+  "Početno preuzimanje je prekinuto. Provjerite vezu i ponovno pritisnite „Napravi moju pjesmu”. Dovršeni dijelovi se čuvaju.",
+  "Nema dovoljno mjesta za jednokratno preuzimanje. Ako je to privatni (anonimni) prozor, otvorite stranicu u običnom prozoru. U suprotnom oslobodite prostor na ovom uređaju pa ponovno pritisnite „Napravi moju pjesmu”.",
+  "Grafička kartica prestala je odgovarati pa ju je preglednik isključio za ovu web-stranicu. Potpuno zatvorite preglednik (sve prozore) i ponovno ga otvorite.",
+  "Računalu je ponestalo memorije za ovu pjesmu. Odaberite kraće trajanje, zatvorite druge kartice i igre pa pokušajte ponovno.",
+  "Ovaj preglednik nije se uspio pripremiti za izradu pjesama. Koristite Chrome ili Edge na računalu, s uključenim grafičkim ubrzanjem.",
+  "Ovo je računalo presporo za izradu pjesama ovdje: jedna pjesma trajala bi satima. Na računalu s novijom grafičkom karticom radit će.",
+  "Otvorite stranicu u pregledniku Chrome ili Edge na računalu.",
+  "Preglednik ovog mobitela još ne može izrađivati pjesme. Ažurirajte ga ili otvorite stranicu na računalu.",
+  "Na ovom računalu pjesma traje dosta dugo. Ostavite ovu stranicu otvorenom.",
+  "Ovaj uređaj ne može izrađivati pjesme",
+  "Na ovom uređaju nije moguće izrađivati pjesme",
+  "Ovaj preglednik još ne može izrađivati pjesme",
+  "U ovom pregledniku još nije moguće izrađivati pjesme",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Ovom tekstu treba više od $1, pa se neki stihovi mogu preskočiti. Kraći tekstovi rade najbolje.",
   "Glazbeni AI spremljen je na ovom uređaju, pa pjesme brzo počinju. Izbrišite ga da oslobodite prostor; sljedeći put ponovno će se preuzeti.",
   "Dio glazbenog AI-ja spremljen je na ovom uređaju. Preuzimanje se nastavlja odatle. Izbrišite ga da oslobodite prostor.",
+  "Nešto je pošlo po zlu tijekom izrade pjesme: $1",
 ];

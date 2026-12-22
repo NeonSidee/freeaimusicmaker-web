@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Non ancora sui telefoni. Usa un computer con Chrome o Edge.",
   "Serve un Chrome o Edge più recente su un computer.",
   "Termini",
+  "Il download iniziale si è interrotto. Controlla la connessione e premi di nuovo “Crea la mia canzone”. Le parti completate restano salvate.",
+  "Non c'è abbastanza spazio per il download una tantum. Se è una finestra privata (in incognito), apri questa pagina in una finestra normale. Altrimenti libera un po' di spazio su questo dispositivo, poi premi di nuovo “Crea la mia canzone”.",
+  "La scheda grafica ha smesso di rispondere, quindi il browser l'ha disattivata per questo sito. Chiudi del tutto il browser (tutte le finestre), poi riaprilo.",
+  "Il computer ha esaurito la memoria per questa canzone. Scegli una durata più breve, chiudi altre schede e giochi e riprova.",
+  "Questo browser non è riuscito a prepararsi per creare canzoni. Usa Chrome o Edge su un computer, con l'accelerazione grafica attiva.",
+  "Questo computer è troppo lento per creare canzoni qui: una canzone richiederebbe ore. Funzionerà su un computer con una scheda grafica più recente.",
+  "Apri questa pagina in Chrome o Edge su un computer.",
+  "Il browser di questo telefono non può ancora creare canzoni. Aggiornalo o apri questa pagina su un computer.",
+  "Su questo computer una canzone richiede un bel po' di tempo. Tieni aperta questa pagina.",
+  "Questo dispositivo non può creare canzoni",
+  "Impossibile creare canzoni su questo dispositivo",
+  "Questo browser non può ancora creare canzoni",
+  "Per ora non si possono creare canzoni in questo browser",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Questo testo richiede più di $1, quindi alcuni versi potrebbero essere saltati. I testi più brevi funzionano meglio.",
   "L'IA musicale è salvata su questo dispositivo, quindi le canzoni partono subito. Eliminala per liberare spazio; verrà riscaricata la prossima volta.",
   "Parte dell'IA musicale è salvata su questo dispositivo. Il download riprenderà da lì. Eliminala per liberare spazio.",
+  "Qualcosa è andato storto durante la creazione della canzone: $1",
 ];

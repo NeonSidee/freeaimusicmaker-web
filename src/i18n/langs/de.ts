@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Noch nicht auf Handys. Nutze einen Computer mit Chrome oder Edge.",
   "Braucht ein neueres Chrome oder Edge auf einem Computer.",
   "Bedingungen",
+  "Der erste Download wurde unterbrochen. Prüf deine Verbindung und klick noch mal auf „Meinen Song erstellen“. Fertige Teile bleiben erhalten.",
+  "Für den einmaligen Download ist nicht genug Platz. Wenn das ein privates Fenster (Inkognito) ist, öffne die Seite in einem normalen Fenster. Sonst schaff etwas Platz auf diesem Gerät und klick dann noch mal auf „Meinen Song erstellen“.",
+  "Die Grafikkarte hat nicht mehr reagiert, deshalb hat der Browser sie für diese Website abgeschaltet. Schließ den Browser ganz (alle Fenster) und öffne ihn wieder.",
+  "Deinem Computer ging bei diesem Song der Speicher aus. Wähl eine kürzere Länge, schließ andere Tabs und Spiele und versuch es noch mal.",
+  "Dieser Browser konnte sich nicht vorbereiten. Nutz Chrome oder Edge auf einem Computer mit eingeschalteter Grafikbeschleunigung.",
+  "Dieser Computer ist zu langsam, um hier Songs zu erstellen: Ein Song würde Stunden dauern. Ein Computer mit neuerer Grafikkarte funktioniert.",
+  "Öffne die Seite in Chrome oder Edge auf einem Computer.",
+  "Der Browser dieses Handys kann noch keine Songs erstellen. Aktualisier ihn oder öffne die Seite auf einem Computer.",
+  "Auf diesem Computer dauert ein Song eine ganze Weile. Lass diese Seite offen.",
+  "Dieses Gerät kann keine Songs erstellen",
+  "Keine Songs auf diesem Gerät möglich",
+  "Dieser Browser kann noch keine Songs erstellen",
+  "Noch keine Songs in diesem Browser möglich",
 ];
 
 export const patterns: string[] = [
@@ -199,5 +212,6 @@ export const patterns: string[] = [
   "Textverarbeitung wird vorbereitet: $1 %",
   "Dieser Text braucht mehr als $1, daher können Zeilen ausgelassen werden. Kürzere Texte funktionieren am besten.",
   "Die Musik-KI ist auf diesem Gerät gespeichert, daher starten Songs schnell. Lösch sie, um Platz zu schaffen; beim nächsten Mal wird sie neu geladen.",
-  "Ein Teil der Musik-KI ist auf diesem Gerät gespeichert. Der Download macht dort weiter. Lösch sie, um Platz zu schaffen."
+  "Ein Teil der Musik-KI ist auf diesem Gerät gespeichert. Der Download macht dort weiter. Lösch sie, um Platz zu schaffen.",
+  "Beim Erstellen des Songs ist etwas schiefgegangen: $1",
 ];

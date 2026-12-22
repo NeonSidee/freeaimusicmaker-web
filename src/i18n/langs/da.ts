@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Ikke på telefoner endnu. Brug en computer med Chrome eller Edge.",
   "Kræver en nyere Chrome eller Edge på en computer.",
   "Vilkår",
+  "Den første download blev afbrudt. Tjek din forbindelse, og tryk på „Lav min sang“ igen. Færdige dele bliver gemt.",
+  "Der er ikke plads nok til engangsdownloaden. Hvis det er et privat vindue (inkognito), så åbn siden i et almindeligt vindue. Ellers skal du frigøre plads på enheden og trykke på „Lav min sang“ igen.",
+  "Grafikkortet holdt op med at svare, så browseren har slået det fra for dette websted. Luk browseren helt (alle vinduer), og åbn den igen.",
+  "Computeren løb tør for hukommelse til denne sang. Vælg en kortere længde, luk andre faner og spil, og prøv igen.",
+  "Browseren kunne ikke gøre klar til at lave sange. Brug Chrome eller Edge på en computer med grafikacceleration slået til.",
+  "Denne computer er for langsom til at lave sange her: en sang ville tage flere timer. En computer med et nyere grafikkort vil virke.",
+  "Åbn siden i Chrome eller Edge på en computer.",
+  "Telefonens browser kan ikke lave sange endnu. Opdater den, eller åbn siden på en computer.",
+  "På denne computer tager en sang et godt stykke tid. Hold siden åben.",
+  "Denne enhed kan ikke lave sange",
+  "Kan ikke lave sange på denne enhed",
+  "Denne browser kan ikke lave sange endnu",
+  "Kan ikke lave sange i denne browser endnu",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Denne tekst kræver mere end $1, så nogle linjer kan blive sprunget over. Kortere tekster virker bedst.",
   "Musik-AI'en er gemt på denne enhed, så sange starter hurtigt. Slet den for at frigøre plads; den downloades igen næste gang.",
   "En del af musik-AI'en er gemt på denne enhed. Downloaden fortsætter derfra. Slet den for at frigøre plads.",
+  "Noget gik galt, mens sangen blev lavet: $1",
 ];

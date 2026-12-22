@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Încă nu pe telefoane. Folosește un computer cu Chrome sau Edge.",
   "Are nevoie de un Chrome sau Edge mai nou pe un computer.",
   "Termeni",
+  "Descărcarea inițială a fost întreruptă. Verifică conexiunea și apasă din nou „Creează melodia”. Părțile terminate rămân salvate.",
+  "Nu este destul loc pentru descărcarea unică. Dacă este o fereastră privată (incognito), deschide pagina într-o fereastră normală. Dacă nu, eliberează puțin spațiu pe acest dispozitiv, apoi apasă din nou „Creează melodia”.",
+  "Placa video nu a mai răspuns, așa că browserul a dezactivat-o pentru acest site. Închide complet browserul (toate ferestrele), apoi deschide-l din nou.",
+  "Computerul a rămas fără memorie pentru această melodie. Alege o durată mai scurtă, închide alte file și jocuri, apoi încearcă din nou.",
+  "Acest browser nu s-a putut pregăti pentru a face melodii. Folosește Chrome sau Edge pe un computer, cu accelerarea grafică activată.",
+  "Acest computer este prea lent pentru a face melodii aici: o melodie ar dura ore întregi. Pe un computer cu o placă video mai nouă va merge.",
+  "Deschide pagina în Chrome sau Edge pe un computer.",
+  "Browserul acestui telefon nu poate face încă melodii. Actualizează-l sau deschide pagina pe un computer.",
+  "Pe acest computer, o melodie durează destul de mult. Ține pagina deschisă.",
+  "Acest dispozitiv nu poate face melodii",
+  "Nu se pot face melodii pe acest dispozitiv",
+  "Acest browser nu poate face încă melodii",
+  "Încă nu se pot face melodii în acest browser",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Aceste versuri au nevoie de mai mult de $1, așa că unele versuri pot fi sărite. Versurile mai scurte merg cel mai bine.",
   "AI-ul muzical este salvat pe acest dispozitiv, așa că melodiile pornesc repede. Șterge-l ca să eliberezi spațiu; se descarcă din nou data viitoare.",
   "O parte din AI-ul muzical este salvată pe acest dispozitiv. Descărcarea continuă de acolo. Șterge-l ca să eliberezi spațiu.",
+  "Ceva nu a mers bine în timp ce se făcea melodia: $1",
 ];

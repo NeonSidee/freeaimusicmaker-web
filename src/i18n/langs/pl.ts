@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Jeszcze nie na telefonach. Użyj komputera z Chrome lub Edge.",
   "Wymaga nowszej wersji Chrome lub Edge na komputerze.",
   "Warunki",
+  "Pobieranie początkowe zostało przerwane. Sprawdź połączenie i ponownie naciśnij „Stwórz moją piosenkę”. Ukończone części zostają.",
+  "Brakuje miejsca na jednorazowe pobranie. Jeśli to okno prywatne (incognito), otwórz tę stronę w zwykłym oknie. Jeśli nie, zwolnij trochę miejsca na tym urządzeniu i ponownie naciśnij „Stwórz moją piosenkę”.",
+  "Karta graficzna przestała odpowiadać, więc przeglądarka wyłączyła ją dla tej witryny. Zamknij całkowicie przeglądarkę (wszystkie okna) i otwórz ją ponownie.",
+  "Komputerowi zabrakło pamięci na tę piosenkę. Wybierz krótszą długość, zamknij inne karty i gry i spróbuj ponownie.",
+  "Ta przeglądarka nie zdołała się przygotować do tworzenia piosenek. Użyj Chrome lub Edge na komputerze, z włączoną akceleracją grafiki.",
+  "Ten komputer jest za wolny, żeby tworzyć tu piosenki: jedna piosenka zajęłaby godziny. Zadziała na komputerze z nowszą kartą graficzną.",
+  "Otwórz tę stronę w Chrome lub Edge na komputerze.",
+  "Przeglądarka tego telefonu nie potrafi jeszcze tworzyć piosenek. Zaktualizuj ją albo otwórz stronę na komputerze.",
+  "Na tym komputerze piosenka powstaje dość długo. Nie zamykaj tej strony.",
+  "To urządzenie nie może tworzyć piosenek",
+  "Na tym urządzeniu nie można tworzyć piosenek",
+  "Ta przeglądarka nie może jeszcze tworzyć piosenek",
+  "W tej przeglądarce nie można jeszcze tworzyć piosenek",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Ten tekst wymaga więcej niż $1, więc niektóre wersy mogą zostać pominięte. Krótsze teksty działają najlepiej.",
   "Muzyczne AI jest zapisane na tym urządzeniu, więc piosenki startują szybko. Usuń je, aby zwolnić miejsce; następnym razem pobierze się ponownie.",
   "Część muzycznego AI jest zapisana na tym urządzeniu. Pobieranie będzie kontynuowane od tego miejsca. Usuń, aby zwolnić miejsce.",
+  "Coś poszło nie tak podczas tworzenia piosenki: $1",
 ];

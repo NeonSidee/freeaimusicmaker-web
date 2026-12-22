@@ -184,6 +184,19 @@ export const EN: string[] = [
   "Not on phones yet. Use a computer with Chrome or Edge.",
   "Needs a newer Chrome or Edge on a computer.",
   "Terms",
+  "The setup download was interrupted. Check your connection and press Make my song again. Finished parts are kept.",
+  "There isn't enough room for the one-time download. If this is a private (incognito) window, open this page in a normal window. Otherwise free up some space on this device, then press Make my song again.",
+  "The graphics card stopped responding, so the browser turned it off for this site. Close the browser completely (every window), then open it again.",
+  "Your computer ran out of room for this song. Pick a shorter length, close other tabs and games, then try again.",
+  "This browser couldn't get ready to make songs. Use Chrome or Edge on a computer, with graphics acceleration turned on.",
+  "This computer is too slow to make songs here: a song would take hours. A computer with a newer graphics card will work.",
+  "Open this page in Chrome or Edge on a computer.",
+  "This phone's browser can't make songs yet. Update it, or open this page on a computer.",
+  "On this computer a song takes a while. Keep this page open.",
+  "This device can't make songs",
+  "Can't make songs on this device",
+  "This browser can't make songs yet",
+  "Can't make songs in this browser yet",
 ];
 
 /** Text with numbers in it, matched in this order. */
@@ -203,4 +216,5 @@ export const EN_PATTERNS: RegExp[] = [
   /^These words need more than (.+), so some lines may get skipped\. Shorter lyrics work best\.$/,
   /^The music AI is saved on this (phone|computer), so songs start quickly\. Delete it to free the space; it downloads again next time\.$/,
   /^Part of the music AI is saved on this (phone|computer)\. The download carries on from there\. Delete it to free the space\.$/,
+  /^Something went wrong while making the song: (.+)$/,
 ];

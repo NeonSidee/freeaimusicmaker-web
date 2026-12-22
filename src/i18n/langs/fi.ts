@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Ei vielä puhelimilla. Käytä tietokonetta, jossa on Chrome tai Edge.",
   "Vaatii tietokoneella uudemman Chromen tai Edgen.",
   "Käyttöehdot",
+  "Ensimmäinen lataus keskeytyi. Tarkista yhteytesi ja paina ”Tee kappaleeni” uudelleen. Valmiit osat säilyvät.",
+  "Kertaluonteiselle lataukselle ei ole tarpeeksi tilaa. Jos tämä on yksityinen ikkuna (incognito), avaa sivu tavallisessa ikkunassa. Muussa tapauksessa vapauta laitteesta tilaa ja paina sitten ”Tee kappaleeni” uudelleen.",
+  "Näytönohjain lakkasi vastaamasta, joten selain poisti sen käytöstä tällä sivustolla. Sulje selain kokonaan (kaikki ikkunat) ja avaa se uudelleen.",
+  "Tietokoneen muisti loppui tätä kappaletta tehdessä. Valitse lyhyempi pituus, sulje muut välilehdet ja pelit ja yritä uudelleen.",
+  "Selain ei saanut valmisteltua kappaleiden tekemistä. Käytä tietokoneella Chromea tai Edgeä niin, että grafiikkakiihdytys on päällä.",
+  "Tämä tietokone on liian hidas kappaleiden tekemiseen täällä: yksi kappale veisi tunteja. Tietokone, jossa on uudempi näytönohjain, toimii.",
+  "Avaa sivu tietokoneella Chromessa tai Edgessä.",
+  "Puhelimen selain ei vielä osaa tehdä kappaleita. Päivitä se tai avaa sivu tietokoneella.",
+  "Tällä tietokoneella kappale kestää melko kauan. Pidä tämä sivu auki.",
+  "Tämä laite ei voi tehdä kappaleita",
+  "Tällä laitteella ei voi tehdä kappaleita",
+  "Tämä selain ei vielä voi tehdä kappaleita",
+  "Tällä selaimella ei vielä voi tehdä kappaleita",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Nämä sanat vaativat yli $1, joten jotkin rivit voivat jäädä pois. Lyhyemmät sanoitukset toimivat parhaiten.",
   "Musiikkitekoäly on tallennettu tähän laitteeseen, joten kappaleet alkavat nopeasti. Poista se vapauttaaksesi tilaa; se ladataan uudelleen seuraavalla kerralla.",
   "Osa musiikkitekoälystä on tallennettu tähän laitteeseen. Lataus jatkuu siitä. Poista se vapauttaaksesi tilaa.",
+  "Jokin meni vikaan kappaletta tehdessä: $1",
 ];

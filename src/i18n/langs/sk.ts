@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Zatiaľ nie na telefónoch. Použite počítač s Chrome alebo Edge.",
   "Potrebuje novší Chrome alebo Edge na počítači.",
   "Podmienky",
+  "Úvodné sťahovanie sa prerušilo. Skontrolujte pripojenie a znova stlačte „Vytvoriť pieseň“. Dokončené časti zostanú.",
+  "Na jednorazové stiahnutie nie je dosť miesta. Ak je to súkromné okno (inkognito), otvorte stránku v bežnom okne. Inak uvoľnite miesto v tomto zariadení a znova stlačte „Vytvoriť pieseň“.",
+  "Grafická karta prestala odpovedať, a tak ju prehliadač pre tento web vypol. Úplne zatvorte prehliadač (všetky okná) a znova ho otvorte.",
+  "Počítaču došla pamäť na túto pieseň. Zvoľte kratšiu dĺžku, zatvorte ostatné karty a hry a skúste to znova.",
+  "Tento prehliadač sa nedokázal pripraviť na vytváranie piesní. Použite Chrome alebo Edge na počítači so zapnutou grafickou akceleráciou.",
+  "Tento počítač je na vytváranie piesní príliš pomalý: jedna pieseň by trvala hodiny. Počítač s novšou grafickou kartou bude fungovať.",
+  "Otvorte stránku v prehliadači Chrome alebo Edge na počítači.",
+  "Prehliadač tohto telefónu zatiaľ piesne vytvárať nevie. Aktualizujte ho alebo otvorte stránku na počítači.",
+  "Na tomto počítači trvá pieseň dlhší čas. Nechajte túto stránku otvorenú.",
+  "Toto zariadenie nevie vytvárať piesne",
+  "Na tomto zariadení sa piesne vytvárať nedajú",
+  "Tento prehliadač zatiaľ piesne vytvárať nevie",
+  "V tomto prehliadači sa piesne zatiaľ vytvárať nedajú",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Tento text potrebuje viac ako $1, takže niektoré riadky môžu byť vynechané. Najlepšie fungujú kratšie texty.",
   "Hudobná AI je uložená na tomto zariadení, takže piesne začínajú rýchlo. Vymažte ju na uvoľnenie miesta; nabudúce sa stiahne znova.",
   "Časť hudobnej AI je uložená na tomto zariadení. Sťahovanie odtiaľ pokračuje. Vymažte ju na uvoľnenie miesta.",
+  "Pri vytváraní piesne sa niečo pokazilo: $1",
 ];

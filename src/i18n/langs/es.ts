@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Aún no en móviles. Usa un ordenador con Chrome o Edge.",
   "Necesita un Chrome o Edge más reciente en un ordenador.",
   "Términos",
+  "La descarga inicial se interrumpió. Revisa tu conexión y pulsa «Crear mi canción» de nuevo. Las partes terminadas se conservan.",
+  "No hay suficiente espacio para la descarga única. Si es una ventana privada (de incógnito), abre esta página en una ventana normal. Si no, libera algo de espacio en este dispositivo y pulsa «Crear mi canción» de nuevo.",
+  "La tarjeta gráfica dejó de responder, así que el navegador la desactivó para este sitio. Cierra el navegador por completo (todas las ventanas) y vuelve a abrirlo.",
+  "Tu ordenador se quedó sin memoria para esta canción. Elige una duración más corta, cierra otras pestañas y juegos e inténtalo de nuevo.",
+  "Este navegador no pudo prepararse para crear canciones. Usa Chrome o Edge en un ordenador, con la aceleración gráfica activada.",
+  "Este ordenador es demasiado lento para crear canciones aquí: una canción tardaría horas. Funcionará en un ordenador con una tarjeta gráfica más nueva.",
+  "Abre esta página en Chrome o Edge en un ordenador.",
+  "El navegador de este móvil todavía no puede crear canciones. Actualízalo o abre esta página en un ordenador.",
+  "En este ordenador una canción tarda un buen rato. Mantén esta página abierta.",
+  "Este dispositivo no puede crear canciones",
+  "No se pueden crear canciones en este dispositivo",
+  "Este navegador todavía no puede crear canciones",
+  "Todavía no se pueden crear canciones en este navegador",
 ];
 
 export const patterns: string[] = [
@@ -199,5 +212,6 @@ export const patterns: string[] = [
   "Preparando para procesar la letra: $1%",
   "Esta letra necesita más de $1, así que algunas líneas pueden saltarse. Las letras más cortas funcionan mejor.",
   "La IA musical está guardada en este dispositivo, así que las canciones empiezan rápido. Bórrala para liberar espacio; se descargará de nuevo la próxima vez.",
-  "Parte de la IA musical está guardada en este dispositivo. La descarga continúa desde ahí. Bórrala para liberar espacio."
+  "Parte de la IA musical está guardada en este dispositivo. La descarga continúa desde ahí. Bórrala para liberar espacio.",
+  "Algo salió mal al crear la canción: $1",
 ];

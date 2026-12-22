@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Telefonuose kol kas neveikia. Naudokite kompiuterį su Chrome arba Edge.",
   "Reikia naujesnės Chrome arba Edge versijos kompiuteryje.",
   "Sąlygos",
+  "Pradinis atsisiuntimas nutrūko. Patikrinkite ryšį ir dar kartą paspauskite „Kurti dainą“. Užbaigtos dalys išsaugomos.",
+  "Vienkartiniam atsisiuntimui nepakanka vietos. Jei tai privatus (inkognito) langas, atidarykite šį puslapį įprastame lange. Jei ne, atlaisvinkite vietos šiame įrenginyje ir dar kartą paspauskite „Kurti dainą“.",
+  "Vaizdo plokštė nustojo atsakyti, todėl naršyklė ją išjungė šiai svetainei. Visiškai uždarykite naršyklę (visus langus) ir atidarykite ją iš naujo.",
+  "Kompiuteriui pritrūko atminties šiai dainai. Pasirinkite trumpesnę trukmę, uždarykite kitas korteles ir žaidimus, tada bandykite dar kartą.",
+  "Šiai naršyklei nepavyko pasiruošti kurti dainų. Naudokite Chrome arba Edge kompiuteryje su įjungtu grafikos spartinimu.",
+  "Šis kompiuteris per lėtas dainoms čia kurti: viena daina užtruktų kelias valandas. Kompiuteryje su naujesne vaizdo plokšte veiks.",
+  "Atidarykite šį puslapį kompiuteryje, Chrome arba Edge naršyklėje.",
+  "Šio telefono naršyklė dar negali kurti dainų. Atnaujinkite ją arba atidarykite puslapį kompiuteryje.",
+  "Šiame kompiuteryje daina kuriama gana ilgai. Neuždarykite šio puslapio.",
+  "Šis įrenginys negali kurti dainų",
+  "Šiame įrenginyje dainų kurti negalima",
+  "Ši naršyklė dar negali kurti dainų",
+  "Šioje naršyklėje dainų kurti dar negalima",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Šiems žodžiams reikia daugiau nei $1, todėl kai kurios eilutės gali būti praleistos. Geriausiai tinka trumpesni žodžiai.",
   "Muzikos DI išsaugotas šiame įrenginyje, todėl dainos prasideda greitai. Ištrinkite, kad atlaisvintumėte vietos; kitą kartą jis bus atsisiųstas iš naujo.",
   "Dalis muzikos DI išsaugota šiame įrenginyje. Atsisiuntimas tęsis nuo ten. Ištrinkite, kad atlaisvintumėte vietos.",
+  "Kuriant dainą kažkas nepavyko: $1",
 ];

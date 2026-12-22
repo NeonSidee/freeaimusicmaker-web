@@ -278,6 +278,13 @@
       </section>
 
       <form class="card" id="studio" novalidate>
+        <div class="blocked" id="blocked" role="alert" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v6.2"/><path d="M12 16.6v.4"/></svg>
+          <div>
+            <p class="blocked-title" id="blocked-title">This device can't make songs</p>
+            <p class="blocked-why" id="blocked-why"></p>
+          </div>
+        </div>
         <div class="sheet">
           <div class="sheet-head">
             <label for="lyrics" class="sheet-title">Lyrics <span class="optional">optional</span></label>

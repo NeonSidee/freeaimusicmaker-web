@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Telefonon még nem elérhető. Használj Chrome-os vagy Edge-es számítógépet.",
   "Számítógépen újabb Chrome vagy Edge kell hozzá.",
   "Feltételek",
+  "A kezdeti letöltés megszakadt. Ellenőrizd a kapcsolatot, és nyomd meg újra a „Dal készítése” gombot. Az elkészült részek megmaradnak.",
+  "Nincs elég hely az egyszeri letöltéshez. Ha ez privát (inkognitó) ablak, nyisd meg az oldalt egy normál ablakban. Ha nem az, szabadíts fel helyet az eszközön, majd nyomd meg újra a „Dal készítése” gombot.",
+  "A videokártya nem válaszolt, ezért a böngésző kikapcsolta ezen a webhelyen. Zárd be teljesen a böngészőt (minden ablakot), majd nyisd meg újra.",
+  "A számítógépnek elfogyott a memóriája ennél a dalnál. Válassz rövidebb hosszt, zárd be a többi lapot és a játékokat, majd próbáld újra.",
+  "Ez a böngésző nem tudott felkészülni a dalkészítésre. Használj Chrome-ot vagy Edge-et számítógépen, bekapcsolt grafikus gyorsítással.",
+  "Ez a számítógép túl lassú a dalkészítéshez: egy dal órákig tartana. Újabb videokártyás számítógépen működni fog.",
+  "Nyisd meg az oldalt számítógépen, Chrome-ban vagy Edge-ben.",
+  "A telefon böngészője még nem tud dalokat készíteni. Frissítsd, vagy nyisd meg az oldalt számítógépen.",
+  "Ezen a számítógépen egy dal elkészítése eltart egy ideig. Tartsd nyitva ezt az oldalt.",
+  "Ez az eszköz nem tud dalokat készíteni",
+  "Ezen az eszközön nem lehet dalt készíteni",
+  "Ez a böngésző még nem tud dalokat készíteni",
+  "Ebben a böngészőben még nem lehet dalt készíteni",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Ehhez a szöveghez több mint $1 kell, ezért néhány sor kimaradhat. A rövidebb szövegek működnek a legjobban.",
   "A zenei MI el van mentve ezen az eszközön, így a dalok gyorsan indulnak. Töröld a hely felszabadításához; legközelebb újra letöltődik.",
   "A zenei MI egy része el van mentve ezen az eszközön. A letöltés onnan folytatódik. Töröld a hely felszabadításához.",
+  "Hiba történt a dal készítése közben: $1",
 ];

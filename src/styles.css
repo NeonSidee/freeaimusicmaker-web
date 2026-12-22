@@ -770,6 +770,46 @@ details > summary::-webkit-details-marker {
   background: var(--brand-disabled);
   cursor: progress;
 }
+/* A device that can't make songs is told so at the top, before any typing, and on the button itself */
+.blocked {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+.blocked svg {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}
+.blocked-title {
+  margin: 1px 0 0;
+  font: 700 18px/1.25 var(--ui);
+}
+.blocked-why {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.45;
+}
+.make.is-blocked,
+.make.is-blocked:hover {
+  background: transparent;
+  color: var(--muted);
+  border: 2px dashed var(--line-strong);
+  padding: 14px 16px;
+  cursor: not-allowed;
+  /* In some languages this takes two lines on a phone */
+  font-size: 16px;
+  line-height: 1.3;
+  text-wrap: balance;
+}
 .first-run {
   text-align: center;
   margin-top: -10px;

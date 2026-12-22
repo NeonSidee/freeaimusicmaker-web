@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Zatím ne na telefonech. Použijte počítač s Chrome nebo Edge.",
   "Potřebuje novější Chrome nebo Edge na počítači.",
   "Podmínky",
+  "Úvodní stahování se přerušilo. Zkontrolujte připojení a znovu stiskněte „Vytvořit píseň“. Dokončené části zůstanou.",
+  "Na jednorázové stažení není dost místa. Pokud je to soukromé (anonymní) okno, otevřete stránku v běžném okně. Jinak uvolněte místo v tomto zařízení a znovu stiskněte „Vytvořit píseň“.",
+  "Grafická karta přestala odpovídat, a tak ji prohlížeč pro tento web vypnul. Úplně zavřete prohlížeč (všechna okna) a znovu ho otevřete.",
+  "Počítači došla paměť na tuto píseň. Zvolte kratší délku, zavřete ostatní karty a hry a zkuste to znovu.",
+  "Tento prohlížeč se nedokázal připravit na vytváření písní. Použijte Chrome nebo Edge na počítači se zapnutou grafickou akcelerací.",
+  "Tento počítač je na vytváření písní příliš pomalý: jedna píseň by trvala hodiny. Počítač s novější grafickou kartou bude fungovat.",
+  "Otevřete stránku v prohlížeči Chrome nebo Edge na počítači.",
+  "Prohlížeč tohoto telefonu zatím písně vytvářet neumí. Aktualizujte ho, nebo otevřete stránku na počítači.",
+  "Na tomto počítači trvá píseň delší dobu. Nechte tuto stránku otevřenou.",
+  "Toto zařízení neumí vytvářet písně",
+  "Na tomto zařízení písně vytvářet nelze",
+  "Tento prohlížeč zatím písně vytvářet neumí",
+  "V tomto prohlížeči zatím písně vytvářet nelze",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Tento text potřebuje víc než $1, takže některé řádky mohou být vynechány. Nejlépe fungují kratší texty.",
   "Hudební AI je uložena na tomto zařízení, takže písně začínají rychle. Smažte ji pro uvolnění místa; příště se stáhne znovu.",
   "Část hudební AI je uložena na tomto zařízení. Stahování odtud pokračuje. Smažte ji pro uvolnění místa.",
+  "Při vytváření písně se něco pokazilo: $1",
 ];

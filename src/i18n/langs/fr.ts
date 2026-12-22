@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Pas encore sur mobile. Utilisez un ordinateur avec Chrome ou Edge.",
   "Nécessite une version plus récente de Chrome ou Edge sur un ordinateur.",
   "Conditions",
+  "Le téléchargement initial a été interrompu. Vérifiez votre connexion et appuyez de nouveau sur « Créer ma chanson ». Les parties terminées sont conservées.",
+  "Il n'y a pas assez de place pour le téléchargement unique. S'il s'agit d'une fenêtre de navigation privée, ouvrez cette page dans une fenêtre normale. Sinon, libérez de l'espace sur cet appareil, puis appuyez de nouveau sur « Créer ma chanson ».",
+  "La carte graphique a cessé de répondre, le navigateur l'a donc désactivée pour ce site. Fermez complètement le navigateur (toutes les fenêtres), puis rouvrez-le.",
+  "Votre ordinateur a manqué de mémoire pour cette chanson. Choisissez une durée plus courte, fermez les autres onglets et les jeux, puis réessayez.",
+  "Ce navigateur n'a pas pu se préparer. Utilisez Chrome ou Edge sur un ordinateur, avec l'accélération graphique activée.",
+  "Cet ordinateur est trop lent pour créer des chansons ici : une chanson prendrait des heures. Un ordinateur avec une carte graphique plus récente fonctionnera.",
+  "Ouvrez cette page dans Chrome ou Edge sur un ordinateur.",
+  "Le navigateur de ce téléphone ne peut pas encore créer de chansons. Mettez-le à jour ou ouvrez cette page sur un ordinateur.",
+  "Sur cet ordinateur, une chanson prend un certain temps. Gardez cette page ouverte.",
+  "Cet appareil ne peut pas créer de chansons",
+  "Impossible de créer des chansons sur cet appareil",
+  "Ce navigateur ne peut pas encore créer de chansons",
+  "Pas encore possible de créer des chansons dans ce navigateur",
 ];
 
 export const patterns: string[] = [
@@ -199,5 +212,6 @@ export const patterns: string[] = [
   "Préparation du traitement des paroles : $1 %",
   "Ces paroles demandent plus de $1, certaines lignes peuvent donc être sautées. Les paroles courtes marchent mieux.",
   "L'IA musicale est enregistrée sur cet appareil, les chansons démarrent donc vite. Supprimez-la pour libérer de l'espace ; elle sera retéléchargée la prochaine fois.",
-  "Une partie de l'IA musicale est enregistrée sur cet appareil. Le téléchargement reprendra à partir de là. Supprimez-la pour libérer de l'espace."
+  "Une partie de l'IA musicale est enregistrée sur cet appareil. Le téléchargement reprendra à partir de là. Supprimez-la pour libérer de l'espace.",
+  "Un problème est survenu pendant la création de la chanson : $1",
 ];

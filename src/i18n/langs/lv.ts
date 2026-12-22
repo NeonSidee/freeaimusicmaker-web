@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Telefonos vēl nav pieejams. Izmantojiet datoru ar Chrome vai Edge.",
   "Vajag jaunāku Chrome vai Edge datorā.",
   "Noteikumi",
+  "Sākotnējā lejupielāde tika pārtraukta. Pārbaudiet savienojumu un vēlreiz nospiediet „Veidot dziesmu“. Pabeigtās daļas tiek saglabātas.",
+  "Vienreizējai lejupielādei nepietiek vietas. Ja tas ir privāts (inkognito) logs, atveriet šo lapu parastā logā. Ja ne, atbrīvojiet vietu šajā ierīcē un vēlreiz nospiediet „Veidot dziesmu“.",
+  "Videokarte pārstāja atbildēt, tāpēc pārlūks to šai vietnei izslēdza. Pilnībā aizveriet pārlūku (visus logus) un atveriet to vēlreiz.",
+  "Datoram pietrūka atmiņas šai dziesmai. Izvēlieties īsāku garumu, aizveriet citas cilnes un spēles, tad mēģiniet vēlreiz.",
+  "Šim pārlūkam neizdevās sagatavoties dziesmu veidošanai. Izmantojiet Chrome vai Edge datorā ar ieslēgtu grafikas paātrināšanu.",
+  "Šis dators ir pārāk lēns dziesmu veidošanai šeit: viena dziesma aizņemtu vairākas stundas. Datorā ar jaunāku videokarti darbosies.",
+  "Atveriet šo lapu datorā, pārlūkā Chrome vai Edge.",
+  "Šī telefona pārlūks vēl nevar veidot dziesmas. Atjauniniet to vai atveriet lapu datorā.",
+  "Šajā datorā dziesma top diezgan ilgi. Neaizveriet šo lapu.",
+  "Šī ierīce nevar veidot dziesmas",
+  "Šajā ierīcē dziesmas veidot nevar",
+  "Šis pārlūks vēl nevar veidot dziesmas",
+  "Šajā pārlūkā dziesmas veidot vēl nevar",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Šim tekstam vajag vairāk nekā $1, tāpēc dažas rindas var tikt izlaistas. Vislabāk der īsāki teksti.",
   "Mūzikas MI ir saglabāts šajā ierīcē, tāpēc dziesmas sākas ātri. Izdzēsiet to, lai atbrīvotu vietu; nākamreiz tas tiks lejupielādēts vēlreiz.",
   "Daļa mūzikas MI ir saglabāta šajā ierīcē. Lejupielāde turpināsies no turienes. Izdzēsiet, lai atbrīvotu vietu.",
+  "Veidojot dziesmu, kaut kas nogāja greizi: $1",
 ];

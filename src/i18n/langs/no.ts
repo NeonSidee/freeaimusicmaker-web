@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Ikke på telefoner ennå. Bruk en datamaskin med Chrome eller Edge.",
   "Krever en nyere Chrome eller Edge på en datamaskin.",
   "Vilkår",
+  "Den første nedlastingen ble avbrutt. Sjekk tilkoblingen og trykk på «Lag sangen min» igjen. Ferdige deler beholdes.",
+  "Det er ikke nok plass til engangsnedlastingen. Hvis dette er et privat vindu (inkognito), åpner du siden i et vanlig vindu. Hvis ikke, frigjør litt plass på enheten og trykk på «Lag sangen min» igjen.",
+  "Grafikkortet sluttet å svare, så nettleseren har slått det av for dette nettstedet. Lukk nettleseren helt (alle vinduer), og åpne den igjen.",
+  "Datamaskinen gikk tom for minne til denne sangen. Velg en kortere lengde, lukk andre faner og spill, og prøv igjen.",
+  "Nettleseren klarte ikke å gjøre seg klar til å lage sanger. Bruk Chrome eller Edge på en datamaskin med grafikkakselerasjon slått på.",
+  "Denne datamaskinen er for treg til å lage sanger her: én sang ville tatt flere timer. En datamaskin med et nyere grafikkort vil fungere.",
+  "Åpne siden i Chrome eller Edge på en datamaskin.",
+  "Telefonens nettleser kan ikke lage sanger ennå. Oppdater den, eller åpne siden på en datamaskin.",
+  "På denne datamaskinen tar en sang en god stund. Hold siden åpen.",
+  "Denne enheten kan ikke lage sanger",
+  "Kan ikke lage sanger på denne enheten",
+  "Denne nettleseren kan ikke lage sanger ennå",
+  "Kan ikke lage sanger i denne nettleseren ennå",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Denne teksten trenger mer enn $1, så noen linjer kan bli hoppet over. Kortere tekster fungerer best.",
   "Musikk-AI-en er lagret på denne enheten, så sanger starter raskt. Slett den for å frigjøre plass; den lastes ned igjen neste gang.",
   "En del av musikk-AI-en er lagret på denne enheten. Nedlastingen fortsetter derfra. Slett den for å frigjøre plass.",
+  "Noe gikk galt mens sangen ble laget: $1",
 ];

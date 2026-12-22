@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Ainda não em celulares. Use um computador com Chrome ou Edge.",
   "Precisa de um Chrome ou Edge mais recente em um computador.",
   "Termos",
+  "O download inicial foi interrompido. Verifique sua conexão e pressione “Criar minha música” de novo. As partes concluídas continuam salvas.",
+  "Não há espaço suficiente para o download único. Se for uma janela privada (anônima), abra esta página em uma janela normal. Se não for, libere um pouco de espaço neste dispositivo e pressione “Criar minha música” de novo.",
+  "A placa de vídeo parou de responder, então o navegador a desativou para este site. Feche o navegador por completo (todas as janelas) e abra-o de novo.",
+  "Seu computador ficou sem memória para esta música. Escolha uma duração menor, feche outras abas e jogos e tente de novo.",
+  "Este navegador não conseguiu se preparar para criar músicas. Use o Chrome ou Edge em um computador, com a aceleração gráfica ativada.",
+  "Este computador é lento demais para criar músicas aqui: uma música levaria horas. Um computador com uma placa de vídeo mais nova vai funcionar.",
+  "Abra esta página no Chrome ou Edge em um computador.",
+  "O navegador deste celular ainda não consegue criar músicas. Atualize-o ou abra esta página em um computador.",
+  "Neste computador uma música leva um bom tempo. Mantenha esta página aberta.",
+  "Este dispositivo não consegue criar músicas",
+  "Não dá para criar músicas neste dispositivo",
+  "Este navegador ainda não consegue criar músicas",
+  "Ainda não dá para criar músicas neste navegador",
 ];
 
 export const patterns: string[] = [
@@ -199,5 +212,6 @@ export const patterns: string[] = [
   "Preparando para processar a letra: $1%",
   "Esta letra precisa de mais de $1, então algumas linhas podem ser puladas. Letras mais curtas funcionam melhor.",
   "A IA de música está salva neste dispositivo, então as músicas começam rápido. Apague para liberar espaço; ela é baixada de novo na próxima vez.",
-  "Parte da IA de música está salva neste dispositivo. O download continua de onde parou. Apague para liberar espaço."
+  "Parte da IA de música está salva neste dispositivo. O download continua de onde parou. Apague para liberar espaço.",
+  "Algo deu errado ao criar a música: $1",
 ];

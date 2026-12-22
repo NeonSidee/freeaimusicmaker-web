@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Telefonides veel ei tööta. Kasuta arvutit Chrome'i või Edge'iga.",
   "Vajab arvutis uuemat Chrome'i või Edge'i.",
   "Tingimused",
+  "Esimene allalaadimine katkes. Kontrolli ühendust ja vajuta uuesti „Tee mu laul“. Valmis osad jäävad alles.",
+  "Ühekordse allalaadimise jaoks pole piisavalt ruumi. Kui see on privaatne (inkognito) aken, ava see leht tavalises aknas. Muul juhul vabasta selles seadmes ruumi ja vajuta siis uuesti „Tee mu laul“.",
+  "Graafikakaart lakkas vastamast, seega lülitas brauser selle selle saidi jaoks välja. Sulge brauser täielikult (kõik aknad) ja ava see uuesti.",
+  "Arvutil sai selle laulu jaoks mälu otsa. Vali lühem pikkus, sulge teised vahelehed ja mängud ning proovi uuesti.",
+  "See brauser ei saanud laulude tegemiseks valmis. Kasuta arvutis Chrome'i või Edge'i, nii et graafikakiirendus on sisse lülitatud.",
+  "See arvuti on siin laulude tegemiseks liiga aeglane: üks laul võtaks tunde. Uuema graafikakaardiga arvutis töötab.",
+  "Ava see leht arvutis Chrome'is või Edge'is.",
+  "Selle telefoni brauser ei oska veel laule teha. Uuenda seda või ava see leht arvutis.",
+  "Selles arvutis võtab laul omajagu aega. Hoia see leht lahti.",
+  "See seade ei saa laule teha",
+  "Selles seadmes ei saa laule teha",
+  "See brauser ei saa veel laule teha",
+  "Selles brauseris ei saa veel laule teha",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Need sõnad vajavad rohkem kui $1, seega võivad mõned read vahele jääda. Lühemad sõnad sobivad kõige paremini.",
   "Muusika tehisintellekt on selles seadmes salvestatud, seega algavad laulud kiiresti. Kustuta see ruumi vabastamiseks; järgmisel korral laaditakse see uuesti alla.",
   "Osa muusika tehisintellektist on selles seadmes salvestatud. Allalaadimine jätkub sealt. Kustuta ruumi vabastamiseks.",
+  "Laulu tegemisel läks midagi valesti: $1",
 ];

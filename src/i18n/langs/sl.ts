@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Še ne na telefonih. Uporabite računalnik s Chromom ali Edgeom.",
   "Potrebuje novejši Chrome ali Edge na računalniku.",
   "Pogoji",
+  "Začetni prenos je bil prekinjen. Preverite povezavo in znova pritisnite »Ustvari mojo pesem«. Dokončani deli ostanejo shranjeni.",
+  "Za enkraten prenos ni dovolj prostora. Če je to zasebno okno (brez beleženja zgodovine), odprite stran v običajnem oknu. Sicer sprostite nekaj prostora v tej napravi in znova pritisnite »Ustvari mojo pesem«.",
+  "Grafična kartica se je nehala odzivati, zato jo je brskalnik za to spletno mesto izklopil. Povsem zaprite brskalnik (vsa okna) in ga znova odprite.",
+  "Računalniku je za to pesem zmanjkalo pomnilnika. Izberite krajšo dolžino, zaprite druge zavihke in igre ter poskusite znova.",
+  "Ta brskalnik se ni mogel pripraviti na ustvarjanje pesmi. Uporabite Chrome ali Edge na računalniku z vklopljenim grafičnim pospeševanjem.",
+  "Ta računalnik je prepočasen za ustvarjanje pesmi tukaj: ena pesem bi trajala več ur. Na računalniku z novejšo grafično kartico bo delovalo.",
+  "Odprite stran v brskalniku Chrome ali Edge na računalniku.",
+  "Brskalnik tega telefona še ne more ustvarjati pesmi. Posodobite ga ali odprite stran na računalniku.",
+  "Na tem računalniku pesem traja precej časa. Pustite to stran odprto.",
+  "Ta naprava ne more ustvarjati pesmi",
+  "V tej napravi ni mogoče ustvarjati pesmi",
+  "Ta brskalnik še ne more ustvarjati pesmi",
+  "V tem brskalniku še ni mogoče ustvarjati pesmi",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "To besedilo potrebuje več kot $1, zato bodo nekatere vrstice morda izpuščene. Najbolje delujejo krajša besedila.",
   "Glasbeni AI je shranjen na tej napravi, zato se pesmi začnejo hitro. Izbrišite ga, da sprostite prostor; naslednjič se bo znova prenesel.",
   "Del glasbenega AI je shranjen na tej napravi. Prenos se nadaljuje od tam. Izbrišite ga, da sprostite prostor.",
+  "Med ustvarjanjem pesmi je šlo nekaj narobe: $1",
 ];

@@ -182,6 +182,19 @@ export const strings: string[] = [
   "Henüz telefonlarda yok. Chrome veya Edge olan bir bilgisayar kullanın.",
   "Bilgisayarda daha yeni bir Chrome veya Edge gerekir.",
   "Şartlar",
+  "İlk indirme yarıda kesildi. Bağlantını kontrol et ve “Şarkımı yap” düğmesine tekrar bas. Tamamlanan parçalar saklanır.",
+  "Tek seferlik indirme için yeterli yer yok. Gizli penceredeysen bu sayfayı normal bir pencerede aç. Değilsen bu cihazda biraz yer aç, sonra “Şarkımı yap” düğmesine tekrar bas.",
+  "Ekran kartı yanıt vermeyi bıraktı, bu yüzden tarayıcı onu bu site için kapattı. Tarayıcıyı tamamen kapat (tüm pencereler), sonra yeniden aç.",
+  "Bilgisayarın belleği bu şarkı için yetmedi. Daha kısa bir süre seç, diğer sekmeleri ve oyunları kapat, sonra tekrar dene.",
+  "Bu tarayıcı şarkı yapmaya hazırlanamadı. Bilgisayarda, grafik hızlandırma açıkken Chrome veya Edge kullan.",
+  "Bu bilgisayar burada şarkı yapmak için çok yavaş: bir şarkı saatler sürer. Daha yeni ekran kartlı bir bilgisayarda çalışır.",
+  "Bu sayfayı bir bilgisayarda Chrome veya Edge ile aç.",
+  "Bu telefonun tarayıcısı henüz şarkı yapamıyor. Güncelle ya da bu sayfayı bir bilgisayarda aç.",
+  "Bu bilgisayarda bir şarkı epey zaman alır. Bu sayfayı açık tut.",
+  "Bu cihaz şarkı yapamıyor",
+  "Bu cihazda şarkı yapılamıyor",
+  "Bu tarayıcı henüz şarkı yapamıyor",
+  "Bu tarayıcıda henüz şarkı yapılamıyor",
 ];
 
 export const patterns: string[] = [
@@ -200,4 +213,5 @@ export const patterns: string[] = [
   "Bu sözler $1 süresinden fazlasını gerektiriyor, bu yüzden bazı satırlar atlanabilir. Kısa sözler en iyi sonucu verir.",
   "Müzik yapay zekası bu cihazda kayıtlı, bu yüzden şarkılar hızlı başlar. Yer açmak için sil; bir dahaki sefere yeniden indirilir.",
   "Müzik yapay zekasının bir kısmı bu cihazda kayıtlı. İndirme oradan devam eder. Yer açmak için sil.",
+  "Şarkı yapılırken bir şeyler ters gitti: $1",
 ];
