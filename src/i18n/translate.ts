@@ -1,31 +1,31 @@
 // Puts the page into the language of its address (/es/, /pt/, /fr/, /de/).
 // The pages are translated when they are built (see scripts/i18n.mjs); this
 // does the same for text the script adds while someone uses the page.
-import { LANGS, PATTERNS, STRINGS, type Lang } from "./strings";
+// Only the language that is needed is fetched, in its own small file.
+const FILES = import.meta.glob<{ strings: string[]; patterns: string[] }>("./langs/*.ts");
 
 // The folder in the address decides the language (/es/, /zh/…)
-const lang = location.pathname.split("/")[1] as Lang;
-const column = LANGS.indexOf(lang) + 1;
+const load = FILES[`./langs/${location.pathname.split("/")[1]}.ts`];
 
 // What people wrote themselves (song titles, lyrics, sound descriptions) stays as it is
 const OWN_TEXT = ".title-text, .meta, .words-sheet, .ticker, textarea, input, [data-own]";
 const ATTRS = ["placeholder", "title", "aria-label", "alt"] as const;
 
 const exact = new Map<string, string>();
-if (column > 0) for (const row of STRINGS) if (row[column] !== row[0]) exact.set(row[0], row[column]!);
+const withNumbers: [RegExp, string][] = [];
 
 export function tr(text: string): string {
-  if (column <= 0) return text;
+  if (!exact.size) return text;
   // Notes made of several lines are translated line by line
   if (text.includes("\n") && text.trim().includes("\n")) return text.split("\n").map(tr).join("\n");
   const trimmed = text.trim();
   if (!trimmed) return text;
   let out = exact.get(trimmed);
   if (out === undefined) {
-    for (const row of PATTERNS) {
-      const match = row[0].exec(trimmed);
+    for (const [english, translation] of withNumbers) {
+      const match = english.exec(trimmed);
       if (!match) continue;
-      out = (row[column] as string)
+      out = translation
         .replace(/\{(\d)\}/g, (_: string, n: string) => tr(match[Number(n)] ?? ""))
         .replace(/\$(\d)/g, (_: string, n: string) => match[Number(n)] ?? "");
       break;
@@ -71,8 +71,13 @@ function translateAttrs(el: Element) {
   }
 }
 
-export function startTranslating() {
-  if (column <= 0) return;
+export async function startTranslating() {
+  if (!load) return;
+  const [{ EN, EN_PATTERNS }, file] = await Promise.all([import("./en"), load()]);
+  EN.forEach((english, i) => {
+    if (file.strings[i] !== english) exact.set(english, file.strings[i]!);
+  });
+  EN_PATTERNS.forEach((english, i) => withNumbers.push([english, file.patterns[i]!]));
   translateNode(document.body);
   new MutationObserver((records) => {
     for (const record of records) {
