@@ -1,0 +1,2630 @@
+/* Free AI Music Maker: one centered tool card on white, everything themed. */
+:root {
+  --bg: #ffffff;
+  --card: #f7f8fb;
+  --field: #ffffff;
+  --ink: #15172b;
+  --muted: #5d6280;
+  --faint: #6f7491;
+  --line: #e3e5ee;
+  --line-strong: #cfd3e1;
+  --brand: #4b3fe0;
+  --brand-deep: #352aa8;
+  --brand-soft: #eeedfd;
+  --danger: #b42318;
+  --ok: #1f9d55;
+  --link: #4b3fe0;
+  --link-hover: #352aa8;
+  --brand-hover: #352aa8;
+  --brand-light: #8d85ef;
+  --brand-disabled: #a9a4ee;
+  --brand-soft-hover: #e2e0fc;
+  --thumb: #d3d6e6;
+  --thumb-hover: #b5b9d3;
+  --line-hover: #b9bed3;
+  --tag-dash: #a49df2;
+  --margin-rule: #dcd8fb;
+  --rule: #e2e5f0;
+  --sheet-ph: #a6abc6;
+  --disabled-bg: #fbfbfd;
+  --track: #e2e4f0;
+  --shadow: rgba(21, 23, 43, 0.12);
+
+  --display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --ui: "Instrument Sans Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius: 12px;
+  --radius-lg: 22px;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0e0f1d;
+  --card: #161830;
+  --field: #1c1f3c;
+  --ink: #ecedf7;
+  --muted: #a7abc8;
+  --faint: #9196b8;
+  --line: #2a2e52;
+  --line-strong: #3a3f6d;
+  --line-hover: #50568a;
+  --brand: #6357f0;
+  --brand-deep: #b8b2ff;
+  --brand-soft: #262356;
+  --brand-soft-hover: #302c6b;
+  --brand-hover: #7468ff;
+  --brand-light: #8d85ef;
+  --brand-disabled: #3d3880;
+  --link: #a9a2ff;
+  --link-hover: #cbc6ff;
+  --danger: #ff8a80;
+  --ok: #3ecf7f;
+  --thumb: #34385f;
+  --thumb-hover: #4a4f80;
+  --tag-dash: #6a62c9;
+  --margin-rule: #353170;
+  --rule: #262a4a;
+  --sheet-ph: #6d7299;
+  --disabled-bg: #181a33;
+  --track: #2c3054;
+  --shadow: rgba(0, 0, 0, 0.45);
+  accent-color: var(--brand);
+  scrollbar-color: var(--thumb) transparent;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 16px/1.55 var(--ui);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+a {
+  color: var(--link);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--brand-soft);
+}
+
+/* Themed scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--thumb);
+  border-radius: 10px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--thumb-hover);
+  background-clip: padding-box;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+.skip:focus {
+  left: 16px;
+  top: 12px;
+  background: var(--bg);
+  padding: 8px 12px;
+  z-index: 10;
+}
+
+/* Header */
+.topbar {
+  width: min(1120px, 100% - 40px);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 20px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+}
+.brand-mark {
+  width: 30px;
+  height: 30px;
+  color: var(--brand);
+}
+.tld {
+  color: #6f7491;
+  font-weight: 500;
+}
+.top-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.status-pill {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  padding: 6px 12px 6px 26px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  position: relative;
+  white-space: nowrap;
+}
+.status-pill::before {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  margin-top: -3.5px;
+  border-radius: 50%;
+  background: var(--line-strong);
+}
+.status-pill[data-state="ready"]::before {
+  background: var(--ok);
+}
+.status-pill[data-state="unsupported"]::before {
+  background: var(--danger);
+}
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+}
+.icon-btn svg {
+  width: 20px;
+  height: 20px;
+}
+.icon-btn:hover {
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+/* Main column */
+main {
+  width: min(780px, 100% - 32px);
+  margin-inline: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 20px 0 18px;
+}
+.hero h1 {
+  margin: 0;
+  font: 800 clamp(34px, 5.6vw, 58px) / 1 var(--display);
+  font-variation-settings: "opsz" 96;
+  letter-spacing: -0.035em;
+  color: var(--brand-deep);
+}
+.lede {
+  margin: 12px auto 0;
+  max-width: 54ch;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+/* The three promises under the headline */
+.promises {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+}
+.promises li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--brand-deep);
+  background: var(--brand-soft);
+  border-radius: 999px;
+  padding: 7px 14px 7px 11px;
+}
+.promises li::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%234b3fe0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* The tool card */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.field label,
+.field legend {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+  padding: 0;
+}
+.field-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+.field-head label {
+  margin-bottom: 8px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+}
+.row > .field:first-child:has(.segmented) {
+  grid-column: span 2;
+}
+
+/* Text fields: grow with their content, no resize grip */
+textarea,
+input[type="number"],
+select {
+  width: 100%;
+  font: inherit;
+  font-size: 15px;
+  color: var(--ink);
+  background: var(--field);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  transition: border-color 120ms, box-shadow 120ms;
+}
+textarea {
+  display: block;
+  resize: none;
+  field-sizing: content;
+  line-height: 1.5;
+}
+textarea::placeholder,
+input::placeholder {
+  color: var(--faint);
+}
+textarea:hover,
+input[type="number"]:hover,
+select:hover {
+  border-color: var(--line-hover);
+}
+textarea:focus-visible,
+input[type="number"]:focus-visible,
+select:focus-visible {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+#style {
+  min-height: 44px;
+  /* Grows with what is typed (see fitTextarea), so it never scrolls inside the page */
+  overflow-y: hidden;
+  resize: none;
+}
+
+/* Lyrics sheet: ruled notebook paper with a margin rule */
+.sheet {
+  --lyric-line: 28px;
+  background: var(--field);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: border-color 120ms, box-shadow 120ms;
+}
+.sheet:focus-within {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+.sheet-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 10px 14px 9px 56px;
+  border-bottom: 2px solid var(--ink);
+}
+.sheet .sheet-title {
+  display: block;
+  margin: 0;
+  display: flex !important;
+  align-items: center;
+  font: 700 19px/1 var(--display);
+  font-variation-settings: "opsz" 24;
+  letter-spacing: -0.01em;
+}
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.tag {
+  font: 600 13px/1 var(--ui);
+  color: var(--brand-deep);
+  background: transparent;
+  border: 1px dashed var(--tag-dash);
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+.tag:hover {
+  background: var(--brand-soft);
+  border-style: solid;
+}
+.sheet #lyrics {
+  min-height: calc(var(--lyric-line) * 6 + 8px);
+  /* Grows with the lyrics instead of scrolling inside the page: one scroll, never a fight over which one moves */
+  overflow-y: hidden;
+  resize: none;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+  padding: 4px 16px 4px 56px;
+  font: 500 16px / var(--lyric-line) var(--display);
+  font-variation-settings: "opsz" 18;
+  color: var(--ink);
+  background-color: var(--field);
+  background-image:
+    linear-gradient(90deg, transparent 41px, var(--margin-rule) 41px, var(--margin-rule) 42px, transparent 42px),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent calc(var(--lyric-line) - 1px),
+      var(--rule) calc(var(--lyric-line) - 1px),
+      var(--rule) var(--lyric-line)
+    );
+  background-attachment: local;
+  background-position: 0 4px;
+  box-shadow: none;
+}
+.sheet #lyrics::placeholder {
+  color: var(--sheet-ph);
+}
+.sheet #lyrics:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+.sheet.is-instrumental #lyrics {
+  color: var(--faint);
+}
+.sheet-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 14px 9px 56px;
+}
+
+/* Toggle switch (replaces the checkbox) */
+.toggle {
+  display: inline-flex;
+  margin: 0;
+  font-weight: 400;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.toggle input {
+  appearance: none;
+  flex: none;
+  width: 38px;
+  height: 22px;
+  margin: 0;
+  border-radius: 999px;
+  background: var(--line-strong);
+  position: relative;
+  cursor: pointer;
+  transition: background 150ms;
+}
+.toggle input::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(21, 23, 43, 0.25);
+  transition: transform 150ms;
+}
+.toggle input:checked {
+  background: var(--brand);
+}
+.toggle input:checked::after {
+  transform: translateX(16px);
+}
+.toggle-text {
+  display: grid;
+  line-height: 1.25;
+}
+.toggle-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+.toggle-hint {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Genre chips */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.chip {
+  font: 500 13px/1 var(--ui);
+  color: var(--ink);
+  background: var(--field);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.chip:hover {
+  border-color: var(--line-strong);
+}
+.chip[aria-pressed="true"] {
+  background: var(--brand-soft);
+  border-color: var(--brand);
+  color: var(--brand-deep);
+}
+
+/* Segmented length picker */
+.segmented {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 4px;
+  background: var(--field);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+}
+.segmented label {
+  position: relative;
+  margin: 0;
+  font-weight: 500;
+}
+.segmented input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.segmented span {
+  display: block;
+  text-align: center;
+  padding: 6px 4px;
+  font-size: 14px;
+  border-radius: 8px;
+  color: var(--muted);
+}
+.segmented input:checked + span {
+  background: var(--brand);
+  color: #fff;
+  font-weight: 600;
+}
+.segmented input:focus-visible + span {
+  outline: 2px solid var(--brand);
+  outline-offset: 1px;
+}
+
+/* Selects: custom arrow everywhere, fully styled list where the browser allows */
+select {
+  appearance: none;
+  padding-right: 36px;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 8l4 4 4-4' fill='none' stroke='%235d6280' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 18px;
+}
+select:disabled {
+  color: var(--faint);
+  background-color: var(--disabled-bg);
+  cursor: not-allowed;
+}
+@supports (appearance: base-select) {
+  select,
+  ::picker(select) {
+    appearance: base-select;
+  }
+  select {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: none;
+    padding-right: 12px;
+  }
+  select::picker-icon {
+    content: "";
+    width: 18px;
+    height: 18px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 8l4 4 4-4' fill='none' stroke='%235d6280' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+      center / contain no-repeat;
+    transition: rotate 150ms;
+  }
+  select:open::picker-icon {
+    rotate: 180deg;
+  }
+  ::picker(select) {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--field);
+    box-shadow: 0 12px 32px var(--shadow);
+    padding: 4px;
+    margin-block: 4px;
+    max-height: 320px;
+  }
+  option {
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+  option:hover,
+  option:focus-visible {
+    background: var(--brand-soft);
+    outline: none;
+  }
+  option:checked {
+    font-weight: 600;
+    color: var(--brand-deep);
+  }
+  option::checkmark {
+    display: none;
+  }
+}
+
+/* Number inputs without spinners */
+input[type="number"] {
+  appearance: textfield;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Collapsible: custom chevron instead of the default triangle */
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+.more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--muted);
+}
+.more > summary::before,
+.faq summary::after {
+  content: "";
+  width: 16px;
+  height: 16px;
+  flex: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M8 6l4 4-4 4' fill='none' stroke='%235d6280' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+  transition: rotate 150ms;
+}
+.more[open] > summary::before,
+.faq details[open] summary::after {
+  rotate: 90deg;
+}
+.more > summary:hover {
+  color: var(--ink);
+}
+.more-body {
+  display: grid;
+  gap: 16px;
+  padding-top: 14px;
+}
+
+/* Custom radios for the quality choice */
+.model-options {
+  display: grid;
+  gap: 8px;
+}
+.field .model-option {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 10px;
+  align-items: start;
+  background: var(--field);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  padding: 11px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 0 !important;
+  font-weight: 400 !important;
+}
+.model-option:has(input:checked) {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+.model-option > input[type="radio"] {
+  appearance: none;
+  grid-row: span 2;
+  width: 18px;
+  height: 18px;
+  margin: 1px 0 0;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--field);
+  cursor: pointer;
+}
+.model-option > input[type="radio"]:checked {
+  border: 5px solid var(--brand);
+}
+.model-option strong {
+  font-weight: 600;
+}
+.model-option span {
+  color: var(--muted);
+}
+
+.link-btn {
+  font: inherit;
+  font-size: 14px;
+  color: var(--link);
+  background: none;
+  border: 0;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.link-btn:hover {
+  color: var(--link-hover);
+}
+
+.small {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Main action */
+.make {
+  font: 600 18px/1 var(--ui);
+  color: #fff;
+  background: var(--brand);
+  border: 0;
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background 120ms;
+}
+.make:hover {
+  background: var(--brand-hover);
+}
+.make:disabled {
+  background: var(--brand-disabled);
+  cursor: progress;
+}
+.first-run {
+  text-align: center;
+  margin-top: -10px;
+}
+
+/* Progress */
+.progress {
+  display: grid;
+  gap: 10px;
+}
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.progress-text {
+  margin: 0;
+  font-weight: 600;
+  font-size: 15px;
+}
+#progress-time {
+  color: var(--muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.bar {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--track);
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: var(--brand);
+  transition: width 400ms ease;
+}
+.bar.thin {
+  height: 6px;
+}
+.bar.thin i {
+  background: var(--brand-light);
+}
+.setup {
+  display: grid;
+  gap: 6px;
+}
+.setup-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.setup-row p {
+  margin: 0;
+}
+.speed {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.progress .link-btn {
+  justify-self: start;
+}
+
+.error {
+  margin: 0;
+  color: var(--danger);
+  font-weight: 500;
+  font-size: 15px;
+}
+
+/* Songs */
+.songs {
+  padding-top: 28px;
+}
+.songs h2,
+.info h2 {
+  font: 700 clamp(26px, 4vw, 32px) / 1.15 var(--display);
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+}
+.song-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.song {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px 18px;
+  display: grid;
+  gap: 12px;
+}
+.song h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+.song .meta {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.song .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+}
+.song .actions a,
+.song .actions button {
+  font: 500 14px/1 var(--ui);
+  color: var(--link);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: none;
+}
+.song .actions a:hover,
+.song .actions button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.song .actions .delete {
+  color: var(--muted);
+  margin-left: auto;
+}
+.song.fresh {
+  animation: arrive 1000ms ease-out;
+}
+@keyframes arrive {
+  from {
+    box-shadow: 0 0 0 4px var(--brand-soft);
+    border-color: var(--brand);
+  }
+}
+
+/* Custom audio player */
+.player {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+}
+.play {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--brand);
+  color: #fff;
+  cursor: pointer;
+}
+.play:hover {
+  background: var(--brand-hover);
+}
+.play svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+.ptime {
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Range sliders (seek bar) */
+input[type="range"] {
+  --p: 0%;
+  appearance: none;
+  width: 100%;
+  height: 20px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--brand) var(--p), var(--track) var(--p));
+}
+input[type="range"]::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--track);
+}
+input[type="range"]::-moz-range-progress {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--brand);
+}
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: var(--field);
+  border: 2px solid var(--brand);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--field);
+  border: 2px solid var(--brand);
+}
+
+/* Info sections below the tool */
+.info {
+  padding-top: 48px;
+}
+.steps {
+  list-style: none;
+  counter-reset: step;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.steps li {
+  counter-increment: step;
+}
+.steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--brand-soft);
+  color: var(--brand-deep);
+  font-weight: 700;
+  font-size: 14px;
+}
+.steps h3,
+.use-grid h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 12px 0 4px;
+}
+.use-grid h3 {
+  margin-top: 0;
+}
+.steps p,
+.use-grid p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+.use-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.use-grid > div {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.faq details {
+  border-bottom: 1px solid var(--line);
+}
+.faq details:first-of-type {
+  border-top: 1px solid var(--line);
+}
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 0;
+}
+.faq summary h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+.faq summary:hover h3 {
+  color: var(--brand-deep);
+}
+.faq details p {
+  margin: 0 0 16px;
+  color: var(--muted);
+  max-width: 66ch;
+}
+
+.footer {
+  width: min(780px, 100% - 32px);
+  margin: 72px auto 0;
+  padding: 24px 0 40px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--faint);
+}
+.footer p {
+  margin: 0;
+  line-height: 1.5;
+}
+.footer a {
+  color: var(--muted);
+}
+
+/* Narrow screens */
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 24px;
+  }
+  .card {
+    padding: 18px;
+    border-radius: 18px;
+  }
+  .row > .field:first-child:has(.segmented) {
+    grid-column: 1 / -1;
+  }
+  .steps,
+  .use-grid {
+    grid-template-columns: 1fr;
+  }
+  .status-pill {
+    display: none;
+  }
+  .sheet-head,
+  .sheet-foot {
+    padding-left: 14px;
+  }
+  .sheet #lyrics {
+    padding-left: 14px;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent calc(var(--lyric-line) - 1px),
+      var(--rule) calc(var(--lyric-line) - 1px),
+      var(--rule) var(--lyric-line)
+    );
+  }
+  .sheet-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .song.fresh {
+    animation: none;
+  }
+  * {
+    transition: none !important;
+  }
+}
+
+/* Step numbers make the order obvious: 1 words, 2 style, 3 make */
+.step-num {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--brand);
+  color: #fff;
+  font: 700 12px/1 var(--ui);
+  vertical-align: 1px;
+}
+.field label .step-num {
+  width: 20px;
+  height: 20px;
+  font-size: 11px;
+}
+.step-num.on-brand {
+  background: #fff;
+  color: var(--brand);
+  margin-right: 0;
+}
+.field > label[for="style"] {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+}
+.example-btn {
+  font: 600 14px/1 var(--ui);
+  color: var(--brand-deep);
+  background: var(--brand-soft);
+  border: 0;
+  border-radius: 999px;
+  padding: 9px 14px;
+  cursor: pointer;
+}
+.example-btn:hover {
+  background: var(--brand-soft-hover);
+}
+
+/* Theme switch in the header */
+.theme-btn {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.theme-btn:hover {
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+.theme-btn svg {
+  width: 19px;
+  height: 19px;
+}
+.theme-btn .sun {
+  display: none;
+}
+:root[data-theme="dark"] .theme-btn .sun {
+  display: block;
+}
+:root[data-theme="dark"] .theme-btn .moon {
+  display: none;
+}
+
+/* The main meter is animated frame by frame from real progress */
+#meter {
+  transition: none;
+}
+
+/* Song actions that are busy */
+.song .actions button:disabled {
+  color: var(--muted);
+  cursor: progress;
+  text-decoration: none;
+}
+
+/* The technical reason behind an error, for people helping someone else */
+.error-details {
+  color: var(--muted);
+}
+.error-details summary {
+  cursor: pointer;
+  width: fit-content;
+}
+.error-details p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+/* Saved-AI storage: a quiet line at the bottom of More options */
+.storage {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--faint);
+}
+.storage .link-btn {
+  font-size: 13px;
+  color: var(--muted);
+}
+.storage-icon {
+  position: relative;
+  display: inline-flex;
+  color: var(--faint);
+  cursor: help;
+  border-radius: 4px;
+}
+.storage-icon svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+.storage-tip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: -8px;
+  width: max-content;
+  max-width: 260px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 12.5px;
+  line-height: 1.45;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 120ms ease;
+  pointer-events: none;
+  z-index: 5;
+}
+.storage-icon:hover .storage-tip,
+.storage-icon:focus-visible .storage-tip {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Song actions as compact icon buttons */
+.song .actions {
+  gap: 6px;
+}
+.song .actions .song-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: none;
+  color: var(--link);
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+.song .actions .song-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.song .actions .song-btn .file-icon {
+  width: 30px;
+  height: 34px;
+  stroke-width: 1.6;
+}
+.file-icon .tag {
+  fill: currentColor;
+  stroke: none;
+}
+.file-icon text {
+  fill: var(--card);
+  stroke: none;
+  font: 800 9px/1 var(--ui);
+  letter-spacing: 0.02em;
+}
+.song .actions .song-btn:hover {
+  background: var(--brand-soft);
+}
+.song .actions .song-btn:disabled {
+  cursor: progress;
+  opacity: 0.5;
+}
+.song .actions .song-btn.push-right {
+  margin-left: auto;
+}
+.song .actions .song-mid {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 0;
+  text-align: center;
+}
+.song .actions .song-mid .song-credit,
+.song .actions .song-mid .song-seed {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--muted);
+  opacity: 0.35;
+}
+.song .actions .song-mid .song-seed {
+  opacity: 0.55;
+}
+.song .actions .song-mid .song-credit {
+  opacity: 0.3;
+}
+.song .actions .song-mid .song-credit:hover,
+.song .actions .song-mid .song-seed:hover {
+  opacity: 0.8;
+}
+.song .actions .song-mid + .song-btn.push-right {
+  margin-left: 0;
+}
+.song .actions .song-btn.delete {
+  margin-left: 0;
+  color: var(--danger);
+}
+.song .actions .song-btn.delete:hover {
+  background: color-mix(in srgb, var(--danger) 12%, transparent);
+}
+
+/* Song card: centred title and controls, tinted footer for files and actions */
+.song {
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+.song-body {
+  padding: 18px 18px 14px;
+  display: grid;
+  gap: 12px;
+}
+.song-info {
+  text-align: center;
+}
+.player-wrap {
+  display: grid;
+  gap: 8px;
+}
+.transport {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.transport .play {
+  width: 48px;
+  height: 48px;
+  margin: 0 12px;
+}
+.transport .play svg {
+  width: 20px;
+  height: 20px;
+}
+.player {
+  grid-template-columns: 1fr auto auto;
+}
+.seek-skip {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 120ms ease, background 120ms ease;
+}
+.seek-skip svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.seek-skip span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -38%);
+  font: 700 9.5px/1 var(--ui);
+  color: var(--ink);
+}
+.seek-skip:hover {
+  color: var(--link);
+  background: var(--brand-soft);
+}
+.song .actions {
+  border-top: 1px solid var(--line);
+  background: color-mix(in srgb, var(--card) 70%, var(--bg));
+  padding: 6px 12px;
+}
+
+/* "Your songs" is its own panel, matching the maker card above it */
+.songs {
+  margin-top: 24px;
+  padding: 20px;
+  background: color-mix(in srgb, var(--card) 55%, var(--bg));
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+.songs-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 4px 14px;
+}
+.songs .songs-head h2 {
+  font-size: 22px;
+  margin: 0;
+}
+.songs-count {
+  font-size: 13px;
+  color: var(--faint);
+}
+.songs .song {
+  background: var(--field);
+}
+@media (max-width: 640px) {
+  .songs {
+    padding: 14px;
+  }
+  .songs-head {
+    flex-direction: column;
+    gap: 2px;
+  }
+}
+
+.show-more {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 12px auto 0;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--field);
+  color: var(--link);
+  font: 600 14px/1 var(--ui);
+  cursor: pointer;
+}
+.show-more:hover {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+}
+.show-more svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.show-more[hidden] {
+  display: none;
+}
+
+/* Volume: a speaker button whose bubble grows upward into a slider on hover.
+   Plain height/opacity transitions, so it animates the same in every browser. */
+.volume {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+}
+.volume::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 34px;
+  border-radius: 17px;
+  background: color-mix(in srgb, var(--brand-soft) 45%, transparent);
+  border: 1px solid transparent;
+  transition: height 220ms cubic-bezier(0.3, 0.9, 0.35, 1.15), background 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+  z-index: 4;
+}
+.volume:hover::before,
+.volume:focus-within::before {
+  height: 132px;
+  background: var(--field);
+  border-color: var(--line-strong);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+.volume-btn {
+  position: relative;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--link);
+  cursor: pointer;
+  transition: color 160ms ease;
+}
+/* Muted: grey, so it reads as switched off */
+.volume.is-muted::before {
+  background: color-mix(in srgb, var(--muted) 12%, transparent);
+}
+.volume.is-muted .volume-btn {
+  color: var(--muted);
+}
+/* Muted stays grey when open; the track gets enough contrast to show on it */
+.volume.is-muted:hover::before,
+.volume.is-muted:focus-within::before {
+  background: color-mix(in srgb, var(--muted) 18%, var(--field));
+}
+.volume-pop {
+  --track: color-mix(in srgb, var(--muted) 35%, transparent);
+}
+.volume:hover .volume-btn,
+.volume:focus-within .volume-btn {
+  color: var(--link);
+}
+.volume-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.volume-pop {
+  position: absolute;
+  bottom: 34px;
+  left: 0;
+  width: 34px;
+  height: 92px;
+  z-index: 5;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 140ms ease, transform 200ms ease, visibility 0s linear 200ms;
+}
+.volume:hover .volume-pop,
+.volume:focus-within .volume-pop {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 160ms ease 80ms, transform 220ms ease 40ms, visibility 0s;
+}
+/* turned upright: rotated about its top-left corner, it spans 12-84px of the box */
+.volume-pop input[type="range"] {
+  width: 72px;
+  margin: 0;
+  position: absolute;
+  left: 7px;
+  top: 84px;
+  transform: rotate(-90deg);
+  transform-origin: 0 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .volume::before,
+  .volume-pop {
+    transition: none !important;
+  }
+}
+
+/* A faint resting background on the song's icon buttons, so they read as buttons */
+.song .actions .song-btn {
+  background: color-mix(in srgb, var(--brand-soft) 85%, transparent);
+}
+.song .actions .song-btn:hover {
+  background: var(--brand-soft-hover, var(--brand-soft));
+}
+.song .actions .song-btn.delete {
+  background: color-mix(in srgb, var(--danger) 11%, transparent);
+}
+.song .actions .song-btn.delete:hover {
+  background: color-mix(in srgb, var(--danger) 15%, transparent);
+}
+
+/* Skips live behind the play button until a song is played, then slide out */
+.transport .play {
+  position: relative;
+  z-index: 2;
+}
+.transport .seek-skip {
+  transition: transform 260ms cubic-bezier(0.3, 1.25, 0.5, 1) var(--delay, 0ms), opacity 180ms ease var(--delay, 0ms),
+    visibility 0s linear 0s, color 120ms ease, background 120ms ease;
+}
+.transport:not(.open) .seek-skip {
+  transform: translateX(var(--shift, 0)) scale(0.4);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform 200ms ease, opacity 140ms ease, visibility 0s linear 200ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  .transport .seek-skip {
+    transition: none !important;
+  }
+}
+
+/* ---------- lyrics: length hint and the "stick to my lyrics" switch ---------- */
+.length-note {
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+}
+.segmented input:disabled {
+  cursor: not-allowed;
+}
+.segmented input:disabled + span {
+  opacity: 0.35;
+  text-decoration: line-through;
+}
+.sheet-foot {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  column-gap: 22px;
+}
+.sheet-foot .example-btn {
+  margin-left: auto;
+}
+.plan-toggle.is-off {
+  opacity: 0.45;
+}
+
+/* ---------- words lit up as they're sung ---------- */
+.song-info {
+  position: relative;
+}
+.song-words {
+  text-align: center;
+  transition: margin 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* Closed: a small arrow at the right end of the lyrics line */
+.words-toggle {
+  position: absolute;
+  bottom: -2px;
+  left: calc(100% - 30px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  height: 26px;
+  min-width: 26px;
+  padding: 0 5px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  opacity: 0.55;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 200ms, color 200ms, opacity 200ms;
+}
+.words-toggle:hover {
+  color: var(--ink);
+  opacity: 1;
+  background: color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.words-toggle:focus {
+  outline: none;
+}
+.words-toggle:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.words-toggle svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.wt-arrow {
+  width: 17px;
+  height: 17px;
+}
+.words-toggle .wt-arrow {
+  stroke-width: 1.8;
+}
+/* Open: the icon lights up */
+.song.lyrics-open .words-toggle {
+  color: var(--brand-light, #8d85ef);
+  opacity: 1;
+}
+.song.lyrics-open .words-panel {
+  margin-top: 6px;
+}
+/* The lyrics unfold smoothly to their own height */
+.words-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms;
+}
+.words-panel-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+.song.lyrics-open .words-panel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  margin-bottom: 10px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .words-toggle, .wt-arrow, .words-panel, .song-words { transition: none; }
+}
+.words-sheet {
+  position: relative; /* lines measure their place from here */
+  max-height: 11.5em;
+  overflow-y: auto;
+  padding: 4px 6px;
+  scrollbar-width: thin;
+  line-height: 1.55;
+}
+.words-line {
+  margin: 0;
+  font-size: 15px;
+  color: var(--muted);
+  transition: color 200ms;
+}
+.words-line.active {
+  color: var(--ink);
+}
+.words-tag {
+  margin: 10px 0 2px;
+  font-size: 12px;
+  color: var(--muted);
+  opacity: 0.75;
+}
+.words-tag:first-child {
+  margin-top: 0;
+}
+.is-timed .word {
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 0 1px;
+  transition: color 120ms, background-color 120ms;
+}
+.is-timed .word.done {
+  color: var(--ink);
+}
+.is-timed .word.now {
+  color: #fff;
+  background: var(--brand);
+}
+.is-timed .word.missed {
+  opacity: 0.4;
+  cursor: default;
+}
+.words-status {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+.words-status:empty {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .words-line, .is-timed .word { transition: none; }
+}
+
+/* ---------- High quality: coming soon, with a waitlist ---------- */
+.field .model-option.is-soon {
+  cursor: default;
+  border: 1px solid color-mix(in srgb, var(--brand) 70%, transparent);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--brand) 14%, transparent), color-mix(in srgb, var(--brand) 5%, transparent));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 10%, transparent), 0 8px 28px -12px color-mix(in srgb, var(--brand) 55%, transparent);
+}
+/* Nothing to pick yet, so no dead radio button */
+.model-option.is-soon > input[type="radio"] {
+  visibility: hidden;
+  width: 0;
+  margin: 0;
+}
+.field .model-option.is-soon {
+  grid-template-columns: 0 minmax(0, 1fr);
+  column-gap: 0;
+  padding: 14px 16px;
+}
+.model-option.is-soon strong {
+  color: var(--ink);
+}
+.model-option.is-soon > span {
+  color: color-mix(in srgb, var(--ink) 82%, transparent);
+}
+.model-option .soon {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+.waitlist {
+  grid-column: 2;
+  margin-top: 10px;
+  cursor: auto;
+}
+.waitlist-row {
+  display: flex;
+  gap: 8px;
+  max-width: 460px;
+}
+.waitlist-row input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 15px;
+  padding: 10px 14px;
+  height: auto;
+  cursor: text;
+  border-radius: 10px;
+  /* Clearly open to type in, even though the option around it is greyed out */
+  border: 1.5px solid color-mix(in srgb, var(--brand) 70%, transparent);
+  background: color-mix(in srgb, var(--brand) 10%, var(--field));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 12%, transparent);
+  color: var(--ink);
+}
+.waitlist-btn {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--brand);
+  color: #fff;
+  cursor: pointer;
+}
+.waitlist-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.waitlist-note,
+.waitlist-done {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.waitlist-done {
+  font-size: 14px;
+  color: var(--ink);
+}
+.waitlist-trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+/* ---------- compact lyric sheet footer ---------- */
+.optional {
+  margin-left: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 1px 8px;
+  vertical-align: middle;
+}
+.chip-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 6px 13px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  position: relative;
+  transition: background-color 120ms, color 120ms, border-color 120ms;
+}
+.chip-toggle input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.chip-toggle svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.chip-toggle:has(input:checked) {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+.chip-toggle:has(input:focus-visible) {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.chip-toggle.is-off {
+  opacity: 0.45;
+}
+.chip-toggle.is-off input {
+  cursor: not-allowed;
+}
+
+/* Strict: a switch whose knob shows a tick when on */
+.strict-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  cursor: pointer;
+  position: relative;
+  font-weight: 400;
+}
+.strict-switch input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+.knob-track {
+  position: relative;
+  flex: none;
+  width: 42px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--line-strong);
+  transition: background-color 150ms;
+}
+.knob-track i {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 1px 2px rgba(21, 23, 43, 0.25);
+  transition: transform 150ms;
+}
+.knob-track svg {
+  width: 12px;
+  height: 12px;
+  fill: none;
+  stroke: var(--brand);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+  transition: opacity 120ms;
+}
+.strict-switch:has(input:checked) .knob-track {
+  background: var(--brand);
+}
+.strict-switch:has(input:checked) .knob-track i {
+  transform: translateX(18px);
+}
+.strict-switch:has(input:checked) .knob-track svg {
+  opacity: 1;
+}
+.strict-switch:has(input:focus-visible) .knob-track {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.strict-text {
+  display: grid;
+  line-height: 1.25;
+  text-align: left;
+}
+.strict-text strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+.strict-text span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.strict-switch.is-off {
+  opacity: 0.45;
+}
+.strict-switch.is-off input {
+  cursor: not-allowed;
+}
+@media (prefers-reduced-motion: reduce) {
+  .knob-track, .knob-track i, .knob-track svg { transition: none; }
+}
+
+/* ---------- lyrics strip under the title while a song plays ---------- */
+.subline {
+  position: relative;
+  overflow: hidden;
+  margin-top: 4px;
+}
+.subline .meta {
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1), opacity 450ms, filter 450ms;
+}
+.subline.lyrics-on .meta,
+.subline.break-on .meta {
+  transform: translateX(-45%) scale(0.92);
+  opacity: 0;
+  filter: blur(6px);
+}
+.ticker {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  margin: 0 auto;
+  max-width: 560px;
+  transform: translateX(45%) scale(0.92);
+  opacity: 0;
+  filter: blur(6px);
+  pointer-events: none;
+  transition: transform 750ms cubic-bezier(0.34, 1.4, 0.64, 1), opacity 450ms 80ms, filter 450ms 80ms;
+  font-size: 14px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18%, #000 82%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 18%, #000 82%, transparent 100%);
+}
+.subline.lyrics-on .ticker {
+  transform: none;
+  opacity: 1;
+  filter: none;
+}
+/* Words of the line pop in one after another as the lyrics arrive */
+.subline.lyrics-on .tword {
+  animation: word-in 520ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes word-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.7); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .subline .meta, .ticker { transition: opacity 200ms; transform: none !important; filter: none !important; }
+  .subline.lyrics-on .tword { animation: none; }
+}
+.ticker-track {
+  display: inline-block;
+  will-change: transform;
+}
+.tword {
+  display: inline-block;
+  margin: 0 0.18em;
+  padding: 0 3px;
+  border-radius: 5px;
+  color: var(--muted);
+  transition: color 120ms, background-color 120ms;
+}
+.tword.done {
+  color: var(--ink);
+}
+.tword.now {
+  color: #fff;
+  background: var(--brand);
+}
+.tword.missed {
+  opacity: 0.4;
+}
+.tsep {
+  display: inline-block;
+  margin: 0 0.5em;
+  color: var(--muted);
+  opacity: 0.4;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tword { transition: none; }
+}
+
+#first-run {
+  white-space: pre-line;
+}
+
+.cancel-x {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin: 8px 0 0 auto;
+  padding: 0;
+  /* Soft red circle with a crisp edge, so it doesn't look blurred */
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  border-radius: 50%;
+  background: rgba(239, 68, 68, 0.12);
+  color: #ff7b7b;
+  cursor: pointer;
+  transition: background-color 120ms, border-color 120ms;
+}
+.cancel-x:hover {
+  background: rgba(239, 68, 68, 0.22);
+  border-color: rgba(248, 113, 113, 0.65);
+}
+.cancel-x:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.cancel-x svg {
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.8;
+  stroke-linecap: round;
+}
+
+.songs-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 600;
+}
+.songs-count svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Instrumental break: hopping notes in place of the lyrics */
+.break-notes {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  pointer-events: none;
+  opacity: 0;
+  filter: blur(4px);
+  transition: opacity 400ms, filter 400ms;
+}
+.subline.break-on .break-notes {
+  opacity: 1;
+  filter: none;
+}
+.break-notes span {
+  display: inline-block;
+  color: var(--brand-light, #8d85ef);
+  font-size: 16px;
+  line-height: 1;
+}
+/* Notes drop in one by one with a bounce, then keep hopping */
+.subline.break-on .break-notes span {
+  animation:
+    note-drop 600ms cubic-bezier(0.34, 1.56, 0.64, 1) both var(--d),
+    note-hop 1.2s ease-in-out calc(600ms + var(--d)) infinite;
+}
+.break-notes span:nth-child(1) { --d: 0ms; }
+.break-notes span:nth-child(2) { --d: 90ms; }
+.break-notes span:nth-child(3) { --d: 180ms; }
+.break-notes span:nth-child(4) { --d: 270ms; }
+.break-notes span:nth-child(5) { --d: 360ms; }
+@keyframes note-drop {
+  from { opacity: 0; transform: translateY(-16px) scale(0.4) rotate(-30deg); }
+  to { opacity: 1; transform: translateY(4px) rotate(-8deg); }
+}
+@keyframes note-hop {
+  0%, 100% { transform: translateY(4px) rotate(-8deg); }
+  50% { transform: translateY(-5px) rotate(8deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .break-notes { transition: opacity 200ms; transform: none !important; }
+  .break-notes span { animation: none; }
+}
+
+.waitlist-row input::placeholder {
+  color: color-mix(in srgb, var(--ink) 55%, transparent);
+}
+.waitlist-row input:hover {
+  border-color: var(--brand);
+}
+.waitlist-row input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--brand) 28%, transparent);
+}
+
+/* Share sits next to the file icons, so it is drawn about as big as them */
+.song .actions .song-btn .share-icon {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.8;
+}
+
+/* Song names: a grey number when several share a name; double-click to rename */
+.song h3 {
+  cursor: text;
+}
+.title-num {
+  color: var(--muted);
+  font-weight: 500;
+}
+.title-text.renaming {
+  outline: none;
+  border-bottom: 2px solid var(--brand);
+  padding: 0 2px;
+}
+
+.songs .song {
+  position: relative;
+}
+.song-corner {
+  position: absolute;
+  top: 2px;
+  right: 6px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.song-corner .words-toggle {
+  position: static;
+  min-width: 36px;
+  height: 32px;
+}
+.song-seed {
+  font-size: 11px;
+  color: var(--muted);
+  opacity: 0.35;
+  cursor: copy;
+  user-select: all;
+  transition: opacity 150ms;
+}
+.song-seed:hover {
+  opacity: 0.8;
+}
+
+/* Things that appear once the page knows about them fade in, never pop */
+@keyframes appear {
+  from { opacity: 0; transform: translateY(3px); }
+  to { opacity: 1; transform: none; }
+}
+#first-run:not([hidden]),
+#storage-line:not([hidden]),
+#songs-section:not([hidden]),
+#error:not([hidden]),
+.song,
+.length-note:not([hidden]) {
+  animation: appear 260ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  #first-run, #storage-line, #songs-section, #error, .song, .length-note { animation: none !important; }
+}
+
+/* Phones: Strict needs more memory than a phone's browser gives a page */
+.is-phone #plan-chip {
+  display: none;
+}
+
+/* ---------- phones and touch screens ---------- */
+fieldset {
+  min-width: 0; /* a fieldset otherwise refuses to shrink below its widest child */
+}
+html,
+body {
+  overflow-x: clip;
+}
+.model-option {
+  grid-template-columns: auto minmax(0, 1fr);
+}
+button,
+a,
+summary,
+label,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation; /* no double-tap zoom on controls, no tap delay */
+}
+@media (pointer: coarse) {
+  /* iPhones zoom the page into any field with text smaller than 16px */
+  input,
+  input[type="number"],
+  select,
+  textarea,
+  .waitlist-row input {
+    font-size: 16px;
+  }
+  /* Fingers need bigger targets than mouse pointers */
+  .tag {
+    padding: 9px 11px;
+    font-size: 14px;
+  }
+  .chip {
+    padding: 11px 14px;
+    font-size: 14px;
+  }
+  .more > summary {
+    padding: 10px 0;
+  }
+  .waitlist-btn {
+    padding: 10px 18px;
+    font-size: 15px;
+  }
+  /* The song's lyrics unfold in full rather than scroll inside the card */
+  .words-sheet {
+    max-height: none;
+    overflow: visible;
+  }
+}
+@media (hover: none) {
+  /* No hover look stuck on after a tap */
+  .chip:hover {
+    border-color: var(--line);
+  }
+  .tag:hover {
+    background: transparent;
+    border-style: dashed;
+  }
+}
+@media (max-width: 640px) {
+  .waitlist {
+    grid-column: 1 / -1;
+  }
+  .waitlist-row {
+    max-width: none;
+  }
+}
+@media (max-width: 380px) {
+  .waitlist-row {
+    flex-direction: column;
+  }
+  .waitlist-btn {
+    padding: 12px;
+  }
+}
+
+.song-time {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+  opacity: 0.7;
+}
+.song-time::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='13' r='8'/%3E%3Cpath d='M12 9v4l2.5 2M10 2h4'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='13' r='8'/%3E%3Cpath d='M12 9v4l2.5 2M10 2h4'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+/* On narrow screens the corner labels get their own line above the title */
+@media (max-width: 640px) {
+  .song:has(.song-time) .song-body {
+    padding-top: 32px;
+  }
+}
+
+/* ---------- article pages (How it works, blog) ---------- */
+.article {
+  width: min(680px, 100% - 32px);
+  margin: 32px auto 0;
+  line-height: 1.65;
+}
+.article h1 {
+  font-size: clamp(30px, 5vw, 42px);
+  line-height: 1.12;
+  margin: 8px 0 16px;
+}
+.article h2 {
+  font-size: 21px;
+  margin: 36px 0 8px;
+}
+.article p,
+.article li {
+  color: var(--muted);
+  font-size: 17px;
+}
+.article .lede {
+  font-size: 19px;
+  color: var(--ink);
+}
+.article-meta {
+  font-size: 14px !important;
+  color: var(--faint) !important;
+  margin: 0;
+}
+.article ul,
+.article ol {
+  padding-left: 22px;
+}
+.article li {
+  margin: 6px 0;
+}
+.article-cta {
+  margin-top: 40px;
+}
+.btn-cta {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 14px;
+  background: var(--brand);
+  color: #fff !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+.footer {
+  flex-wrap: wrap;
+}
+
+/* Language menu in the header */
+.lang-menu {
+  position: relative;
+}
+.lang-menu summary {
+  list-style: none;
+  cursor: pointer;
+  width: auto;
+  padding: 0 9px;
+  display: flex;
+  gap: 5px;
+}
+.lang-menu summary::-webkit-details-marker {
+  display: none;
+}
+.lang-code {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.lang-menu[open] summary {
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+.lang-menu ul {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 30;
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  min-width: 190px;
+  max-height: min(70vh, 460px);
+  overflow-y: auto;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.25);
+}
+.lang-menu li a,
+.lang-menu li span {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.lang-menu li a:hover {
+  background: var(--brand-soft, rgba(99, 91, 240, 0.12));
+  color: var(--ink);
+}
+.lang-menu li span {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Language links at the very bottom: there for anyone looking, not in the way */
+.langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  font-size: 11px;
+  opacity: 0.45;
+}
+.langs a {
+  color: inherit;
+  text-decoration: none;
+}
+.langs a:hover {
+  text-decoration: underline;
+}
+
+/* A gentle shake when someone presses Make on a computer that can't */
+@keyframes nudge { 0%, 100% { transform: none; } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.nudge { animation: nudge 0.3s ease 2; }
+@media (prefers-reduced-motion: reduce) { .nudge { animation: none; } }
+
+/* Terms and the ACE Music credit: there, but quiet */
+.fine-print {
+  margin: 8px 0 0;
+  line-height: 1.7;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.fine-print a {
+  color: var(--muted);
+  opacity: 0.6;
+  text-decoration: none;
+  margin: 0 5px;
+}
+.fine-print .terms-link {
+  font-size: 13px;
+  color: var(--ink);
+  opacity: 0.8;
+  text-decoration: none;
+  transition: opacity 150ms, color 150ms;
+}
+.fine-print .terms-link::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  vertical-align: -3px;
+  margin-right: 6px;
+  background: var(--brand-light, #8d85ef);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l4 4v4'/%3E%3Cpath d='M14 3v4h4'/%3E%3Cpath d='M8 9h6M8 13h5M8 17h3'/%3E%3Ccircle cx='17.5' cy='17.5' r='4'/%3E%3Cpath d='M15.8 17.6l1.2 1.2 2.3-2.4'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8l4 4v4'/%3E%3Cpath d='M14 3v4h4'/%3E%3Cpath d='M8 9h6M8 13h5M8 17h3'/%3E%3Ccircle cx='17.5' cy='17.5' r='4'/%3E%3Cpath d='M15.8 17.6l1.2 1.2 2.3-2.4'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.fine-print .terms-link:hover {
+  opacity: 1;
+  text-decoration: none;
+}
+
+.fine-print a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+.song-credit {
+  font-size: 11px;
+  color: var(--muted);
+  opacity: 0.35;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.song-credit:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+/* Report form on the terms page */
+.report { display: grid; gap: 8px; max-width: 520px; margin-top: 12px; }
+.report textarea, .report input[type="text"] { font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--field, transparent); color: inherit; }
+.report button { justify-self: start; padding: 9px 16px; border-radius: 10px; border: 0; background: var(--brand, #6355f0); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.report button:disabled { opacity: 0.6; }

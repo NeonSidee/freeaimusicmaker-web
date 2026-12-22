@@ -1,0 +1,12 @@
+{
+  "name": "freeaimusicmaker-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "pages": "node --experimental-strip-types --no-warnings scripts/i18n.mts"
+  },
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7"
+  }
+}

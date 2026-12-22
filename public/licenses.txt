@@ -1,0 +1,54 @@
+Open-source software used by freeaimusicmaker.com
+
+== @zeon.net/ace-step-webgpu (MIT) ==
+MIT License
+
+Copyright (c) 2026 ACE-Step-1.5-WebGPU contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+== ACE Music v1 Flash (ACE Music Community License) ==
+Model weights: ACE Music v1 Flash, by ACE Music (https://acemusic.ai).
+Licensed under the ACE Music Community License, including its Acceptable Use Policy:
+https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE
+Used on this site for free, on-device generation with ACE Music's written permission.
+Code: https://github.com/ACE-Music/ACE-Music-V1-Flash (Apache-2.0)
+
+== ace-open-music (Apache-2.0) ==
+In-browser WebAssembly + WebGPU build of ACE Music v1 Flash: the engine files under /flash/.
+Built from https://github.com/zweck/ace-open-music, modified by freeaimusicmaker.com.
+Full licence text: /flash/LICENSE-ace-open-music.txt
+Browser-ready quantized weights: https://huggingface.co/pjhauser/ace-music-v1-flash-webgpu-gguf
+
+== llama.cpp / ggml (MIT) ==
+Built into the Flash WebAssembly files. https://github.com/ggml-org/llama.cpp
+
+== ACE-Step 1.5 (MIT), Copyright (c) 2026 ACEStep ==
+https://github.com/ace-step/ACE-Step-1.5
+
+== @breezystack/lamejs (LGPL-3.0) ==
+Loaded as its own unmodified file: /assets/lamejs-*.js. Source: https://github.com/breezystack/lamejs
+
+== Bricolage Grotesque and Instrument Sans fonts (SIL Open Font License 1.1) ==
+Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
