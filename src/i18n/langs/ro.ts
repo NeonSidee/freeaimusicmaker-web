@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Nu se pot face melodii pe acest dispozitiv",
   "Acest browser nu poate face încă melodii",
   "Încă nu se pot face melodii în acest browser",
+  "Acest browser este setat să nu păstreze nimic de pe site-uri, așa că AI-ul muzical nu poate fi salvat aici. Permite acestui site să salveze date (cookie-uri) în setările browserului, apoi deschide din nou pagina.",
+  "Nu mai este loc pentru a păstra această melodie în browser. Descarc-o înainte să închizi pagina.",
 ];
 
 export const patterns: string[] = [

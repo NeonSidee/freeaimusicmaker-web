@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Na tomto zariadení sa piesne vytvárať nedajú",
   "Tento prehliadač zatiaľ piesne vytvárať nevie",
   "V tomto prehliadači sa piesne zatiaľ vytvárať nedajú",
+  "Tento prehliadač je nastavený tak, aby z webov nič neukladal, takže hudobná AI sa tu nedá uložiť. V nastaveniach prehliadača povoľte tejto stránke ukladanie údajov (cookies) a stránku znova otvorte.",
+  "V prehliadači už nie je miesto na uchovanie tejto piesne. Stiahnite si ju, kým stránku nezatvoríte.",
 ];
 
 export const patterns: string[] = [

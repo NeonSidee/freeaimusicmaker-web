@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Kan ikke lage sanger på denne enheten",
   "Denne nettleseren kan ikke lage sanger ennå",
   "Kan ikke lage sanger i denne nettleseren ennå",
+  "Denne nettleseren er satt til ikke å lagre noe fra nettsteder, så musikk-AI-en kan ikke lagres her. Gi dette nettstedet lov til å lagre data (informasjonskapsler) i nettleserens innstillinger, og åpne siden på nytt.",
+  "Det er ikke mer plass til å beholde denne sangen i nettleseren. Last den ned før du lukker siden.",
 ];
 
 export const patterns: string[] = [

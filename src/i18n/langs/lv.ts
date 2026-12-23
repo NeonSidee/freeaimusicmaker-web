@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Šajā ierīcē dziesmas veidot nevar",
   "Šis pārlūks vēl nevar veidot dziesmas",
   "Šajā pārlūkā dziesmas veidot vēl nevar",
+  "Šī pārlūkprogramma ir iestatīta neko nesaglabāt no vietnēm, tāpēc mūzikas MI šeit nevar saglabāt. Pārlūkprogrammas iestatījumos atļaujiet šai vietnei saglabāt datus (sīkfailus) un pēc tam atveriet lapu vēlreiz.",
+  "Pārlūkprogrammā vairs nav vietas šīs dziesmas glabāšanai. Lejupielādējiet to, pirms aizverat lapu.",
 ];
 
 export const patterns: string[] = [

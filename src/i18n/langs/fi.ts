@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Tällä laitteella ei voi tehdä kappaleita",
   "Tämä selain ei vielä voi tehdä kappaleita",
   "Tällä selaimella ei vielä voi tehdä kappaleita",
+  "Tämä selain on asetettu niin, ettei se säilytä mitään sivustoilta, joten musiikkitekoälyä ei voi tallentaa tähän. Salli tämän sivuston tallentaa tietoja (evästeet) selaimen asetuksissa ja avaa sivu sitten uudelleen.",
+  "Selaimessasi ei ole enää tilaa tämän kappaleen säilyttämiseen. Lataa se, ennen kuin suljet sivun.",
 ];
 
 export const patterns: string[] = [

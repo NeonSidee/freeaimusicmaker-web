@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Keine Songs auf diesem Gerät möglich",
   "Dieser Browser kann noch keine Songs erstellen",
   "Noch keine Songs in diesem Browser möglich",
+  "Dieser Browser ist so eingestellt, dass er nichts von Websites behält. Deshalb kann die Musik-KI hier nicht gespeichert werden. Erlaub dieser Website in den Einstellungen des Browsers, Daten zu speichern (Cookies), und öffne die Seite dann noch mal.",
+  "In deinem Browser ist kein Platz mehr, um diesen Song aufzuheben. Lad ihn herunter, bevor du die Seite schließt.",
 ];
 
 export const patterns: string[] = [

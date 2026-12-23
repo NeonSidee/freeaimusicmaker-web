@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Det går inte att göra låtar på den här enheten",
   "Den här webbläsaren kan inte göra låtar än",
   "Det går inte att göra låtar i den här webbläsaren än",
+  "Den här webbläsaren är inställd på att inte spara något från webbplatser, så musik-AI:n kan inte sparas här. Tillåt den här webbplatsen att spara data (kakor) i webbläsarens inställningar och öppna sedan sidan igen.",
+  "Det finns inte plats kvar för att behålla låten i webbläsaren. Ladda ner den innan du stänger sidan.",
 ];
 
 export const patterns: string[] = [

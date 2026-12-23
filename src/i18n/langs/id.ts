@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Tidak bisa membuat lagu di perangkat ini",
   "Browser ini belum bisa membuat lagu",
   "Belum bisa membuat lagu di browser ini",
+  "Browser ini diatur untuk tidak menyimpan apa pun dari situs web, jadi AI musik tidak bisa disimpan di sini. Izinkan situs ini menyimpan data (cookie) di setelan browser, lalu buka halaman ini lagi.",
+  "Tidak ada ruang lagi untuk menyimpan lagu ini di browser. Unduh lagunya sebelum menutup halaman ini.",
 ];
 
 export const patterns: string[] = [

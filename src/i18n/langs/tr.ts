@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Bu cihazda şarkı yapılamıyor",
   "Bu tarayıcı henüz şarkı yapamıyor",
   "Bu tarayıcıda henüz şarkı yapılamıyor",
+  "Bu tarayıcı web sitelerinden hiçbir şey saklamayacak şekilde ayarlı, bu yüzden müzik yapay zekası buraya kaydedilemiyor. Tarayıcı ayarlarından bu sitenin veri (çerez) kaydetmesine izin ver, sonra sayfayı yeniden aç.",
+  "Tarayıcında bu şarkıyı saklayacak yer kalmadı. Sayfayı kapatmadan önce indir.",
 ];
 
 export const patterns: string[] = [

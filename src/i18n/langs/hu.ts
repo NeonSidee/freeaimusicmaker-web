@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Ezen az eszközön nem lehet dalt készíteni",
   "Ez a böngésző még nem tud dalokat készíteni",
   "Ebben a böngészőben még nem lehet dalt készíteni",
+  "Ez a böngésző úgy van beállítva, hogy semmit se őrizzen meg a webhelyekről, ezért a zenei MI itt nem menthető el. A böngésző beállításaiban engedélyezd ennek az oldalnak az adatok (sütik) mentését, majd nyisd meg újra az oldalt.",
+  "Nincs több hely a böngésződben ennek a dalnak a megőrzésére. Töltsd le, mielőtt bezárod az oldalt.",
 ];
 
 export const patterns: string[] = [

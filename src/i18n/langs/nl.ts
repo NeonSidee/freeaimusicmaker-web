@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Nummers maken kan niet op dit apparaat",
   "Deze browser kan nog geen nummers maken",
   "Nummers maken kan nog niet in deze browser",
+  "Deze browser is zo ingesteld dat hij niets van websites bewaart, dus de muziek-AI kan hier niet worden opgeslagen. Sta deze site in de instellingen van de browser toe om gegevens (cookies) op te slaan en open de pagina daarna opnieuw.",
+  "Er is geen ruimte meer om dit nummer in je browser te bewaren. Download het voordat je de pagina sluit.",
 ];
 
 export const patterns: string[] = [

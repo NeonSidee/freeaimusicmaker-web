@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Šiame įrenginyje dainų kurti negalima",
   "Ši naršyklė dar negali kurti dainų",
   "Šioje naršyklėje dainų kurti dar negalima",
+  "Ši naršyklė nustatyta nieko neišsaugoti iš svetainių, todėl muzikos DI čia įrašyti negalima. Naršyklės nustatymuose leiskite šiai svetainei saugoti duomenis (slapukus) ir atidarykite puslapį iš naujo.",
+  "Naršyklėje nebėra vietos šiai dainai laikyti. Atsisiųskite ją prieš uždarydami puslapį.",
 ];
 
 export const patterns: string[] = [

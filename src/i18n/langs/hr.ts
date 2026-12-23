@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Na ovom uređaju nije moguće izrađivati pjesme",
   "Ovaj preglednik još ne može izrađivati pjesme",
   "U ovom pregledniku još nije moguće izrađivati pjesme",
+  "Ovaj preglednik postavljen je tako da ne sprema ništa s web-stranica, pa se glazbeni AI ovdje ne može spremiti. U postavkama preglednika dopustite ovoj stranici spremanje podataka (kolačići), a zatim ponovno otvorite stranicu.",
+  "U pregledniku više nema mjesta za čuvanje ove pjesme. Preuzmite je prije nego što zatvorite stranicu.",
 ];
 
 export const patterns: string[] = [

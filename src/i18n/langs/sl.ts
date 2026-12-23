@@ -194,6 +194,8 @@ export const strings: string[] = [
   "V tej napravi ni mogoče ustvarjati pesmi",
   "Ta brskalnik še ne more ustvarjati pesmi",
   "V tem brskalniku še ni mogoče ustvarjati pesmi",
+  "Ta brskalnik je nastavljen tako, da s spletnih strani ne shranjuje ničesar, zato glasbenega AI tukaj ni mogoče shraniti. V nastavitvah brskalnika tej strani dovolite shranjevanje podatkov (piškotki) in nato stran znova odprite.",
+  "V brskalniku ni več prostora za shranjevanje te pesmi. Prenesite jo, preden zaprete stran.",
 ];
 
 export const patterns: string[] = [

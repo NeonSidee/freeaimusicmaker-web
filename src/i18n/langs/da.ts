@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Kan ikke lave sange på denne enhed",
   "Denne browser kan ikke lave sange endnu",
   "Kan ikke lave sange i denne browser endnu",
+  "Denne browser er sat til ikke at gemme noget fra websites, så musik-AI'en kan ikke gemmes her. Giv dette website lov til at gemme data (cookies) i browserens indstillinger, og åbn så siden igen.",
+  "Der er ikke mere plads til at gemme sangen i din browser. Download den, før du lukker siden.",
 ];
 
 export const patterns: string[] = [

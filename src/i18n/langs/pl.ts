@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Na tym urządzeniu nie można tworzyć piosenek",
   "Ta przeglądarka nie może jeszcze tworzyć piosenek",
   "W tej przeglądarce nie można jeszcze tworzyć piosenek",
+  "Ta przeglądarka jest ustawiona tak, żeby nic nie zapisywać ze stron, więc muzycznego AI nie da się tu zapisać. W ustawieniach przeglądarki zezwól tej stronie na zapisywanie danych (pliki cookie), a potem otwórz stronę ponownie.",
+  "W przeglądarce nie ma już miejsca, żeby zachować tę piosenkę. Pobierz ją, zanim zamkniesz stronę.",
 ];
 
 export const patterns: string[] = [

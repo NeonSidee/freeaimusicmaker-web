@@ -196,6 +196,8 @@ export const EN: string[] = [
   "Can't make songs on this device",
   "This browser can't make songs yet",
   "Can't make songs in this browser yet",
+  "This browser is set to keep nothing from websites, so the music AI can't be saved here. Allow this site to save data (cookies) in the browser's settings, then open the page again.",
+  "There's no room left to keep this song in your browser. Download it before you close this page.",
 ];
 
 /** Text with numbers in it, matched in this order. */

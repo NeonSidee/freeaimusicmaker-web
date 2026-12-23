@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Selles seadmes ei saa laule teha",
   "See brauser ei saa veel laule teha",
   "Selles brauseris ei saa veel laule teha",
+  "See brauser on seatud nii, et see ei jäta veebisaitidelt midagi alles, seega ei saa muusika tehisintellekti siia salvestada. Luba brauseri seadetes sellel saidil andmeid (küpsiseid) salvestada ja ava leht uuesti.",
+  "Sinu brauseris pole enam ruumi selle laulu hoidmiseks. Laadi see alla, enne kui lehe sulged.",
 ];
 
 export const patterns: string[] = [

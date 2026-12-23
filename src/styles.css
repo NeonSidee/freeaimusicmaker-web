@@ -2084,6 +2084,15 @@ input[type="range"]::-moz-range-thumb {
   color: var(--muted);
   transition: color 120ms, background-color 120ms;
 }
+/* Written without spaces: the next one follows right away */
+.tword.joined {
+  margin-right: 0;
+  padding-right: 0;
+}
+.tword.joined + .tword {
+  margin-left: 0;
+  padding-left: 0;
+}
 .tword.done {
   color: var(--ink);
 }

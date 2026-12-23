@@ -194,6 +194,8 @@ export const strings: string[] = [
   "Não dá para criar músicas neste dispositivo",
   "Este navegador ainda não consegue criar músicas",
   "Ainda não dá para criar músicas neste navegador",
+  "Este navegador está configurado para não guardar nada dos sites, por isso a IA de música não pode ser salva aqui. Permita que este site salve dados (cookies) nas configurações do navegador e abra a página de novo.",
+  "Não há mais espaço para guardar esta música no seu navegador. Baixe-a antes de fechar a página.",
 ];
 
 export const patterns: string[] = [

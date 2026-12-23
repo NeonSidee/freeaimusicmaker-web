@@ -42,6 +42,21 @@ Built into the Flash WebAssembly files. https://github.com/ggml-org/llama.cpp
 == ACE-Step 1.5 (MIT), Copyright (c) 2026 ACEStep ==
 https://github.com/ace-step/ACE-Step-1.5
 
+== ONNX Runtime Web (MIT), Copyright (c) Microsoft Corporation ==
+Runs the two models that listen to a finished song, for the lyrics that light up. https://github.com/microsoft/onnxruntime
+
+== Whisper large-v3-turbo (MIT), Copyright (c) 2022 OpenAI ==
+https://github.com/openai/whisper. Browser-ready files: https://huggingface.co/onnx-community/whisper-large-v3-turbo_timestamped
+
+== Demucs (MIT), Copyright (c) Meta Platforms, Inc. and affiliates ==
+https://github.com/facebookresearch/demucs. Browser-ready file: https://huggingface.co/timcsy/demucs-web-onnx
+
+The MIT terms printed above for @zeon.net/ace-step-webgpu are the same for every entry marked (MIT).
+
+== Open Chinese Convert dictionary (Apache-2.0) ==
+A small part of its table of signs, so that lyrics in either Chinese script light up. https://github.com/BYVoid/OpenCC
+Licence text (Apache-2.0): /flash/LICENSE-ace-open-music.txt
+
 == @breezystack/lamejs (LGPL-3.0) ==
 Loaded as its own unmodified file: /assets/lamejs-*.js. Source: https://github.com/breezystack/lamejs
 
