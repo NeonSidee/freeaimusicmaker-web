@@ -51,6 +51,9 @@ https://github.com/openai/whisper. Browser-ready files: https://huggingface.co/o
 == Demucs (MIT), Copyright (c) Meta Platforms, Inc. and affiliates ==
 https://github.com/facebookresearch/demucs. Browser-ready file: https://huggingface.co/timcsy/demucs-web-onnx
 
+== Microsoft Rocketbox avatar library (MIT), Copyright (c) 2020 Microsoft ==
+The man who dances while a song is made is one of its avatars, with other colours of clothes. https://github.com/microsoft/Microsoft-Rocketbox
+
 The MIT terms printed above for @zeon.net/ace-step-webgpu are the same for every entry marked (MIT).
 
 == Open Chinese Convert dictionary (Apache-2.0) ==

@@ -820,21 +820,50 @@ details > summary::-webkit-details-marker {
   display: grid;
   gap: 10px;
 }
-.progress-row {
+/* The row of the timer, down to the bar: a man dances in it, and pushes himself off the numbers */
+.floor {
+  position: relative;
+  height: 34px;
+  margin-bottom: -10px;
+}
+#progress-time {
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 24px;
+  font-variant-numeric: tabular-nums;
+}
+.dancer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  max-width: none;
+  pointer-events: none;
+  will-change: transform;
+}
+/* What is going on, next to the way out. Room for two lines, so nothing jumps */
+.tale {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
+  gap: 14px;
+  min-height: 42px;
+  margin-bottom: -6px;
+}
+.tale .cancel-x {
+  flex: none;
+  margin: 0;
 }
 .progress-text {
   margin: 0;
   font-weight: 600;
   font-size: 15px;
+  line-height: 1.35;
 }
-#progress-time {
-  color: var(--muted);
-  font-size: 14px;
-  font-variant-numeric: tabular-nums;
+#progress-stage {
+  display: inline-block;
 }
 .bar {
   height: 10px;

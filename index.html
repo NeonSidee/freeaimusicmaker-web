@@ -414,12 +414,9 @@
         <button type="submit" class="make" id="make">Make my song</button>
         <p class="first-run small" id="first-run" hidden></p>
 
-        <div class="progress" id="progress" hidden aria-live="polite">
-          <div class="progress-row">
-            <p class="progress-text"><span id="progress-stage">Starting…</span></p>
-            <span id="progress-time"></span>
-          </div>
-          <div class="bar" aria-hidden="true"><i id="meter"></i></div>
+        <div class="progress" id="progress" hidden>
+          <div class="floor" id="floor"><span id="progress-time"></span></div>
+          <div class="bar" id="bar" role="progressbar" aria-label="Making your song…" aria-valuemin="0" aria-valuemax="100"><i id="meter"></i></div>
           <div class="setup" id="setup" hidden>
             <div class="bar thin" aria-hidden="true"><i id="setup-fill"></i></div>
             <div class="setup-row">
@@ -427,7 +424,10 @@
               <span class="small speed" id="download-speed"></span>
             </div>
           </div>
-          <button type="button" class="cancel-x" id="cancel" title="Cancel" aria-label="Cancel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          <div class="tale">
+            <p class="progress-text"><span id="progress-stage"></span></p>
+            <button type="button" class="cancel-x" id="cancel" title="Cancel" aria-label="Cancel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          </div>
         </div>
         <p class="error" id="error" role="alert" hidden></p>
         <details class="error-details small" id="error-details" hidden>
