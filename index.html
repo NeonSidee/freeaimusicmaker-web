@@ -52,6 +52,20 @@
         document.documentElement.dataset.theme = t;
       } catch (e) {}
     </script>
+    <script>
+      // The page's program or its looks did not arrive (a weak connection, or the site being updated this very
+      // moment): the page loads itself again, a few times at most
+      addEventListener("error", function (e) {
+        var el = e.target;
+        if (!el || !((el.tagName === "SCRIPT" && el.type === "module") || (el.tagName === "LINK" && el.rel === "stylesheet"))) return;
+        try {
+          var k = "songgen:again", v = (sessionStorage.getItem(k) || "0:0").split(":"), now = Date.now(), n = now - v[1] > 12e4 ? 0 : +v[0];
+          if (n > 3) return;
+          sessionStorage.setItem(k, n + 1 + ":" + now);
+          setTimeout(function () { location.reload(); }, 1000 + 2000 * n);
+        } catch (x) {}
+      }, true);
+    </script>
     <meta name="application-name" content="Free AI Music Maker" />
     <meta name="apple-mobile-web-app-title" content="AI Music Maker" />
 
