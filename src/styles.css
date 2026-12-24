@@ -1987,13 +1987,6 @@ input[type="range"]::-moz-range-thumb {
   font-size: 14px;
   color: var(--ink);
 }
-.waitlist-trap {
-  position: absolute;
-  left: -9999px;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-}
 
 /* ---------- compact lyric sheet footer ---------- */
 .optional {
