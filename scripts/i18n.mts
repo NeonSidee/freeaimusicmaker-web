@@ -3,6 +3,8 @@
 import { execSync } from "node:child_process";
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { LANGS, STRINGS } from "../src/i18n/strings.ts";
+import { makers } from "../src/landing/links.ts";
+import { PAGES } from "../src/landing/pages.ts";
 
 const SITE = "https://freeaimusicmaker.com";
 const BRAND = "Free AI Music Maker";
@@ -72,6 +74,8 @@ function localise(html: string, lang: string, column: number): string {
       .replace(/<!--langs-->[\s\S]*?<!--\/langs-->/, `<!--langs-->${switcher(lang)}<!--/langs-->`)
       .replace(/<!--langlinks-->[\s\S]*?<!--\/langlinks-->/, `<!--langlinks-->${footerLinks(lang)}<!--/langlinks-->`);
   out = out.replace(/<!--langdetect-->[\s\S]*?<!--\/langdetect-->/, `<!--langdetect-->${detect}<!--/langdetect-->`);
+  // The pages for one kind of song are in English only, and so are the links to them
+  out = out.replace(/<!--makers-->[\s\S]*?<!--\/makers-->/, column === 0 ? `<!--makers-->${makers()}<!--/makers-->` : "");
   if (column === 0) return names(out);
 
   out = out.replace('<html lang="en">', `<html lang="${code(lang)}">`);
@@ -126,7 +130,7 @@ try {
 }
 const links = `\n    <xhtml:link rel="alternate" hreflang="en" href="${SITE}/"/>${LANGS.map((l) => `\n    <xhtml:link rel="alternate" hreflang="${code(l)}" href="${SITE}/${l}/"/>`).join("")}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/"/>`;
 const pages = ["", ...LANGS.map((l) => `${l}/`)];
-const extra = ["how-it-works/", "blog/free-ai-music-no-signup/"];
+const extra = [...PAGES.map((page) => `${page.slug}/`), "free-ai-music-generators/", "how-it-works/", "blog/free-ai-music-no-signup/"];
 writeFileSync(
   "public/sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?>

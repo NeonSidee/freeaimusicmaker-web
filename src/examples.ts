@@ -5,7 +5,7 @@ export interface Example {
   readonly lyrics: string;
 }
 
-export const EXAMPLES: readonly Example[] = [
+const EVERY: readonly Example[] = [
   {
     style: "Upbeat indie pop, bright jangly guitars, punchy drums, warm female vocals, summer road-trip feel",
     lyrics:
@@ -122,6 +122,10 @@ export const EXAMPLES: readonly Example[] = [
       "[Verse]\nLook at you moving like the rhythm owns you\nEvery little step got the whole room on you\nCall your friends, tell them come outside\nTonight the city is our ride\n\n[Chorus]\nOh-oh, feel the vibe\nEverybody come alive\nOh-oh, don't you stop\nTake it all the way to the top",
   },
 ];
+
+// A page for one kind of song brings its own (see scripts/landing.mts)
+const own = document.getElementById("page-examples")?.textContent;
+export const EXAMPLES: readonly Example[] = own ? (JSON.parse(own) as Example[]) : EVERY;
 
 const LAST_KEY = "songgen:lastExample";
 

@@ -8,7 +8,8 @@ Turn lyrics into full songs with vocals, or make instrumentals and beats, for fr
 
 The website's interface:
 
-- the pages: `index.html`, `how-it-works/`, `terms/`, `blog/`
+- the pages: `index.html`, `how-it-works/`, `terms/`, `blog/`, `free-ai-music-generators/`
+- the pages for one kind of song: their words are in `src/landing/pages.ts`, and `scripts/landing.mts` writes them
 - the styles: `src/styles.css`
 - the translations into 30 languages (`src/i18n/`) and the script that writes the translated pages (`scripts/i18n.mts`)
 - a few self-contained parts of the page: the example songs, the MP3 export and the anonymous usage counter
@@ -18,15 +19,25 @@ The website's interface:
 
 The page's controller script and the music engine are not part of this repository. The engine is built on open-source projects; they are credited, with their licences, in `public/licenses.txt`.
 
-## Translated pages
+## Writing the pages
 
 ```
 npm run pages
 ```
 
-writes one folder per language (`/es/`, `/de/`, ...) from `index.html` and `src/i18n/`, and the sitemap. Needs Node 22 or newer.
+writes one folder per language (`/es/`, `/de/`, ...) from `index.html` and `src/i18n/`, the pages for one kind of song, and the sitemap. Needs Node 22 or newer.
 
 Found a wrong translation? Each language is one file in `src/i18n/langs/`, with its lines in the same order as `src/i18n/en.ts`. Open an issue or a pull request.
+
+## A song from somewhere else
+
+A link can open the maker with a song filled in, written by a friend or by an AI assistant:
+
+```
+https://freeaimusicmaker.com/#title=TITLE&sound=SOUND&lyrics=LYRICS
+```
+
+What stands after the `#` stays in the browser. All of it is explained in [llms.txt](https://freeaimusicmaker.com/llms.txt) and on [this page](https://freeaimusicmaker.com/make-a-song-with-chatgpt/).
 
 ## Licence
 

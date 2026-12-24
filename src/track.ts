@@ -33,12 +33,19 @@ const isOwn = () => {
   }
 };
 
+/** Where a visit came from. ChatGPT and others put their name into the link; apps often hide the referrer. */
+function cameFrom(): string {
+  if (document.referrer) return document.referrer;
+  const source = new URLSearchParams(location.search).get("utm_source") ?? "";
+  return /^[\w.-]{2,60}$/.test(source) ? `https://${source}/` : "";
+}
+
 export function track(type: string, props: Props = {}) {
   if (!enabled) return;
   const clean: Record<string, string | number | boolean> = {};
   for (const [key, value] of Object.entries(props)) if (value !== undefined) clean[key] = value;
   if (isOwn()) clean.own = true;
-  const body = JSON.stringify({ t: type, p: clean, r: type === "view" ? document.referrer : undefined });
+  const body = JSON.stringify({ t: type, p: clean, r: type === "view" ? cameFrom() : undefined });
   try {
     // sendBeacon survives the page closing; fetch keepalive is the fallback
     if (!navigator.sendBeacon?.(ENDPOINT, new Blob([body], { type: "text/plain" }))) {

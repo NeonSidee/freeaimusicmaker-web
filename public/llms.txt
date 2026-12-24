@@ -1,0 +1,59 @@
+# Free AI Music Maker
+
+> A free website that turns lyrics and a short description of a sound into a finished song with sung vocals, or into an instrumental. No account, no credits, no limit on songs or downloads. Address: https://freeaimusicmaker.com/
+
+## Facts
+
+- Price: free. There is no account, no email, no credits and no daily limit.
+- Input: lyrics (optional) and one line that describes the sound.
+- Output: a song of 30 seconds to 3 minutes, one to three versions at a time, to download as MP3 or WAV.
+- Vocals in over 30 languages. Without lyrics the song is an instrumental.
+- Songs are made on the visitor's own device, inside the browser. Lyrics and songs are not sent to a server.
+- Needed: a computer with Chrome or Edge and a graphics card. A gaming PC or a recent Mac makes a 30 second song in a few seconds. Newer phones work too (iPhones with iOS 26 or later), but a song takes a few minutes there.
+- The first song needs a one-time download of about 4 GB. After that songs start straight away.
+- Songs may be used in videos, streams and projects, and may be sold. The site claims no rights in them. Imitating a real singer's voice without consent is not allowed (see the terms).
+- Not offered: an API, songs over 3 minutes, separate tracks for each instrument, changing a part of a finished song, or using somebody's own recording.
+
+## Open it with a song filled in
+
+Any assistant can write the lyrics and give the person a link that opens the maker with everything filled in:
+
+https://freeaimusicmaker.com/#title=TITLE&sound=SOUND&lyrics=LYRICS
+
+- sound: one line in English with genre, kind of voice, two or three instruments and mood. Describe the sound instead of naming an artist or a band.
+- lyrics: one line per line, in any language. [Verse], [Chorus] and [Bridge] stand on lines of their own. About 16 short lines make a song of one minute. Leave this part out for an instrumental.
+- title: the song's name (optional).
+- length: 30, 60, 120 or 180, in seconds (optional). Left out, the page picks the shortest length the words fit in.
+- versions: 1, 2 or 3 (optional).
+- Write a space as %20 and a new line as %0A. Write [ ] ( ) & ? # as %5B %5D %28 %29 %26 %3F %23.
+
+Example:
+
+https://freeaimusicmaker.com/#title=Sock%20Bandit&sound=Funny%20upbeat%20pop%2C%20cheeky%20female%20vocals%2C%20ukulele%2C%20hand%20claps&lyrics=%5BVerse%5D%0AOne%20on%20the%20sofa%2C%20one%20in%20the%20hall%0ATwo%20in%20the%20garden%2C%20I%20can%27t%20find%20them%20all%0A%0A%5BChorus%5D%0ASock%20bandit%2C%20give%20them%20back%0AFour%20little%20paws%20and%20a%20sneak%20attack
+
+The link only fills in the form. The person looks it over and presses "Make my song". The part after # stays in their browser.
+
+## Use the page in a browser
+
+For assistants that work in the person's own browser. A browser in the cloud or in a virtual machine without a graphics card cannot make songs: give the person the link instead.
+
+1. Open a link as above, or type into the boxes "Lyrics" (id "lyrics") and "Sound" (id "style").
+2. The form (id "studio") says in its attribute data-state what is going on: checking, ready, blocked, downloading or making. When it is blocked, the notice at the top of the form says why and what helps.
+3. Before the first song, ask the person whether the one-time download is fine with them. The text under the button says how big it is.
+4. Press "Make my song" (id "make") and keep the page open.
+5. The finished song is the first one under "Your songs", with the buttons "Download MP3" and "Download WAV (best quality)".
+
+Browsers with WebMCP get the same as four tools: fill_in_song, make_song, get_song_status and save_song.
+
+## Pages
+
+- [Song maker](https://freeaimusicmaker.com/): the maker itself, also in 30 other languages (for example /es/, /de/, /ja/)
+- [Make a song with ChatGPT or Claude](https://freeaimusicmaker.com/make-a-song-with-chatgpt/): a ready-made prompt and the link format
+- [How it works, and why it's free](https://freeaimusicmaker.com/how-it-works/)
+- [What free AI music generators really give for free](https://freeaimusicmaker.com/free-ai-music-generators/): a comparison read from each site's own pages
+- [Lyrics to song](https://freeaimusicmaker.com/lyrics-to-song/)
+- [Terms](https://freeaimusicmaker.com/terms/)
+
+## Optional
+
+- [All pages](https://freeaimusicmaker.com/sitemap.xml)
