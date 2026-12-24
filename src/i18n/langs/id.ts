@@ -298,6 +298,8 @@ export const strings: string[] = [
   "Bisakah ChatGPT atau Claude menulis liriknya untuk saya?",
   "Bisa. Katakan lagumu tentang apa, lalu kamu dapat lirik dan tautan yang membukanya di sini, sudah terisi. Setelah itu tinggal tekan Buat laguku.",
   "Coba dengan ChatGPT atau Claude (dalam bahasa Inggris)",
+  "Halaman ini tertutup sebelum lagunya selesai. Biarkan tetap terbuka dengan layar menyala sampai lagunya jadi.",
+  "Tekan “Buat laguku” dan prosesnya berlanjut dari tempat berhenti.",
 ];
 
 export const patterns: string[] = [
@@ -317,4 +319,5 @@ export const patterns: string[] = [
   "Ada yang salah saat membuat lagu: $1",
   "“{1}” butuh unduhan tersendiri, sekali saja (sekitar $2 GB), jadi lagu pertamanya butuh beberapa menit lebih lama.",
   "Perbarui $1 Anda ke $2 26 untuk membuat lagu di sini, atau buka halaman ini di komputer.",
+  "Musik 30 detik butuh sekitar $1 menit.",
 ];

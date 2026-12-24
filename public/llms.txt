@@ -21,7 +21,7 @@ Any assistant can write the lyrics and give the person a link that opens the mak
 https://freeaimusicmaker.com/#title=TITLE&sound=SOUND&lyrics=LYRICS
 
 - sound: one line in English with genre, kind of voice, two or three instruments and mood. Describe the sound instead of naming an artist or a band.
-- lyrics: one line per line, in any language. [Verse], [Chorus] and [Bridge] stand on lines of their own. About 10 lines make one minute, 20 lines two minutes, 28 lines three. Leave this part out for an instrumental.
+- lyrics: one line per line, in any language. [Verse], [Chorus] and [Bridge] stand on lines of their own. About 10 lines make one minute, 20 lines two minutes, 28 lines three. Rap is quicker, about 16 lines a minute. Leave this part out for an instrumental.
 - title: the song's name (optional).
 - length: 30, 60, 120 or 180, in seconds (optional). Left out, the page picks the shortest length the words fit in.
 - versions: 1, 2 or 3 (optional).

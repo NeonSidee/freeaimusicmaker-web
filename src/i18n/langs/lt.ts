@@ -298,6 +298,8 @@ export const strings: string[] = [
   "Ar ChatGPT arba Claude gali parašyti žodžius už mane?",
   "Taip. Pasakykite, apie ką jūsų daina, ir gausite žodžius bei nuorodą, kuri juos atidarys čia, jau įrašytus. Tada tereikia paspausti „Kurti dainą“.",
   "Išbandyti su ChatGPT arba Claude (anglų kalba)",
+  "Šis puslapis buvo uždarytas, kol daina dar nebuvo baigta. Laikykite jį atidarytą ir ekraną įjungtą, kol daina bus baigta.",
+  "Paspauskite „Kurti dainą“ ir kūrimas tęsis nuo ten, kur sustojo.",
 ];
 
 export const patterns: string[] = [
@@ -317,4 +319,5 @@ export const patterns: string[] = [
   "Kuriant dainą kažkas nepavyko: $1",
   "„{1}“ reikia atskiro vienkartinio atsisiuntimo (apie $2 GB), todėl pirma daina užtruks keliomis minutėmis ilgiau.",
   "Kad čia kurtumėte dainas, atnaujinkite savo „$1“ į $2 26 arba atidarykite puslapį kompiuteryje.",
+  "30 sekundžių muzikos kuriama apie $1 min.",
 ];

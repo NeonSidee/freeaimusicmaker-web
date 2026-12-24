@@ -300,6 +300,8 @@ export const EN: string[] = [
   "Can ChatGPT or Claude write the lyrics for me?",
   "Yes. Say what your song is about, and you get the lyrics and a link that opens them here, filled in. Then you just press Make my song.",
   "Try it with ChatGPT or Claude",
+  "This page was closed before the song was done. Keep it open, with the screen on, until the song is finished.",
+  "Press Make my song and it carries on from where it stopped.",
 ];
 
 /** Text with numbers in it, matched in this order. */
@@ -320,4 +322,5 @@ export const EN_PATTERNS: RegExp[] = [
   /^Something went wrong while making the song: (.+)$/,
   /^“(.+)” needs its own one-time download \(about ([\d.]+) GB\), so its first song takes a few extra minutes\.$/,
   /^Update your (iPhone|iPad) to (iOS|iPadOS) 26 to make songs here, or open this page on a computer\.$/,
+  /^30 seconds of music takes about (\d+) min\.$/,
 ];

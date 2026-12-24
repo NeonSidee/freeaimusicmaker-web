@@ -298,6 +298,8 @@ export const strings: string[] = [
   "Poate ChatGPT sau Claude să scrie versurile pentru mine?",
   "Da. Spune despre ce e melodia ta și primești versurile și un link care le deschide aici, gata completate. Apoi apeși doar pe Creează melodia.",
   "Încearcă cu ChatGPT sau Claude (în engleză)",
+  "Pagina a fost închisă înainte ca melodia să fie gata. Ține-o deschisă, cu ecranul aprins, până când melodia e gata.",
+  "Apasă „Creează melodia” și continuă de unde s-a oprit.",
 ];
 
 export const patterns: string[] = [
@@ -317,4 +319,5 @@ export const patterns: string[] = [
   "Ceva nu a mers bine în timp ce se făcea melodia: $1",
   "„{1}” are nevoie de propria descărcare unică (aproximativ $2 GB), așa că prima melodie durează câteva minute în plus.",
   "Actualizează $1 la $2 26 ca să faci melodii aici sau deschide pagina pe un computer.",
+  "30 de secunde de muzică durează cam $1 min.",
 ];

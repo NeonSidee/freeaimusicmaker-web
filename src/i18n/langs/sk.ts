@@ -298,6 +298,8 @@ export const strings: string[] = [
   "Môže za mňa text napísať ChatGPT alebo Claude?",
   "Áno. Povedzte, o čom má pieseň byť, a dostanete text a odkaz, ktorý ho tu otvorí už vyplnený. Potom už len stlačíte Vytvoriť pieseň.",
   "Vyskúšať s ChatGPT alebo Claude (v angličtine)",
+  "Táto stránka sa zavrela skôr, než bola pieseň hotová. Nechajte ju otvorenú a obrazovku zapnutú, kým nebude pieseň hotová.",
+  "Stlačte „Vytvoriť pieseň“ a bude sa pokračovať tam, kde sa skončilo.",
 ];
 
 export const patterns: string[] = [
@@ -317,4 +319,5 @@ export const patterns: string[] = [
   "Pri vytváraní piesne sa niečo pokazilo: $1",
   "„{1}“ potrebuje vlastné jednorazové stiahnutie (asi $2 GB), takže prvá pieseň potrvá o pár minút dlhšie.",
   "Aktualizujte $1 na $2 26 a môžete tu vytvárať piesne. Alebo otvorte stránku na počítači.",
+  "30 sekúnd hudby trvá asi $1 min.",
 ];

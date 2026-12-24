@@ -298,6 +298,8 @@ export const strings: string[] = [
   "Kan ChatGPT of Claude de tekst voor me schrijven?",
   "Ja. Zeg waar je nummer over gaat, en je krijgt de tekst en een link die hem hier opent, helemaal ingevuld. Daarna druk je alleen nog op Maak mijn nummer.",
   "Probeer het met ChatGPT of Claude (in het Engels)",
+  "Deze pagina werd gesloten voordat het nummer klaar was. Houd hem open, met het scherm aan, tot het nummer af is.",
+  "Druk op ‘Maak mijn nummer’ en het gaat verder waar het gestopt was.",
 ];
 
 export const patterns: string[] = [
@@ -317,4 +319,5 @@ export const patterns: string[] = [
   "Er ging iets mis bij het maken van het nummer: $1",
   "‘{1}’ heeft een eigen eenmalige download nodig (ongeveer $2 GB), dus het eerste nummer duurt een paar minuten langer.",
   "Werk je $1 bij naar $2 26 om hier nummers te maken, of open deze pagina op een computer.",
+  "30 seconden muziek duurt ongeveer $1 min.",
 ];

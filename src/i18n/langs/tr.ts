@@ -298,6 +298,8 @@ export const strings: string[] = [
   "ChatGPT veya Claude sözleri benim için yazabilir mi?",
   "Evet. Şarkının ne hakkında olduğunu söyle; sözleri ve onları burada doldurulmuş olarak açan bir bağlantıyı al. Sonra tek yapman gereken Şarkımı yap'a basmak.",
   "ChatGPT veya Claude ile dene (İngilizce)",
+  "Bu sayfa şarkı bitmeden kapandı. Şarkı bitene kadar sayfayı ve ekranı açık tut.",
+  "“Şarkımı yap” düğmesine bas, kaldığı yerden devam eder.",
 ];
 
 export const patterns: string[] = [
@@ -317,4 +319,5 @@ export const patterns: string[] = [
   "Şarkı yapılırken bir şeyler ters gitti: $1",
   "“{1}” için ayrı, tek seferlik bir indirme gerekir (yaklaşık $2 GB), bu yüzden ilk şarkı birkaç dakika daha uzun sürer.",
   "Burada şarkı yapmak için $1 cihazını $2 26 sürümüne güncelle ya da bu sayfayı bir bilgisayarda aç.",
+  "30 saniyelik müzik yaklaşık $1 dakika sürer.",
 ];

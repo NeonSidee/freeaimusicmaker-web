@@ -298,6 +298,8 @@ export const strings: string[] = [
   "Vai ChatGPT vai Claude var uzrakstīt vārdus manā vietā?",
   "Jā. Pasakiet, par ko ir jūsu dziesma, un saņemsiet tekstu un saiti, kas to atver šeit, jau aizpildītu. Tad atliek tikai nospiest „Veidot dziesmu“.",
   "Izmēģināt ar ChatGPT vai Claude (angļu valodā)",
+  "Šī lapa tika aizvērta, pirms dziesma bija gatava. Turiet to atvērtu un ekrānu ieslēgtu, līdz dziesma ir gatava.",
+  "Nospiediet „Veidot dziesmu“, un darbs turpināsies no vietas, kur apstājās.",
 ];
 
 export const patterns: string[] = [
@@ -317,4 +319,5 @@ export const patterns: string[] = [
   "Veidojot dziesmu, kaut kas nogāja greizi: $1",
   "Izvēlei “{1}” vajag savu vienreizēju lejupielādi (aptuveni $2 GB), tāpēc pirmā dziesma aizņems dažas minūtes ilgāk.",
   "Lai šeit veidotu dziesmas, atjauniniet savu $1 uz $2 26 vai atveriet lapu datorā.",
+  "30 sekundes mūzikas top apmēram $1 min.",
 ];

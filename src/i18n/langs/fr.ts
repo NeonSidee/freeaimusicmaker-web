@@ -298,6 +298,8 @@ export const strings: string[] = [
   "ChatGPT ou Claude peut-il écrire les paroles pour moi ?",
   "Oui. Dites de quoi parle votre chanson, et vous recevez les paroles et un lien qui les ouvre ici, déjà remplies. Il ne reste plus qu'à appuyer sur Créer ma chanson.",
   "Essayer avec ChatGPT ou Claude (en anglais)",
+  "Cette page s'est fermée avant la fin de la chanson. Gardez-la ouverte, écran allumé, jusqu'à ce que la chanson soit prête.",
+  "Appuyez sur « Créer ma chanson » et elle reprendra là où elle s'est arrêtée.",
 ];
 
 export const patterns: string[] = [
@@ -317,4 +319,5 @@ export const patterns: string[] = [
   "Un problème est survenu pendant la création de la chanson : $1",
   "« {1} » nécessite son propre téléchargement unique (environ $2 Go), la première chanson prend donc quelques minutes de plus.",
   "Mettez votre $1 à jour vers $2 26 pour créer des chansons ici, ou ouvrez cette page sur un ordinateur.",
+  "30 secondes de musique prennent environ $1 min.",
 ];

@@ -134,7 +134,7 @@ export const PAGES: readonly Landing[] = [
       note: "It opens in a new tab with everything asked for. Press send if it's waiting, then “Open my song” below the lyrics, and you're back here with everything filled in.",
       prompt: `Write a song for me, then give me a link that opens it in Free AI Music Maker, where it gets sung.
 
-1. Write the lyrics, in the language I use below unless I ask for another. Put [Verse], [Chorus] or [Bridge] on a line of its own above each part, and keep the lines short enough to sing in one breath. About 10 lines make one minute, 20 lines two minutes. Stay under 28 lines.
+1. Write the lyrics, in the language I use below unless I ask for another. Put [Verse], [Chorus] or [Bridge] on a line of its own above each part, and keep the lines short enough to sing in one breath. About 10 lines make one minute, 20 lines two minutes (rap is quicker: 16 lines a minute). Stay under 28 lines.
 2. Describe the sound in one line of English: genre, kind of voice, two or three instruments, mood. No names of artists or bands.
 3. Show me the lyrics. Below them put a link with the text "Open my song" and this address, with your own words in place of the capitals:
 https://freeaimusicmaker.com/#title=TITLE&sound=SOUND&lyrics=LYRICS

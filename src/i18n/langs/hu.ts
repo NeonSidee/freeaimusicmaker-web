@@ -298,6 +298,8 @@ export const strings: string[] = [
   "Megírhatja helyettem a szöveget a ChatGPT vagy a Claude?",
   "Igen. Mondd el, miről szóljon a dal, és megkapod a szöveget meg egy linket, amely itt, már kitöltve nyitja meg. Utána csak a Dal készítése gombot kell megnyomnod.",
   "Próbáld ki a ChatGPT-vel vagy a Claude-dal (angolul)",
+  "Ez az oldal bezárult, mielőtt a dal elkészült volna. Tartsd nyitva, bekapcsolt képernyővel, amíg a dal el nem készül.",
+  "Nyomd meg a „Dal készítése” gombot, és onnan folytatódik, ahol abbamaradt.",
 ];
 
 export const patterns: string[] = [
@@ -317,4 +319,5 @@ export const patterns: string[] = [
   "Hiba történt a dal készítése közben: $1",
   "A(z) „{1}” beállításhoz külön egyszeri letöltés kell (kb. $2 GB), ezért az első dal néhány perccel tovább tart.",
   "Frissítsd a készüléked ($1) $2 26-ra, hogy itt dalokat készíthess, vagy nyisd meg az oldalt számítógépen.",
+  "30 másodpercnyi zene elkészítése körülbelül $1 percig tart.",
 ];

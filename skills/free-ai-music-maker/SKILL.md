@@ -14,7 +14,7 @@ You write the song, the website sings it. If you can work in the person's own br
    - Put `[Verse]`, `[Chorus]` or `[Bridge]` on a line of its own above each part.
    - Keep every line short enough to sing in one breath, about 5 to 10 words.
    - Bring the same chorus back after each verse.
-   - About 4 lines make 30 seconds, 10 lines a minute, 20 lines two minutes. More than 28 lines do not fit in the longest song, 3 minutes.
+   - About 4 lines make 30 seconds, 10 lines a minute, 20 lines two minutes. Rap is quicker, about 16 lines a minute. More than 28 lines do not fit in the longest song, 3 minutes.
    - No lyrics at all give an instrumental.
 3. **Describe the sound** in one line of English: genre, kind of voice, two or three instruments, mood. Example: `acoustic pop, warm female vocals, piano, light drums, hopeful`. Describe the sound instead of naming an artist or a band.
 4. **Show the lyrics**, then build the link (below). Make the song yourself, or give the link with the text "Open my song".
