@@ -43,7 +43,7 @@ For assistants that work in the person's own browser. A browser in the cloud or 
 4. Press "Make my song" (id "make") and keep the page open.
 5. The finished song is the first one under "Your songs", with the buttons "Download MP3" and "Download WAV (best quality)".
 
-Browsers with WebMCP get the same as four tools: fill_in_song, make_song, get_song_status and save_song.
+Browsers with WebMCP get the same as five tools: check_device, fill_in_song, make_song, get_song_status and save_song.
 
 ## Pages
 
@@ -52,6 +52,8 @@ Browsers with WebMCP get the same as four tools: fill_in_song, make_song, get_so
 - [How it works, and why it's free](https://freeaimusicmaker.com/how-it-works/)
 - [What free AI music generators really give for free](https://freeaimusicmaker.com/free-ai-music-generators/): a comparison read from each site's own pages
 - [Lyrics to song](https://freeaimusicmaker.com/lyrics-to-song/)
+- [Unlimited AI song generator](https://freeaimusicmaker.com/unlimited-ai-song-generator/): free plans elsewhere next to this one, and why there is no limit here
+- [Local AI music generator](https://freeaimusicmaker.com/local-ai-music-generator/): runs on the visitor's own computer with nothing to install
 - [Terms](https://freeaimusicmaker.com/terms/)
 
 ## Optional

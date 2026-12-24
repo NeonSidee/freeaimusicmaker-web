@@ -195,6 +195,10 @@ What the song is about: `,
       },
       { q: "Does it work with the free ChatGPT?", a: "Yes, even without an account there. It writes the lyrics and the link just the same." },
       { q: "Can Claude make music?", a: "Claude writes the lyrics and describes the sound. With the button above it also gives you the link, and the song is made and sung here." },
+      {
+        q: "Can the AI do all of it by itself?",
+        a: "Yes, if it can work in your own browser, like Claude in Chrome. Ask it to open freeaimusicmaker.com, make a song about your topic and download it. The song is still made on your computer, so the browser has to run there.",
+      },
       { q: "Does it work with Gemini and other AIs?", a: "It should work with any AI that can write a link. Press “Copy the prompt” and paste it there." },
       {
         q: "The link opened without my lyrics. What now?",
@@ -235,6 +239,10 @@ What the song is about: `,
     },
     faq: [
       { q: "Is lyrics to song free here?", a: "Yes. No account, no credits and no limit on songs or downloads." },
+      {
+        q: "Can AI sing my lyrics?",
+        a: "Yes. Paste them, pick a sound and press Make my song. You can have the same words sung as a ballad, a rap and a rock song, and keep the one you like.",
+      },
       { q: "Can I turn a poem into a song?", a: "Yes. Paste it as it is. It helps to choose four lines that say what it's about and mark them as the chorus." },
       {
         q: "Does it change my words?",
@@ -243,6 +251,119 @@ What the song is about: `,
       { q: "Which languages can it sing?", a: "Over 30, including English, Spanish, Portuguese, French, German, Italian, Polish, Russian, Japanese, Korean and Chinese. It picks the language from your lyrics." },
       { q: "Do you keep my lyrics?", a: "No. The song is made on your own device and your lyrics never leave your browser." },
       { q: "Can I use lyrics from a famous song?", a: "Only if you have the right to. Lyrics belong to whoever wrote them, so use your own or ones you have permission for." },
+    ],
+  },
+
+  {
+    slug: "unlimited-ai-song-generator",
+    link: "Unlimited song generator",
+    title: "Unlimited AI Song Generator – Free, No Sign Up, No Credits",
+    description: "Make as many songs as you like, with vocals and your own lyrics. Unlimited AI song generator: free, no sign up, no credits, no daily limit, MP3 and WAV download.",
+    h1: "Unlimited AI Song Generator",
+    lede: "Your own lyrics, sung as many times as you like. There are no credits and no daily limit, because your own computer makes the songs.",
+    promises: ["No sign up", "No credits", "No daily limit"],
+    table: {
+      title: "Free plans elsewhere, and free here",
+      head: ["", "Most free plans", "Here"],
+      rows: [
+        ["Songs", "From 1 try a month to about 10 songs a day", "No limit"],
+        ["Account", "Usually needed", "Not needed, and no email"],
+        ["Downloads", "Often counted or switched off", "No limit, MP3 and WAV"],
+        ["Your own lyrics", "Usually yes", "Yes, in over 30 languages"],
+        ["Longest song", "Between 2 and 8 minutes", "3 minutes"],
+        ["Where songs are made", "On their servers, so any device works", "On your own computer, in Chrome or Edge"],
+        ["Before the first song", "Nothing to download", "A one-time download of about 4 GB"],
+      ],
+      note: `The numbers of each site, with links to them, are in our <a href="/free-ai-music-generators/">comparison of free AI music generators</a>, checked on 24 December 2026.`,
+    },
+    how: {
+      title: "How to make a song, and then another",
+      steps: [
+        { title: "Write or paste your words", text: "Your own lyrics, a poem, or lines from ChatGPT. Leave the box empty for an instrumental." },
+        { title: "Say how it should sound", text: "Genre, voice, an instrument or two and the mood. Tap the buttons or type it." },
+        { title: "Press Make my song", text: "Every version has a new melody. Nothing counts down, so press it again until you like what you hear." },
+      ],
+    },
+    tips: {
+      title: "What to do with no limit",
+      list: [
+        { title: "Make three at once", text: "Choose 3 songs under Versions and keep the best one." },
+        { title: "Try ideas in 30 seconds", text: "Short songs are ready first. Make the full length once the idea works." },
+        { title: "Change one thing at a time", text: "The same words with another voice, then the same voice in another genre. You'll hear what made the difference." },
+        { title: "Download the ones you love", text: "The page keeps your last 30 songs. Save the good ones as MP3 or WAV and they're yours for good." },
+      ],
+    },
+    faq: [
+      {
+        q: "Is there an AI song generator that is free and really unlimited, without signing up?",
+        a: "Yes, this one. You can make and download as many songs as you like, with no account and no daily limit.",
+      },
+      {
+        q: "How can it be unlimited?",
+        a: "Most sites make songs on their own servers and pay for each one, so they stop you after a few. Here the music AI runs on your computer, inside the page. A song costs us nothing, so we have no reason to count them.",
+      },
+      {
+        q: "What's the catch?",
+        a: "Your computer does the work. You need Chrome or Edge, a decent graphics card and a one-time download of about 4 GB. Newer phones work too, but a song takes a few minutes there.",
+      },
+      { q: "Can it sing my own lyrics?", a: "Yes, in over 30 languages. Paste your words, mark the parts with Verse and Chorus, and choose a male or female voice, a duet or a choir." },
+      { q: "Is there a watermark on the songs?", a: "No. You get the song as a clean MP3 or WAV file." },
+      {
+        q: "Can I sell the songs or use them on YouTube?",
+        a: "Yes. We don't claim any rights in your songs. Use lyrics you have the right to use, and check the rules of the platform you publish on.",
+      },
+      { q: "How long does a song take?", a: "On a gaming PC or a recent Mac, a 30 second song takes a few seconds. On a phone it takes a few minutes." },
+    ],
+  },
+
+  {
+    slug: "local-ai-music-generator",
+    link: "Local AI music generator",
+    title: "Local AI Music Generator With Vocals – Free, No Install",
+    description: "An AI music generator that runs on your own computer, with nothing to install. Songs with vocals from your lyrics, free and unlimited, and nothing is uploaded.",
+    h1: "Local AI Music Generator",
+    lede: "Songs with vocals, made on your own computer. There is nothing to install: the music AI runs inside this page, in Chrome or Edge.",
+    promises: ["Runs on your computer", "Nothing uploaded", "No sign up"],
+    table: {
+      title: "A program you install, or this page",
+      head: ["", "A program you install", "This page"],
+      rows: [
+        ["Setting it up", "Download the program, then the music AI, then connect the two", "Open the page and press Make my song"],
+        ["One-time download", "Several GB", "About 4 GB"],
+        ["Updates", "Up to you", "Done when you open the page"],
+        ["What you can change", "Nearly everything", "Sound, lyrics, voice, length, tempo and key"],
+        ["Longest song", "Often longer than ours", "3 minutes"],
+        ["Your lyrics and songs", "Stay on your computer", "Stay in your browser, on your computer"],
+      ],
+      note: `If you want to change every setting, an installed program gives you more control. If you just want to hear your song, start here. <a href="/how-it-works/">How it works</a>`,
+    },
+    how: {
+      title: "How to make AI music on your own computer",
+      steps: [
+        { title: "Open this page in Chrome or Edge", text: "Use a computer with a decent graphics card. The page looks at yours and tells you if something is missing." },
+        { title: "Write words, pick a sound", text: "Leave the lyrics out for beats and background music." },
+        { title: "Press Make my song", text: "The first time, the music AI is downloaded once, about 4 GB. After that songs start straight away." },
+      ],
+    },
+    tips: {
+      title: "Good to know",
+      list: [
+        { title: "Which computer", text: "A gaming PC or a Mac with an Apple chip is quick. Many newer laptops work too, only slower." },
+        { title: "Free space", text: "The music AI takes about 4 GB. You can delete it any time under More options." },
+        { title: "Where your songs are", text: "In this browser, on this computer. The page keeps the last 30, so download the ones you want to keep." },
+        { title: "Close other heavy programs", text: "A game or a video editor needs the same graphics card. Songs are made faster when it's free." },
+      ],
+    },
+    faq: [
+      { q: "Is there a local AI music generator with vocals?", a: "Yes. This one sings your lyrics in over 30 languages, and makes instrumentals too, all on your own computer." },
+      { q: "Do I need to install anything?", a: "No. It runs inside the page, in Chrome or Edge. The first time it downloads the music AI, about 4 GB, and your browser keeps it." },
+      {
+        q: "Does it work offline?",
+        a: "You need the internet to open the page and for the one-time download. The song itself is made on your computer, and your lyrics and songs are not sent anywhere.",
+      },
+      { q: "Which music AI does it use?", a: "Two open music models: ACE Music v1 Flash and ACE-Step 1.5." },
+      { q: "Is it like Suno, but local?", a: "You use it in a similar way: write lyrics, describe the sound, get a finished song. Suno's paid models sound more polished and make longer songs. Here you make as many as you like for free." },
+      { q: "Is it really free?", a: "Yes. Make and download as many songs as you like. You don't need an account or credits." },
     ],
   },
 

@@ -1615,6 +1615,7 @@ input[type="range"]::-moz-range-thumb {
 }
 .song-info {
   text-align: center;
+  text-wrap: balance;
 }
 .player-wrap {
   display: grid;
@@ -1710,8 +1711,15 @@ input[type="range"]::-moz-range-thumb {
     padding: 14px;
   }
   .songs-head {
-    flex-direction: column;
-    gap: 2px;
+    flex-wrap: wrap;
+    gap: 2px 12px;
+  }
+  /* The lyrics may use the card's full width */
+  .words-panel {
+    margin-inline: -12px;
+  }
+  .words-sheet {
+    padding-inline: 0;
   }
 }
 
@@ -2099,12 +2107,17 @@ input[type="range"]::-moz-range-thumb {
 }
 .words-line {
   margin: 0;
-  font-size: 15px;
+  font-size: var(--lyric, 15px); /* a little smaller where lines nearly fit: see fit() in main.ts */
+  text-wrap: balance;
   color: var(--muted);
   transition: color 200ms;
 }
 .words-line.active {
   color: var(--ink);
+}
+.words-sheet.measuring .words-line {
+  width: max-content;
+  white-space: nowrap;
 }
 .words-tag {
   margin: 10px 0 2px;
@@ -2119,6 +2132,7 @@ input[type="range"]::-moz-range-thumb {
   cursor: pointer;
   border-radius: 4px;
   padding: 0 1px;
+  margin: 0 -1px; /* the highlight's edge takes no room, so a line is as long as its words */
   transition: color 120ms, background-color 120ms;
 }
 .is-timed .word.done {
@@ -3136,41 +3150,44 @@ textarea {
   }
 }
 
-/* Narrower phones: the song card was wider than its room, so its last button and the volume were cut off.
-   The skips and the six buttons share the width there, and the seed goes below them. */
-.song,
-.song-body,
-.player-wrap {
-  grid-template-columns: minmax(0, 1fr);
-}
-@media (max-width: 427px) {
-  .transport {
-    gap: 2px;
-  }
-  .transport .play {
-    flex: none;
-    margin-inline: 4px;
+/* Phones: a song card is never wider than the screen. The skip buttons move closer together, and the seed goes up
+   beside the time, so the six buttons below share the whole row. */
+@media (max-width: 640px) {
+  .song,
+  .song-body,
+  .player-wrap {
+    grid-template-columns: minmax(0, 1fr);
   }
   .transport .seek-skip {
     flex: 0 1 34px;
-    width: auto;
     min-width: 0;
   }
   .song .actions {
-    gap: 5px;
-    padding: 6px 8px;
+    flex-wrap: nowrap;
+    gap: 6px;
   }
   .song .actions .song-btn {
-    flex: 0 0 min(42px, calc((100% - 26px) / 6));
-    width: auto;
+    flex: 1 1 0;
+    min-width: 0;
   }
   .song .actions .song-mid {
-    order: 1;
-    flex: 1 0 100%;
-    flex-direction: row;
-    gap: 10px;
+    position: absolute;
+    top: 5px;
+    inset-inline: 84px;
+    min-height: 26px;
+    gap: 0;
   }
-  .song .actions .song-mid + .song-btn.push-right {
-    margin-left: auto;
+  .song .actions .song-mid .song-credit,
+  .song .actions .song-mid .song-seed {
+    line-height: 13px;
+  }
+}
+@media (max-width: 410px) {
+  .transport {
+    gap: 0;
+  }
+  .transport .play {
+    flex: none;
+    margin-inline: 8px;
   }
 }

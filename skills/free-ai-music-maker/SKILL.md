@@ -5,7 +5,7 @@ description: Turns an idea or finished lyrics into a real song with sung vocals,
 
 # Free AI Music Maker
 
-You write the song, the website sings it. The result of this skill is a link that opens https://freeaimusicmaker.com/ with the title, the sound and the lyrics filled in. The person looks the song over and presses "Make my song".
+You write the song, the website sings it. If you can work in the person's own browser, make the finished song for them (see "Make it yourself"). Otherwise give them a link that opens https://freeaimusicmaker.com/ with the title, the sound and the lyrics filled in, and they press "Make my song".
 
 ## Steps
 
@@ -17,7 +17,7 @@ You write the song, the website sings it. The result of this skill is a link tha
    - About 4 lines make 30 seconds, 10 lines a minute, 20 lines two minutes. More than 28 lines do not fit in the longest song, 3 minutes.
    - No lyrics at all give an instrumental.
 3. **Describe the sound** in one line of English: genre, kind of voice, two or three instruments, mood. Example: `acoustic pop, warm female vocals, piano, light drums, hopeful`. Describe the sound instead of naming an artist or a band.
-4. **Show the lyrics**, then build the link (below) and give it with the text "Open my song". If you can open pages in the person's own browser, offer to do that.
+4. **Show the lyrics**, then build the link (below). Make the song yourself, or give the link with the text "Open my song".
 5. **Offer a change**: another verse, a funnier chorus, another style. Each change needs a new link.
 
 ## The link
@@ -31,6 +31,18 @@ You write the song, the website sings it. The result of this skill is a link tha
 Example:
 
     https://freeaimusicmaker.com/#title=Sock%20Bandit&sound=Funny%20upbeat%20pop%2C%20cheeky%20female%20vocals%2C%20ukulele&lyrics=%5BVerse%5D%0AOne%20on%20the%20sofa%2C%20one%20in%20the%20hall%0ATwo%20in%20the%20garden%2C%20I%20can%27t%20find%20them%20all%0A%0A%5BChorus%5D%0ASock%20bandit%2C%20give%20them%20back
+
+## Make it yourself
+
+Only in a browser on the person's own computer. A browser in the cloud has no graphics card for it.
+
+1. Open the link. The form (id `studio`) says in its attribute `data-state` what is going on. Wait for `ready`. When it says `blocked`, the notice at the top of the form says why and what helps.
+2. If the text under the button speaks of a one-time download, ask the person first. It is about 4 GB and only needed once.
+3. Press "Make my song" (id `make`) and keep the page open. The state goes to `downloading` or `making`, and back to `ready` when the song is there. A fast computer needs less than a minute, others some minutes.
+4. The newest song is the first one under "Your songs". Its buttons are "Play", "Download MP3" and "Download WAV (best quality)". Ask before you download a file.
+5. Is something off, press the button again: every version comes out different, and tries are free.
+
+In browsers with WebMCP the page offers the same as tools: `check_device`, `fill_in_song`, `make_song`, `get_song_status` and `save_song`.
 
 ## Tell the person
 
