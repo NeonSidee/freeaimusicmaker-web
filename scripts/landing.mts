@@ -1,6 +1,7 @@
 // Writes the pages for one kind of song (/ai-rap-generator/, /suno-alternative/…) from index.html and
 // src/landing/pages.ts, before every build: the full maker, with its own words around it.
 // Runs after i18n.mts, which brings index.html up to date.
+import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { makers } from "../src/landing/links.ts";
 import { PAGES } from "../src/landing/pages.ts";
@@ -227,4 +228,28 @@ for (const page of PAGES) {
   mkdirSync(page.slug, { recursive: true });
   writeFileSync(`${page.slug}/index.html`, build(page));
 }
+
+// The skill for AI assistants, and the list in which they look for one (agentskills.io). The list holds the
+// skill's fingerprint, so it is written anew with every build.
+const SKILL = "free-ai-music-maker";
+const skill = readFileSync(`public/.well-known/agent-skills/${SKILL}/SKILL.md`);
+writeFileSync(
+  "public/.well-known/agent-skills/index.json",
+  `${JSON.stringify(
+    {
+      $schema: "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+      skills: [
+        {
+          name: SKILL,
+          type: "skill-md",
+          description: /^description: (.+)$/m.exec(skill.toString("utf8"))![1],
+          url: `/.well-known/agent-skills/${SKILL}/SKILL.md`,
+          digest: `sha256:${createHash("sha256").update(skill).digest("hex")}`,
+        },
+      ],
+    },
+    null,
+    2,
+  )}\n`,
+);
 console.log(`landing: wrote ${PAGES.length} pages`);

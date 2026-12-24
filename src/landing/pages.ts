@@ -134,7 +134,7 @@ export const PAGES: readonly Landing[] = [
       note: "It opens in a new tab with everything asked for. Press send if it's waiting, then “Open my song” below the lyrics, and you're back here with everything filled in.",
       prompt: `Write a song for me, then give me a link that opens it in Free AI Music Maker, where it gets sung.
 
-1. Write the lyrics, in the language I use below unless I ask for another. Put [Verse], [Chorus] or [Bridge] on a line of its own above each part, and keep the lines short enough to sing in one breath. About 16 lines make a song of one minute.
+1. Write the lyrics, in the language I use below unless I ask for another. Put [Verse], [Chorus] or [Bridge] on a line of its own above each part, and keep the lines short enough to sing in one breath. About 10 lines make one minute, 20 lines two minutes. Stay under 28 lines.
 2. Describe the sound in one line of English: genre, kind of voice, two or three instruments, mood. No names of artists or bands.
 3. Show me the lyrics. Below them put a link with the text "Open my song" and this address, with your own words in place of the capitals:
 https://freeaimusicmaker.com/#title=TITLE&sound=SOUND&lyrics=LYRICS
@@ -182,7 +182,7 @@ What the song is about: `,
         ["length", "30, 60, 120 or 180 seconds. Left out, the page picks the shortest length the words fit in."],
         ["versions", "1, 2 or 3 different versions of the song. Left out, it's one."],
       ],
-      note: `Write a space as %20, a new line as %0A, and [ ] ( ) & ? # as %5B %5D %28 %29 %26 %3F %23. Nothing starts by itself: a person looks the song over and presses Make my song. What stands after the # never leaves their browser. <a href="#title=Sock%20Bandit&sound=Funny%20upbeat%20pop%2C%20cheeky%20female%20vocals%2C%20ukulele%2C%20hand%20claps&lyrics=%5BVerse%5D%0AOne%20on%20the%20sofa%2C%20one%20in%20the%20hall%0ATwo%20in%20the%20garden%2C%20I%20can%27t%20find%20them%20all%0A%0A%5BChorus%5D%0ASock%20bandit%2C%20give%20them%20back%0AFour%20little%20paws%20and%20a%20sneak%20attack">Try an example link</a>. The same in plain text: <a href="/llms.txt">llms.txt</a>.`,
+      note: `Write a space as %20, a new line as %0A, and [ ] ( ) & ? # as %5B %5D %28 %29 %26 %3F %23. Nothing starts by itself: a person looks the song over and presses Make my song. What stands after the # never leaves their browser. <a href="#title=Sock%20Bandit&sound=Funny%20upbeat%20pop%2C%20cheeky%20female%20vocals%2C%20ukulele%2C%20hand%20claps&lyrics=%5BVerse%5D%0AOne%20on%20the%20sofa%2C%20one%20in%20the%20hall%0ATwo%20in%20the%20garden%2C%20I%20can%27t%20find%20them%20all%0A%0A%5BChorus%5D%0ASock%20bandit%2C%20give%20them%20back%0AFour%20little%20paws%20and%20a%20sneak%20attack">Try an example link</a>. The same in plain text: <a href="/llms.txt">llms.txt</a>. As a skill for assistants that use them: <a href="/.well-known/agent-skills/free-ai-music-maker/SKILL.md">SKILL.md</a>.`,
     },
     faq: [
       {
