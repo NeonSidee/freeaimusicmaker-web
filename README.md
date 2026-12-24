@@ -30,4 +30,6 @@ Found a wrong translation? Each language is one file in `src/i18n/langs/`, with 
 
 ## Licence
 
-MIT, see `LICENSE`. The projects listed in `public/licenses.txt` keep their own licences.
+Copyright © 2026 freeaimusicmaker.com. All rights reserved, see `LICENSE`. You are welcome to look around, but please ask before you use any of it: open an issue.
+
+The projects listed in `public/licenses.txt` keep their own licences.
