@@ -8,7 +8,7 @@ const FILES = import.meta.glob<{ strings: string[]; patterns: string[] }>("./lan
 const load = FILES[`./langs/${location.pathname.split("/")[1]}.ts`];
 
 // What people wrote themselves (song titles, lyrics, sound descriptions) stays as it is
-const OWN_TEXT = ".title-text, .meta, .words-sheet, .ticker, textarea, input, [data-own]";
+const OWN_TEXT = ".title-text, .meta, .words-sheet, textarea, input, [data-own]";
 const ATTRS = ["placeholder", "title", "aria-label", "alt"] as const;
 
 const exact = new Map<string, string>();

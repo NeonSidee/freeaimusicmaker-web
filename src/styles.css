@@ -2018,7 +2018,14 @@ input[type="range"]::-moz-range-thumb {
 }
 .song-words {
   text-align: center;
+}
+/* Closed, the lyrics take no room at all */
+.song-words + .player-wrap {
+  margin-top: -12px;
   transition: margin 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.song.lyrics-open .song-words + .player-wrap {
+  margin-top: 0;
 }
 /* Closed: a small arrow at the right end of the lyrics line */
 .words-toggle {
@@ -2299,94 +2306,18 @@ input[type="range"]::-moz-range-thumb {
   cursor: not-allowed;
 }
 
-/* ---------- lyrics strip under the title while a song plays ---------- */
+/* ---------- the line under a song's title: what it is made of, and hopping notes while it plays ---------- */
 .subline {
   position: relative;
-  overflow: hidden;
   margin-top: 4px;
 }
 .subline .meta {
-  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1), opacity 450ms, filter 450ms;
+  transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms, filter 300ms;
 }
-.subline.lyrics-on .meta,
-.subline.break-on .meta {
-  transform: translateX(-45%) scale(0.92);
+.subline.is-playing .meta {
+  transform: scale(0.94);
   opacity: 0;
   filter: blur(6px);
-}
-.ticker {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  white-space: nowrap;
-  margin: 0 auto;
-  max-width: 560px;
-  transform: translateX(45%) scale(0.92);
-  opacity: 0;
-  filter: blur(6px);
-  pointer-events: none;
-  transition: transform 750ms cubic-bezier(0.34, 1.4, 0.64, 1), opacity 450ms 80ms, filter 450ms 80ms;
-  font-size: 14px;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18%, #000 82%, transparent 100%);
-  mask-image: linear-gradient(90deg, transparent 0, #000 18%, #000 82%, transparent 100%);
-}
-.subline.lyrics-on .ticker {
-  transform: none;
-  opacity: 1;
-  filter: none;
-}
-/* Words of the line pop in one after another as the lyrics arrive */
-.subline.lyrics-on .tword {
-  animation: word-in 520ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
-  animation-delay: var(--d, 0ms);
-}
-@keyframes word-in {
-  from { opacity: 0; transform: translateY(10px) scale(0.7); }
-  to { opacity: 1; transform: none; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .subline .meta, .ticker { transition: opacity 200ms; transform: none !important; filter: none !important; }
-  .subline.lyrics-on .tword { animation: none; }
-}
-.ticker-track {
-  display: inline-block;
-  will-change: transform;
-}
-.tword {
-  display: inline-block;
-  margin: 0 0.18em;
-  padding: 0 3px;
-  border-radius: 5px;
-  color: var(--muted);
-  transition: color 120ms, background-color 120ms;
-}
-/* Written without spaces: the next one follows right away */
-.tword.joined {
-  margin-right: 0;
-  padding-right: 0;
-}
-.tword.joined + .tword {
-  margin-left: 0;
-  padding-left: 0;
-}
-.tword.done {
-  color: var(--ink);
-}
-.tword.now {
-  color: #fff;
-  background: var(--brand);
-}
-.tword.missed {
-  opacity: 0.4;
-}
-.tsep {
-  display: inline-block;
-  margin: 0 0.5em;
-  color: var(--muted);
-  opacity: 0.4;
-}
-@media (prefers-reduced-motion: reduce) {
-  .tword { transition: none; }
 }
 
 #first-run {
@@ -2441,8 +2372,8 @@ input[type="range"]::-moz-range-thumb {
   stroke-linejoin: round;
 }
 
-/* Instrumental break: hopping notes in place of the lyrics */
-.break-notes {
+/* The notes themselves are moved by the song (notes.ts) */
+.song-notes {
   position: absolute;
   inset: 0;
   display: flex;
@@ -2452,40 +2383,34 @@ input[type="range"]::-moz-range-thumb {
   pointer-events: none;
   opacity: 0;
   filter: blur(4px);
-  transition: opacity 400ms, filter 400ms;
+  transition: opacity 300ms, filter 300ms;
 }
-.subline.break-on .break-notes {
+.subline.is-playing .song-notes {
   opacity: 1;
   filter: none;
 }
-.break-notes span {
+.song-notes span {
   display: inline-block;
   color: var(--brand-light, #8d85ef);
   font-size: 16px;
   line-height: 1;
+  transform: translateY(4px) rotate(-8deg);
 }
-/* Notes drop in one by one with a bounce, then keep hopping */
-.subline.break-on .break-notes span {
-  animation:
-    note-drop 600ms cubic-bezier(0.34, 1.56, 0.64, 1) both var(--d),
-    note-hop 1.2s ease-in-out calc(600ms + var(--d)) infinite;
+/* They drop in one by one with a bounce */
+.subline.is-playing .song-notes span {
+  animation: note-drop 600ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards var(--d);
 }
-.break-notes span:nth-child(1) { --d: 0ms; }
-.break-notes span:nth-child(2) { --d: 90ms; }
-.break-notes span:nth-child(3) { --d: 180ms; }
-.break-notes span:nth-child(4) { --d: 270ms; }
-.break-notes span:nth-child(5) { --d: 360ms; }
+.song-notes span:nth-child(1) { --d: 0ms; }
+.song-notes span:nth-child(2) { --d: 70ms; }
+.song-notes span:nth-child(3) { --d: 140ms; }
+.song-notes span:nth-child(4) { --d: 210ms; }
+.song-notes span:nth-child(5) { --d: 280ms; }
 @keyframes note-drop {
   from { opacity: 0; transform: translateY(-16px) scale(0.4) rotate(-30deg); }
-  to { opacity: 1; transform: translateY(4px) rotate(-8deg); }
-}
-@keyframes note-hop {
-  0%, 100% { transform: translateY(4px) rotate(-8deg); }
-  50% { transform: translateY(-5px) rotate(8deg); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .break-notes { transition: opacity 200ms; transform: none !important; }
-  .break-notes span { animation: none; }
+  .subline .meta, .song-notes { transition: none; }
+  .subline.is-playing .song-notes span { animation: none; }
 }
 
 .waitlist-row input::placeholder {
@@ -3214,33 +3139,174 @@ textarea {
 }
 
 /* ---------- a song that can be heard while the rest of it is being made ---------- */
-/* Its player, under the progress */
+/* The box under the progress: its player, and then the finished song */
 .early {
   display: grid;
-  gap: 2px;
-  margin-top: 14px;
-  padding: 12px 14px 6px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: color-mix(in srgb, var(--card) 70%, var(--bg));
-  animation: early-in 320ms ease both;
+  grid-template-columns: minmax(0, 1fr);
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
-@keyframes early-in {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
+.early .song {
+  position: relative;
+  background: var(--field);
+}
+.early .song:not(.fresh) {
+  animation: none;
+}
+.gliding {
+  overflow-y: clip;
+}
+/* A slim row of buttons in the box; in the list they are bigger */
+.early .song .actions {
+  padding: 5px 10px;
+  gap: 5px;
+}
+.early .song .actions .song-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+}
+.early .song .actions .song-btn svg {
+  width: 16px;
+  height: 16px;
+}
+.early .song .actions .song-btn .file-icon {
+  width: 22px;
+  height: 25px;
+}
+.early .song .actions .song-btn .share-icon {
+  width: 21px;
+  height: 21px;
+}
+@media (min-width: 641px) {
+  .early .song .actions .song-mid {
+    flex-direction: row;
+    gap: 12px;
   }
 }
-.early .song-credit {
+.early .song.making .song-credit {
   justify-self: center;
+  margin-block: -8px -6px;
   font-size: 11px;
   line-height: 1.6;
   color: var(--muted);
   opacity: 0.4;
   text-decoration: none;
 }
-.early .song-credit:hover {
+.early .song.making .song-credit:hover {
   opacity: 0.8;
+}
+@media (max-width: 640px) {
+  .early .song.making .song-body {
+    padding-top: 32px;
+  }
+}
+/* Its parts arrive one after the other */
+.early .song.entering {
+  animation: box-in 720ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.entering h3,
+.entering .subline,
+.entering .transport,
+.entering .player,
+.entering .song-credit,
+.entering .song-time,
+.entering .song-corner {
+  animation: part-in 620ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+.entering h3 { animation-delay: 120ms; }
+.entering .subline { animation-delay: 190ms; }
+.entering .transport { animation-delay: 240ms; }
+.entering .player { animation-delay: 330ms; }
+.entering .song-credit, .entering .song-time, .entering .song-corner { animation-delay: 480ms; }
+.entering .transport .play {
+  animation: pop-in 640ms cubic-bezier(0.34, 1.7, 0.5, 1) 280ms backwards;
+}
+.entering .player .seek {
+  animation: line-in 760ms cubic-bezier(0.22, 1, 0.36, 1) 380ms backwards;
+}
+@keyframes box-in {
+  from { transform: translateY(-18px) scale(0.93); }
+}
+@keyframes part-in {
+  from { opacity: 0; transform: translateY(16px); filter: blur(6px); }
+}
+@keyframes pop-in {
+  from { opacity: 0; transform: scale(0.2); }
+}
+@keyframes line-in {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 -10px 0 -10px); }
+}
+/* The song is done: its buttons pop in one by one */
+.early .song.fresh .song-btn {
+  animation: pop-in 460ms cubic-bezier(0.34, 1.8, 0.5, 1) backwards;
+}
+.early .song.fresh .song-btn:nth-of-type(1) { animation-delay: 160ms; }
+.early .song.fresh .song-btn:nth-of-type(2) { animation-delay: 220ms; }
+.early .song.fresh .song-btn:nth-of-type(3) { animation-delay: 280ms; }
+.early .song.fresh .song-btn:nth-of-type(4) { animation-delay: 340ms; }
+.early .song.fresh .song-btn:nth-of-type(5) { animation-delay: 400ms; }
+.early .song.fresh .song-btn:nth-of-type(6) { animation-delay: 460ms; }
+.early .song.fresh .song-mid {
+  animation: part-in 600ms ease-out 420ms backwards;
+}
+/* A light runs round its edge while the song is being made, and once more, brighter, when it is done */
+@property --turn {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+.early .song.making::after,
+.early .song.fresh::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  padding: 2px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: conic-gradient(from var(--turn), transparent 0 58%, color-mix(in srgb, var(--brand) 45%, transparent) 76%, #ff7ac8 90%, #ffd28a 96%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+.early .song.making::after {
+  opacity: 0.75;
+  animation: light-round 3.6s linear infinite;
+}
+.early .song.fresh::after {
+  opacity: 0;
+  padding: 3px;
+  animation: light-round 1.5s cubic-bezier(0.45, 0, 0.25, 1), light-out 1.5s ease-in;
+}
+@keyframes light-round {
+  to { --turn: 360deg; }
+}
+@keyframes light-out {
+  0%, 60% { opacity: 1; }
+  100% { opacity: 0; }
+}
+/* On its way down to the list */
+.songs .song.flying {
+  z-index: 5;
+  box-shadow: 0 18px 44px -14px color-mix(in srgb, var(--brand) 60%, transparent);
+}
+/* The play button glows with the beat (notes.ts) */
+.transport .play::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 50%;
+  background: var(--brand);
+  opacity: calc(var(--beat, 0) * 0.45);
+  transform: scale(calc(1 + var(--beat, 0) * 0.42));
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .early .song.entering, .entering *, .early .song.fresh .song-btn, .early .song.fresh .song-mid, .early .song::after { animation: none !important; }
 }
 /* While a song is still being made, its line is grey as far as it can be played already */
 @property --b {
@@ -3262,9 +3328,6 @@ input.seek.growing::-webkit-slider-runnable-track {
   );
 }
 @media (prefers-reduced-motion: reduce) {
-  .early {
-    animation: none;
-  }
   input.seek.growing {
     transition: none;
   }
