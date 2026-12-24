@@ -3212,3 +3212,60 @@ textarea {
     margin-inline: 8px;
   }
 }
+
+/* ---------- a song that can be heard while the rest of it is being made ---------- */
+/* Its player, under the progress */
+.early {
+  display: grid;
+  gap: 2px;
+  margin-top: 14px;
+  padding: 12px 14px 6px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--card) 70%, var(--bg));
+  animation: early-in 320ms ease both;
+}
+@keyframes early-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.early .song-credit {
+  justify-self: center;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--muted);
+  opacity: 0.4;
+  text-decoration: none;
+}
+.early .song-credit:hover {
+  opacity: 0.8;
+}
+/* While a song is still being made, its line is grey as far as it can be played already */
+@property --b {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 100%;
+}
+input.seek.growing {
+  --b: 0%;
+  transition: --b 500ms ease;
+}
+input.seek.growing::-webkit-slider-runnable-track {
+  background: linear-gradient(
+    to right,
+    var(--brand) var(--p),
+    color-mix(in srgb, var(--muted) 50%, var(--track)) var(--p),
+    color-mix(in srgb, var(--muted) 50%, var(--track)) var(--b),
+    var(--track) var(--b)
+  );
+}
+@media (prefers-reduced-motion: reduce) {
+  .early {
+    animation: none;
+  }
+  input.seek.growing {
+    transition: none;
+  }
+}

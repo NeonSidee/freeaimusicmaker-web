@@ -35,7 +35,18 @@ const isOwn = () => {
 
 /** Where a visit came from. ChatGPT and others put their name into the link; apps often hide the referrer. */
 function cameFrom(): string {
-  if (document.referrer) return document.referrer;
+  let from = document.referrer;
+  if (from.startsWith(`${location.origin}/`)) {
+    // From one of our own pages: the front page sends people on to their language and notes where they came from
+    from = "";
+    try {
+      from = sessionStorage.getItem("songgen:from") ?? "";
+      sessionStorage.removeItem("songgen:from");
+    } catch {
+      /* storage blocked */
+    }
+  }
+  if (from) return from;
   const source = new URLSearchParams(location.search).get("utm_source") ?? "";
   return /^[\w.-]{2,60}$/.test(source) ? `https://${source}/` : "";
 }

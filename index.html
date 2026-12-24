@@ -10,7 +10,7 @@
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://freeaimusicmaker.com/" />
-    <!--langdetect--><script>(function(){try{var L=["en","es","pt","fr","de","it","nl","pl","tr","ru","ja","ko","zh","id","hi","uk","lt","lv","et","sv","da","no","fi","cs","sk","hu","ro","bg","el","hr","sl"],p=location.pathname.split("/")[1],cur=L.indexOf(p)>0?p:"en",want=localStorage.getItem("songgen:lang");if(!want&&cur==="en"){var n=navigator.languages||[navigator.language||"en"];for(var i=0;i<n.length;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(c==="nb"||c==="nn")c="no";if(L.indexOf(c)>=0){want=c;break}}}if(want&&L.indexOf(want)>=0&&want!==cur&&["admin","how-it-works","blog"].indexOf(p)<0)location.replace((want==="en"?"/":"/"+want+"/")+location.search+location.hash)}catch(e){}})()</script><!--/langdetect-->
+    <!--langdetect--><script>(function(){try{var L=["en","es","pt","fr","de","it","nl","pl","tr","ru","ja","ko","zh","id","hi","uk","lt","lv","et","sv","da","no","fi","cs","sk","hu","ro","bg","el","hr","sl"],p=location.pathname.split("/")[1],cur=L.indexOf(p)>0?p:"en",want=localStorage.getItem("songgen:lang");if(!want&&cur==="en"){var n=navigator.languages||[navigator.language||"en"];for(var i=0;i<n.length;i++){var c=String(n[i]).toLowerCase().split("-")[0];if(c==="nb"||c==="nn")c="no";if(L.indexOf(c)>=0){want=c;break}}}if(want&&L.indexOf(want)>=0&&want!==cur&&["admin","how-it-works","blog"].indexOf(p)<0){try{if(document.referrer)sessionStorage.setItem("songgen:from",document.referrer)}catch(e){}location.replace((want==="en"?"/":"/"+want+"/")+location.search+location.hash)}}catch(e){}})()</script><!--/langdetect-->
     <!--alternates-->
     <link rel="alternate" hreflang="en" href="https://freeaimusicmaker.com/" />
     <link rel="alternate" hreflang="es" href="https://freeaimusicmaker.com/es/" />
@@ -566,6 +566,7 @@
             <button type="button" class="cancel-x" id="cancel" title="Cancel" aria-label="Cancel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
           </div>
         </div>
+        <div class="early" id="early" hidden></div>
         <p class="error" id="error" role="alert" hidden></p>
         <details class="error-details small" id="error-details" hidden>
           <summary>Details for support</summary>
