@@ -300,6 +300,10 @@ export const strings: string[] = [
   "Essayer avec ChatGPT ou Claude (en anglais)",
   "Cette page s'est fermée avant la fin de la chanson. Gardez-la ouverte, écran allumé, jusqu'à ce que la chanson soit prête.",
   "Appuyez sur « Créer ma chanson » et elle reprendra là où elle s'est arrêtée.",
+  "Redémarrez votre navigateur",
+  "Votre carte graphique a cessé de répondre, le navigateur l'a donc désactivée. Le redémarrage du navigateur la réactive.",
+  "Le navigateur se ferme, puis se rouvre avec vos onglets. Revenez ensuite sur cette page.",
+  "Toujours pareil ? Mettez à jour le pilote graphique et redémarrez l'ordinateur.",
 ];
 
 export const patterns: string[] = [

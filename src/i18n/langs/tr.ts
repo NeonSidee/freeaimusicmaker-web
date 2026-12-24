@@ -300,6 +300,10 @@ export const strings: string[] = [
   "ChatGPT veya Claude ile dene (İngilizce)",
   "Bu sayfa şarkı bitmeden kapandı. Şarkı bitene kadar sayfayı ve ekranı açık tut.",
   "“Şarkımı yap” düğmesine bas, kaldığı yerden devam eder.",
+  "Tarayıcını yeniden başlat",
+  "Ekran kartın yanıt vermeyi bıraktı, bu yüzden tarayıcı onu kapattı. Tarayıcı yeniden başlayınca tekrar çalışır.",
+  "Tarayıcı kapanır ve sekmelerinle yeniden açılır. Sonra bu sayfaya geri dön.",
+  "Hâlâ aynı mı? Ekran kartı sürücüsünü güncelle ve bilgisayarı yeniden başlat.",
 ];
 
 export const patterns: string[] = [

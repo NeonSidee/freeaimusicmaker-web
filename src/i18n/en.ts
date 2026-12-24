@@ -302,6 +302,10 @@ export const EN: string[] = [
   "Try it with ChatGPT or Claude",
   "This page was closed before the song was done. Keep it open, with the screen on, until the song is finished.",
   "Press Make my song and it carries on from where it stopped.",
+  "Restart your browser",
+  "Your graphics card stopped responding, so the browser switched it off. Restarting the browser turns it back on.",
+  "The browser closes and opens again with your tabs. Then come back to this page.",
+  "Still the same? Update your graphics driver and restart the computer.",
 ];
 
 /** Text with numbers in it, matched in this order. */

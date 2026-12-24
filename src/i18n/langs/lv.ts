@@ -300,6 +300,10 @@ export const strings: string[] = [
   "Izmēģināt ar ChatGPT vai Claude (angļu valodā)",
   "Šī lapa tika aizvērta, pirms dziesma bija gatava. Turiet to atvērtu un ekrānu ieslēgtu, līdz dziesma ir gatava.",
   "Nospiediet „Veidot dziesmu“, un darbs turpināsies no vietas, kur apstājās.",
+  "Restartējiet pārlūku",
+  "Videokarte pārstāja atbildēt, tāpēc pārlūks to izslēdza. Pēc pārlūka restartēšanas tā atkal darbosies.",
+  "Pārlūks aizvērsies un atkal atvērsies ar jūsu cilnēm. Pēc tam atgriezieties šajā lapā.",
+  "Joprojām tas pats? Atjauniniet videokartes draiveri un restartējiet datoru.",
 ];
 
 export const patterns: string[] = [

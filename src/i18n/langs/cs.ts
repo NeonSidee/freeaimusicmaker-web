@@ -300,6 +300,10 @@ export const strings: string[] = [
   "Vyzkoušet s ChatGPT nebo Claude (v angličtině)",
   "Tato stránka se zavřela dřív, než byla píseň hotová. Nechte ji otevřenou a obrazovku zapnutou, dokud nebude píseň hotová.",
   "Stiskněte „Vytvořit píseň“ a bude se pokračovat tam, kde se skončilo.",
+  "Restartujte prohlížeč",
+  "Vaše grafická karta přestala odpovídat, a tak ji prohlížeč vypnul. Po restartu prohlížeče bude zase fungovat.",
+  "Prohlížeč se zavře a znovu otevře i s vašimi kartami. Pak se vraťte na tuto stránku.",
+  "Pořád stejné? Aktualizujte ovladač grafiky a restartujte počítač.",
 ];
 
 export const patterns: string[] = [

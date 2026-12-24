@@ -300,6 +300,10 @@ export const strings: string[] = [
   "Prøv det med ChatGPT eller Claude (på engelsk)",
   "Siden blev lukket, før sangen var færdig. Hold den åben med skærmen tændt, til sangen er færdig.",
   "Tryk på „Lav min sang“, så fortsætter den, hvor den stoppede.",
+  "Genstart din browser",
+  "Dit grafikkort holdt op med at svare, så browseren slog det fra. Når browseren genstartes, virker det igen.",
+  "Browseren lukker og åbner igen med dine faner. Kom så tilbage til denne side.",
+  "Stadig det samme? Opdater din grafikdriver, og genstart computeren.",
 ];
 
 export const patterns: string[] = [
