@@ -130,7 +130,7 @@ try {
 }
 const links = `\n    <xhtml:link rel="alternate" hreflang="en" href="${SITE}/"/>${LANGS.map((l) => `\n    <xhtml:link rel="alternate" hreflang="${code(l)}" href="${SITE}/${l}/"/>`).join("")}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}/"/>`;
 const pages = ["", ...LANGS.map((l) => `${l}/`)];
-const extra = [...PAGES.map((page) => `${page.slug}/`), "free-ai-music-generators/", "how-it-works/", "blog/free-ai-music-no-signup/"];
+const extra = [...PAGES.map((page) => `${page.slug}/`), "free-ai-music-generators/", "how-it-works/", "press/", "blog/free-ai-music-no-signup/"];
 writeFileSync(
   "public/sitemap.xml",
   `<?xml version="1.0" encoding="UTF-8"?>

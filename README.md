@@ -8,7 +8,7 @@ Turn lyrics into full songs with vocals, or make instrumentals and beats, for fr
 
 The website's interface:
 
-- the pages: `index.html`, `how-it-works/`, `terms/`, `blog/`, `free-ai-music-generators/`
+- the pages: `index.html`, `how-it-works/`, `press/`, `terms/`, `blog/`, `free-ai-music-generators/`
 - the pages for one kind of song: their words are in `src/landing/pages.ts`, and `scripts/landing.mts` writes them
 - the styles: `src/styles.css`
 - the translations into 30 languages (`src/i18n/`) and the script that writes the translated pages (`scripts/i18n.mts`)

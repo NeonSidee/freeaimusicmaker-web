@@ -54,6 +54,7 @@ Browsers with WebMCP get the same as five tools: check_device, fill_in_song, mak
 - [Lyrics to song](https://freeaimusicmaker.com/lyrics-to-song/)
 - [Unlimited AI song generator](https://freeaimusicmaker.com/unlimited-ai-song-generator/): free plans elsewhere next to this one, and why there is no limit here
 - [Local AI music generator](https://freeaimusicmaker.com/local-ai-music-generator/): runs on the visitor's own computer with nothing to install
+- [Press](https://freeaimusicmaker.com/press/): news, facts and pictures for articles
 - [Terms](https://freeaimusicmaker.com/terms/)
 
 ## Optional
