@@ -1067,7 +1067,6 @@ details > summary::-webkit-details-marker {
 .songs {
   padding-top: 28px;
 }
-.songs h2,
 .info h2 {
   font: 700 clamp(26px, 4vw, 32px) / 1.15 var(--display);
   letter-spacing: -0.02em;
@@ -1680,24 +1679,28 @@ input[type="range"]::-moz-range-thumb {
   padding: 6px 12px;
 }
 
-/* "Your songs" is its own panel, matching the maker card above it */
-.songs {
-  margin-top: 24px;
-  padding: 20px;
-  background: color-mix(in srgb, var(--card) 55%, var(--bg));
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-}
-.songs-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  margin: 0 4px 14px;
-}
-.songs .songs-head h2 {
-  font-size: 22px;
+/* For people who have the page read to them */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
   margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* "Your songs", in the same panel as the maker, with a small split between them */
+.songs {
+  margin-top: 2px;
+  padding: 0;
+}
+.songs::before {
+  content: "";
+  display: block;
+  height: 1px;
+  width: min(220px, 60%);
+  margin: 0 auto 18px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--muted) 45%, transparent) 50%, transparent);
 }
 .songs-count {
   font-size: 13px;
@@ -1707,13 +1710,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--field);
 }
 @media (max-width: 640px) {
-  .songs {
-    padding: 14px;
-  }
-  .songs-head {
-    flex-wrap: wrap;
-    gap: 2px 12px;
-  }
   /* The lyrics may use the card's full width */
   .words-panel {
     margin-inline: -12px;
@@ -1974,6 +1970,13 @@ input[type="range"]::-moz-range-thumb {
 .transport .seek-skip {
   transition: transform 260ms cubic-bezier(0.3, 1.25, 0.5, 1) var(--delay, 0ms), opacity 180ms ease var(--delay, 0ms),
     visibility 0s linear 0s, color 120ms ease, background 120ms ease;
+}
+/* Nothing to skip to: hardly there */
+.transport.open .seek-skip.is-out {
+  opacity: 0.13;
+  cursor: default;
+  color: var(--muted);
+  background: none;
 }
 .transport:not(.open) .seek-skip {
   transform: translateX(var(--shift, 0)) scale(0.4);
@@ -2372,7 +2375,6 @@ input[type="range"]::-moz-range-thumb {
   stroke-linejoin: round;
 }
 
-/* The notes themselves are moved by the song (notes.ts) */
 .song-notes {
   position: absolute;
   inset: 0;
@@ -2398,15 +2400,22 @@ input[type="range"]::-moz-range-thumb {
 }
 /* They drop in one by one with a bounce */
 .subline.is-playing .song-notes span {
-  animation: note-drop 600ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards var(--d);
+  animation:
+    note-drop 600ms cubic-bezier(0.34, 1.56, 0.64, 1) both var(--d),
+    note-hop 1.2s ease-in-out calc(600ms + var(--d)) infinite;
 }
 .song-notes span:nth-child(1) { --d: 0ms; }
-.song-notes span:nth-child(2) { --d: 70ms; }
-.song-notes span:nth-child(3) { --d: 140ms; }
-.song-notes span:nth-child(4) { --d: 210ms; }
-.song-notes span:nth-child(5) { --d: 280ms; }
+.song-notes span:nth-child(2) { --d: 90ms; }
+.song-notes span:nth-child(3) { --d: 180ms; }
+.song-notes span:nth-child(4) { --d: 270ms; }
+.song-notes span:nth-child(5) { --d: 360ms; }
 @keyframes note-drop {
   from { opacity: 0; transform: translateY(-16px) scale(0.4) rotate(-30deg); }
+  to { opacity: 1; transform: translateY(4px) rotate(-8deg); }
+}
+@keyframes note-hop {
+  0%, 100% { transform: translateY(4px) rotate(-8deg); }
+  50% { transform: translateY(-5px) rotate(8deg); }
 }
 @media (prefers-reduced-motion: reduce) {
   .subline .meta, .song-notes { transition: none; }
@@ -3139,53 +3148,93 @@ textarea {
 }
 
 /* ---------- a song that can be heard while the rest of it is being made ---------- */
-/* The box under the progress: its player, and then the finished song */
-.early {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  list-style: none;
+/* The card of the song being made, on top of the list */
+.song {
+  --made: color-mix(in srgb, var(--muted) 50%, var(--track));
+}
+.songs .song.making .cancel-x {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  z-index: 5;
   margin: 0;
-  padding: 0;
+  width: 28px;
+  height: 28px;
 }
-.early .song {
-  position: relative;
-  background: var(--field);
+/* The progress bar on its way to being the song's line */
+.becoming {
+  position: absolute;
+  inset: 0 auto auto 0;
+  z-index: 20;
+  width: 0;
+  pointer-events: none;
 }
-.early .song:not(.fresh) {
+.becoming > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.becoming > div {
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--track);
+  box-shadow: 0 0 24px color-mix(in srgb, var(--brand) 35%, transparent);
+}
+.becoming i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+}
+.becoming span {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 24px;
+  font-variant-numeric: tabular-nums;
+}
+.becoming .cancel-x {
+  margin: 0;
+  width: 28px;
+  height: 28px;
+}
+.becoming-line .seek,
+.becoming-line .cancel-x {
+  opacity: 0;
+}
+.entering .player .seek {
+  transition: opacity 240ms ease;
+}
+.songs .song:not(.fresh) {
   animation: none;
 }
-.gliding {
-  overflow-y: clip;
-}
-/* A slim row of buttons in the box; in the list they are bigger */
-.early .song .actions {
+/* The newest song has a slim row of buttons */
+.songs .song.latest .actions {
   padding: 5px 10px;
   gap: 5px;
 }
-.early .song .actions .song-btn {
+.songs .song.latest .actions .song-btn {
   width: 32px;
   height: 32px;
   border-radius: 8px;
 }
-.early .song .actions .song-btn svg {
+.songs .song.latest .actions .song-btn svg {
   width: 16px;
   height: 16px;
 }
-.early .song .actions .song-btn .file-icon {
+.songs .song.latest .actions .song-btn .file-icon {
   width: 22px;
   height: 25px;
 }
-.early .song .actions .song-btn .share-icon {
+.songs .song.latest .actions .song-btn .share-icon {
   width: 21px;
   height: 21px;
 }
 @media (min-width: 641px) {
-  .early .song .actions .song-mid {
+  .songs .song.latest .actions .song-mid {
     flex-direction: row;
     gap: 12px;
   }
 }
-.early .song.making .song-credit {
+.songs .song.making .song-credit {
   justify-self: center;
   margin-block: -8px -6px;
   font-size: 11px;
@@ -3194,16 +3243,21 @@ textarea {
   opacity: 0.4;
   text-decoration: none;
 }
-.early .song.making .song-credit:hover {
+.songs .song.making .song-credit:hover {
   opacity: 0.8;
 }
 @media (max-width: 640px) {
-  .early .song.making .song-body {
+  .songs .song.making .song-body {
     padding-top: 32px;
   }
 }
+.song .actions,
+.song .actions .song-btn,
+.song .actions .song-btn svg {
+  transition: width 520ms cubic-bezier(0.22, 1, 0.36, 1), height 520ms cubic-bezier(0.22, 1, 0.36, 1), padding 520ms cubic-bezier(0.22, 1, 0.36, 1), background 120ms ease;
+}
 /* Its parts arrive one after the other */
-.early .song.entering {
+.songs .song.entering {
   animation: box-in 720ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 .entering h3,
@@ -3221,9 +3275,9 @@ textarea {
 .entering .player { animation-delay: 330ms; }
 .entering .song-credit, .entering .song-time, .entering .song-corner { animation-delay: 480ms; }
 .entering .transport .play {
-  animation: pop-in 640ms cubic-bezier(0.34, 1.7, 0.5, 1) 280ms backwards;
+  animation: soft-in 800ms cubic-bezier(0.22, 1, 0.36, 1) 260ms backwards;
 }
-.entering .player .seek {
+.entering:not(.landed) .player .seek {
   animation: line-in 760ms cubic-bezier(0.22, 1, 0.36, 1) 380ms backwards;
 }
 @keyframes box-in {
@@ -3231,6 +3285,9 @@ textarea {
 }
 @keyframes part-in {
   from { opacity: 0; transform: translateY(16px); filter: blur(6px); }
+}
+@keyframes soft-in {
+  from { opacity: 0; transform: scale(0.8); }
 }
 @keyframes pop-in {
   from { opacity: 0; transform: scale(0.2); }
@@ -3240,16 +3297,16 @@ textarea {
   to { clip-path: inset(0 -10px 0 -10px); }
 }
 /* The song is done: its buttons pop in one by one */
-.early .song.fresh .song-btn {
+.songs .song.fresh .song-btn {
   animation: pop-in 460ms cubic-bezier(0.34, 1.8, 0.5, 1) backwards;
 }
-.early .song.fresh .song-btn:nth-of-type(1) { animation-delay: 160ms; }
-.early .song.fresh .song-btn:nth-of-type(2) { animation-delay: 220ms; }
-.early .song.fresh .song-btn:nth-of-type(3) { animation-delay: 280ms; }
-.early .song.fresh .song-btn:nth-of-type(4) { animation-delay: 340ms; }
-.early .song.fresh .song-btn:nth-of-type(5) { animation-delay: 400ms; }
-.early .song.fresh .song-btn:nth-of-type(6) { animation-delay: 460ms; }
-.early .song.fresh .song-mid {
+.songs .song.fresh .song-btn:nth-of-type(1) { animation-delay: 160ms; }
+.songs .song.fresh .song-btn:nth-of-type(2) { animation-delay: 220ms; }
+.songs .song.fresh .song-btn:nth-of-type(3) { animation-delay: 280ms; }
+.songs .song.fresh .song-btn:nth-of-type(4) { animation-delay: 340ms; }
+.songs .song.fresh .song-btn:nth-of-type(5) { animation-delay: 400ms; }
+.songs .song.fresh .song-btn:nth-of-type(6) { animation-delay: 460ms; }
+.songs .song.fresh .song-mid {
   animation: part-in 600ms ease-out 420ms backwards;
 }
 /* A light runs round its edge while the song is being made, and once more, brighter, when it is done */
@@ -3258,8 +3315,8 @@ textarea {
   inherits: false;
   initial-value: 0deg;
 }
-.early .song.making::after,
-.early .song.fresh::after {
+.songs .song.making::after,
+.songs .song.fresh::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -3272,11 +3329,11 @@ textarea {
   -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
 }
-.early .song.making::after {
+.songs .song.making::after {
   opacity: 0.75;
   animation: light-round 3.6s linear infinite;
 }
-.early .song.fresh::after {
+.songs .song.fresh::after {
   opacity: 0;
   padding: 3px;
   animation: light-round 1.5s cubic-bezier(0.45, 0, 0.25, 1), light-out 1.5s ease-in;
@@ -3288,25 +3345,27 @@ textarea {
   0%, 60% { opacity: 1; }
   100% { opacity: 0; }
 }
-/* On its way down to the list */
-.songs .song.flying {
-  z-index: 5;
-  box-shadow: 0 18px 44px -14px color-mix(in srgb, var(--brand) 60%, transparent);
+/* The liquid that swells with the music (notes.ts): behind everything in the card, above its row of buttons */
+.song-body {
+  position: relative;
 }
-/* The play button glows with the beat (notes.ts) */
-.transport .play::before {
-  content: "";
+.liquid {
   position: absolute;
   inset: 0;
-  z-index: -1;
-  border-radius: 50%;
-  background: var(--brand);
-  opacity: calc(var(--beat, 0) * 0.45);
-  transform: scale(calc(1 + var(--beat, 0) * 0.42));
+  width: 100%;
+  height: 100%;
+  color: var(--brand);
   pointer-events: none;
 }
+.song-body > :not(.liquid) {
+  position: relative;
+  z-index: 1;
+}
+.song > .song-time {
+  z-index: 3;
+}
 @media (prefers-reduced-motion: reduce) {
-  .early .song.entering, .entering *, .early .song.fresh .song-btn, .early .song.fresh .song-mid, .early .song::after { animation: none !important; }
+  .songs .song.entering, .entering *, .songs .song.fresh .song-btn, .songs .song.fresh .song-mid, .songs .song::after { animation: none !important; }
 }
 /* While a song is still being made, its line is grey as far as it can be played already */
 @property --b {
@@ -3319,13 +3378,7 @@ input.seek.growing {
   transition: --b 500ms ease;
 }
 input.seek.growing::-webkit-slider-runnable-track {
-  background: linear-gradient(
-    to right,
-    var(--brand) var(--p),
-    color-mix(in srgb, var(--muted) 50%, var(--track)) var(--p),
-    color-mix(in srgb, var(--muted) 50%, var(--track)) var(--b),
-    var(--track) var(--b)
-  );
+  background: linear-gradient(to right, var(--brand) var(--p), var(--made) var(--p), var(--made) var(--b), var(--track) var(--b));
 }
 @media (prefers-reduced-motion: reduce) {
   input.seek.growing {
