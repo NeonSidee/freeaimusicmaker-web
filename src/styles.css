@@ -3345,7 +3345,7 @@ textarea {
   0%, 60% { opacity: 1; }
   100% { opacity: 0; }
 }
-/* The liquid that swells with the music (notes.ts): behind everything in the card, above its row of buttons */
+/* The liquid that swells with the music (liquid.ts): behind everything in the card, above its row of buttons */
 .song-body {
   position: relative;
 }
@@ -3363,6 +3363,45 @@ textarea {
 }
 .song > .song-time {
   z-index: 3;
+}
+/* The play button is its core then */
+.is-liquid .transport .play,
+.is-liquid .transport .play:hover {
+  background: transparent;
+}
+.is-liquid .seek-skip,
+.is-liquid .ptime,
+.is-liquid .song-notes span,
+.is-liquid .words-tag {
+  color: var(--ink);
+}
+.song:has(.is-liquid) > .song-time,
+.song:has(.is-liquid) .words-toggle {
+  color: var(--ink);
+}
+.ptime,
+.song-notes span {
+  transition: color 300ms ease;
+}
+/* Barely there: the newest song, and then the others */
+.song-list::before {
+  content: "";
+  order: 1;
+  height: 1px;
+  width: 44px;
+  margin: 6px auto;
+  border-radius: 1px;
+  background: color-mix(in srgb, var(--muted) 40%, transparent);
+}
+.song-list:not(:has(> .song:nth-child(2)))::before {
+  display: none;
+}
+.song-list > .song {
+  order: 2;
+}
+.song-list > .song.latest,
+.song-list > .song.making {
+  order: 0;
 }
 @media (prefers-reduced-motion: reduce) {
   .songs .song.entering, .entering *, .songs .song.fresh .song-btn, .songs .song.fresh .song-mid, .songs .song::after { animation: none !important; }
