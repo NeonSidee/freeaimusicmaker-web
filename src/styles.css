@@ -3365,6 +3365,9 @@ textarea {
   z-index: 3;
 }
 /* The play button is its core then */
+.transport .play {
+  transition: background-color 250ms ease;
+}
 .is-liquid .transport .play,
 .is-liquid .transport .play:hover {
   background: transparent;
@@ -3391,7 +3394,7 @@ textarea {
   width: 44px;
   margin: 6px auto;
   border-radius: 1px;
-  background: color-mix(in srgb, var(--muted) 40%, transparent);
+  background: color-mix(in srgb, var(--muted) 16%, transparent);
 }
 .song-list:not(:has(> .song:nth-child(2)))::before {
   display: none;
