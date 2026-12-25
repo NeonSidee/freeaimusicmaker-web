@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Kaj potrebujem za uporabo?",
   "Računalnik s Chromom ali Edgeom. Najhitreje deluje na igralnem računalniku ali novejšem Macu. Delujejo tudi novejši telefoni, a tam pesem traja nekaj minut.",
   "Zakaj prva pesem traja dlje?",
-  "Prvič je potreben enkraten prenos približno 4 GB. Nato se vsaka pesem začne takoj.",
+  "Prvič je potreben enkraten prenos približno 2–4 GB. Nato se vsaka pesem začne takoj.",
   "Ali lahko uporabljam pesmi, ki jih ustvarim?",
   "Vsako pesem lahko prenesete kot MP3 ali WAV in jo uporabite v svojih videoposnetkih, prenosih v živo in projektih. Svoje pesmi lahko tudi prodajate: do njih ne uveljavljamo nobenih pravic. Uporabljajte besedila, za katera imate pravice, in preverite pravila platform, kjer objavljate, saj imajo nekatere pravila za glasbo, ustvarjeno z AI.",
   "Je moje besedilo zasebno?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Vaša grafična kartica se je nehala odzivati, zato jo je brskalnik izklopil. Po ponovnem zagonu brskalnika bo spet delovala.",
   "Brskalnik se zapre in znova odpre z vašimi zavihki. Nato se vrnite na to stran.",
   "Še vedno enako? Posodobite gonilnik grafične kartice in znova zaženite računalnik.",
+  "Odpri v Chromu",
+  "Pošljite to povezavo v računalnik:",
+  "Tam jo odprite v brskalniku Chrome ali Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "»{1}« potrebuje svoj enkraten prenos (približno $2 GB), zato prva pesem traja nekaj minut dlje.",
   "Posodobite svoj $1 na $2 26, da boste lahko tukaj ustvarjali pesmi, ali odprite stran na računalniku.",
   "30 sekund glasbe traja približno $1 min.",
+  "Enkraten prenos: $1 % ($2 od približno $3), še približno $4 min. Pustite zavihek odprt.",
+  "Preostanek prenosa potrebuje približno $1 prostega prostora.",
 ];

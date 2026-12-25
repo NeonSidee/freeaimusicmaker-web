@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Cosa mi serve per usarlo?",
   "Un computer con Chrome o Edge. Un PC da gaming o un Mac recente è il più veloce. Funzionano anche i telefoni più nuovi, ma lì una canzone richiede qualche minuto.",
   "Perché la prima canzone richiede più tempo?",
-  "La prima volta c'è un download una tantum di circa 4 GB. Dopo, ogni canzone parte subito.",
+  "La prima volta c'è un download una tantum di circa 2–4 GB. Dopo, ogni canzone parte subito.",
   "Posso usare le canzoni che creo?",
   "Puoi scaricare ogni canzone in MP3 o WAV e usarla nei tuoi video, live e progetti. Puoi anche vendere le tue canzoni: non rivendichiamo alcun diritto su di esse. Usa testi di cui hai i diritti e controlla le regole delle piattaforme dove pubblichi: alcune hanno norme sulla musica creata con l'IA.",
   "Il mio testo resta privato?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "La tua scheda grafica ha smesso di rispondere, quindi il browser l'ha disattivata. Riavviando il browser torna a funzionare.",
   "Il browser si chiude e si riapre con le tue schede. Poi torna su questa pagina.",
   "È ancora così? Aggiorna il driver grafico e riavvia il computer.",
+  "Apri in Chrome",
+  "Invia questo link a un computer:",
+  "Aprilo lì in Chrome o Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "“{1}” richiede un suo download una tantum (circa $2 GB), quindi per la prima canzone ci vuole qualche minuto in più.",
   "Aggiorna il tuo $1 a $2 26 per creare canzoni qui, oppure apri questa pagina su un computer.",
   "30 secondi di musica richiedono circa $1 min.",
+  "Download una tantum: $1% ($2 di circa $3), mancano circa $4 min. Tieni aperta questa scheda.",
+  "Il resto del download richiede circa $1 di spazio libero.",
 ];

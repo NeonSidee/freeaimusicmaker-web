@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Vad behöver jag för att använda den?",
   "En dator med Chrome eller Edge. Snabbast går det på en speldator eller en nyare Mac. Nyare telefoner fungerar också, men där tar en låt några minuter.",
   "Varför tar den första låten längre tid?",
-  "Första gången behövs en engångsnedladdning på cirka 4 GB. Efter det startar varje låt direkt.",
+  "Första gången behövs en engångsnedladdning på cirka 2–4 GB. Efter det startar varje låt direkt.",
   "Får jag använda låtarna jag gör?",
   "Du kan ladda ner varje låt som MP3 eller WAV och använda den i dina videor, streams och projekt. Du får också sälja dina låtar: vi gör inte anspråk på några rättigheter till dem. Använd text som du har rätt att använda och kolla reglerna på plattformarna där du publicerar, eftersom vissa har regler för AI-skapad musik.",
   "Är min text privat?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Ditt grafikkort slutade svara, så webbläsaren stängde av det. När webbläsaren startas om är det på igen.",
   "Webbläsaren stängs och öppnas igen med dina flikar. Kom sedan tillbaka till den här sidan.",
   "Fortfarande likadant? Uppdatera grafikdrivrutinen och starta om datorn.",
+  "Öppna i Chrome",
+  "Skicka den här länken till en dator:",
+  "Öppna den där i Chrome eller Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "”{1}” behöver en egen engångsnedladdning (cirka $2 GB), så den första låten tar några minuter extra.",
   "Uppdatera din $1 till $2 26 för att göra låtar här, eller öppna sidan på en dator.",
   "30 sekunder musik tar ungefär $1 min.",
+  "Engångsnedladdning: $1 % ($2 av cirka $3), cirka $4 min kvar. Håll fliken öppen.",
+  "Resten av nedladdningen behöver cirka $1 ledigt utrymme.",
 ];

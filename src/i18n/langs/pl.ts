@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Czego potrzebuję?",
   "Komputera z Chrome lub Edge. Najszybciej działa na komputerze do gier lub nowym Macu. Nowsze telefony też działają, ale tam piosenka powstaje kilka minut.",
   "Dlaczego pierwsza piosenka trwa dłużej?",
-  "Za pierwszym razem jest jednorazowe pobranie około 4 GB. Potem każda piosenka startuje od razu.",
+  "Za pierwszym razem jest jednorazowe pobranie około 2–4 GB. Potem każda piosenka startuje od razu.",
   "Czy mogę używać stworzonych piosenek?",
   "Możesz pobrać każdą piosenkę jako MP3 lub WAV i używać jej w filmach, streamach i projektach. Możesz też sprzedawać swoje piosenki: nie rościmy sobie do nich żadnych praw. Używaj tekstów, do których masz prawa, i sprawdź zasady platform, na których publikujesz, bo niektóre mają reguły dotyczące muzyki AI.",
   "Czy mój tekst jest prywatny?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Twoja karta graficzna przestała odpowiadać, więc przeglądarka ją wyłączyła. Po ponownym uruchomieniu przeglądarki znów będzie działać.",
   "Przeglądarka zamknie się i otworzy ponownie z otwartymi kartami. Potem wróć na tę stronę.",
   "Nadal to samo? Zaktualizuj sterownik grafiki i uruchom ponownie komputer.",
+  "Otwórz w Chrome",
+  "Wyślij ten link na komputer:",
+  "Otwórz go tam w Chrome lub Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "„{1}” wymaga osobnego jednorazowego pobrania (około $2 GB), więc pierwsza piosenka potrwa kilka minut dłużej.",
   "Zaktualizuj $1 do $2 26, aby tworzyć tu piosenki, albo otwórz stronę na komputerze.",
   "30 sekund muzyki powstaje około $1 min.",
+  "Jednorazowe pobieranie: $1% ($2 z około $3), jeszcze około $4 min. Nie zamykaj tej karty.",
+  "Reszta pobierania wymaga około $1 wolnego miejsca.",
 ];

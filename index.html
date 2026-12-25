@@ -54,14 +54,21 @@
     </script>
     <script>
       // The page's program or its looks did not arrive (a weak connection, or the site being updated this very
-      // moment): the page loads itself again, a few times at most
+      // moment): the page loads itself again, a few times at most. Only for this site's own files: one that a
+      // browser add-on or an app put into the page and that did not arrive is no reason to load the page again
       addEventListener("error", function (e) {
         var el = e.target;
         if (!el || !((el.tagName === "SCRIPT" && el.type === "module") || (el.tagName === "LINK" && el.rel === "stylesheet"))) return;
         try {
+          var url = String(el.src || el.href || ""), own = url.indexOf(location.origin + "/") === 0;
+          // What it was, for the stats: the site's own file by its path, anyone else's by its host only
+          var seen = (el.tagName === "LINK" ? "style " : "script ") + (own ? url.slice(location.origin.length).split("?")[0] : url.split("/").slice(0, 3).join("/")).slice(0, 90);
+          (window.__missed = window.__missed || []).push(seen);
+          if (!own) return;
           var k = "songgen:again", v = (sessionStorage.getItem(k) || "0:0").split(":"), now = Date.now(), n = now - v[1] > 12e4 ? 0 : +v[0];
           if (n > 3) return;
           sessionStorage.setItem(k, n + 1 + ":" + now);
+          sessionStorage.setItem("songgen:missed", seen);
           setTimeout(function () { location.reload(); }, 1000 + 2000 * n);
         } catch (x) {}
       }, true);
@@ -251,7 +258,7 @@
       "name": "Why does the first song take longer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The first time, there is a one-time download of about 4 GB. After that, every song starts straight away."
+        "text": "The first time, there is a one-time download of about 2 to 4 GB. After that, every song starts straight away."
       }
     },
     {
@@ -283,7 +290,7 @@
         <span>freeaimusicmaker<span class="tld">.com</span></span>
       </a>
       <div class="top-right">
-        <!--langs--><details class="lang-menu" data-own><summary class="icon-btn" aria-label="Language: English" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.75 12h18.5M12 2.75c2.6 2.6 3.9 5.7 3.9 9.25S14.6 18.65 12 21.25M12 2.75C9.4 5.35 8.1 8.45 8.1 12s1.3 6.65 3.9 9.25" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lang-code">EN</span></summary><ul><li><span aria-current="page">English</span></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/da/" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="/no/" hreflang="no" lang="no" data-lang="no">Norsk</a></li><li><a href="/fi/" hreflang="fi" lang="fi" data-lang="fi">Suomi</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/hu/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/ro/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/bg/" hreflang="bg" lang="bg" data-lang="bg">Български</a></li><li><a href="/el/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/hr/" hreflang="hr" lang="hr" data-lang="hr">Hrvatski</a></li><li><a href="/sl/" hreflang="sl" lang="sl" data-lang="sl">Slovenščina</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/lt/" hreflang="lt" lang="lt" data-lang="lt">Lietuvių</a></li><li><a href="/lv/" hreflang="lv" lang="lv" data-lang="lv">Latviešu</a></li><li><a href="/et/" hreflang="et" lang="et" data-lang="et">Eesti</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li></ul></details><!--/langs-->
+        <!--langs--><details class="lang-menu" data-own><summary class="icon-btn" aria-label="EN, Language: English" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.75 12h18.5M12 2.75c2.6 2.6 3.9 5.7 3.9 9.25S14.6 18.65 12 21.25M12 2.75C9.4 5.35 8.1 8.45 8.1 12s1.3 6.65 3.9 9.25" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span class="lang-code">EN</span></summary><ul><li><span aria-current="page">English</span></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/da/" hreflang="da" lang="da" data-lang="da">Dansk</a></li><li><a href="/no/" hreflang="no" lang="no" data-lang="no">Norsk</a></li><li><a href="/fi/" hreflang="fi" lang="fi" data-lang="fi">Suomi</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/hu/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/ro/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/bg/" hreflang="bg" lang="bg" data-lang="bg">Български</a></li><li><a href="/el/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/hr/" hreflang="hr" lang="hr" data-lang="hr">Hrvatski</a></li><li><a href="/sl/" hreflang="sl" lang="sl" data-lang="sl">Slovenščina</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/lt/" hreflang="lt" lang="lt" data-lang="lt">Lietuvių</a></li><li><a href="/lv/" hreflang="lv" lang="lv" data-lang="lv">Latviešu</a></li><li><a href="/et/" hreflang="et" lang="et" data-lang="et">Eesti</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="/id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li></ul></details><!--/langs-->
         <button type="button" class="theme-btn" id="theme-btn" aria-label="Switch to dark mode">
           <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
           <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.8v2.2M12 19v2.2M2.8 12h2.2M19 12h2.2M5.5 5.5l1.6 1.6M16.9 16.9l1.6 1.6M5.5 18.5l1.6-1.6M16.9 7.1l1.6-1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -674,7 +681,7 @@
         </details>
         <details>
           <summary><h3>Why does the first song take longer?</h3></summary>
-          <p>The first time, there is a one-time download of about 4 GB. After that, every song starts straight away.</p>
+          <p>The first time, there is a one-time download of about 2 to 4 GB. After that, every song starts straight away.</p>
         </details>
         <details>
           <summary><h3>Can I use the songs I make?</h3></summary>

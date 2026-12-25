@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Kas vajadzīgs, lai to lietotu?",
   "Dators ar Chrome vai Edge. Visātrāk darbojas spēļu datorā vai jaunā Mac. Arī jaunāki telefoni der, bet tur dziesma top dažas minūtes.",
   "Kāpēc pirmā dziesma top ilgāk?",
-  "Pirmajā reizē vajag vienreizēju aptuveni 4 GB lejupielādi. Pēc tam katra dziesma sākas uzreiz.",
+  "Pirmajā reizē vajag vienreizēju aptuveni 2–4 GB lejupielādi. Pēc tam katra dziesma sākas uzreiz.",
   "Vai varu izmantot izveidotās dziesmas?",
   "Katru dziesmu varat lejupielādēt MP3 vai WAV formātā un izmantot savos video, tiešraidēs un projektos. Savas dziesmas varat arī pārdot: mēs nepretendējam uz nekādām tiesībām uz tām. Izmantojiet tekstus, kurus jums ir tiesības izmantot, un pārbaudiet to platformu noteikumus, kur publicējat: dažām ir noteikumi par MI veidotu mūziku.",
   "Vai mans teksts ir privāts?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Videokarte pārstāja atbildēt, tāpēc pārlūks to izslēdza. Pēc pārlūka restartēšanas tā atkal darbosies.",
   "Pārlūks aizvērsies un atkal atvērsies ar jūsu cilnēm. Pēc tam atgriezieties šajā lapā.",
   "Joprojām tas pats? Atjauniniet videokartes draiveri un restartējiet datoru.",
+  "Atvērt pārlūkā Chrome",
+  "Nosūtiet šo saiti uz datoru:",
+  "Atveriet to tur pārlūkā Chrome vai Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "Izvēlei “{1}” vajag savu vienreizēju lejupielādi (aptuveni $2 GB), tāpēc pirmā dziesma aizņems dažas minūtes ilgāk.",
   "Lai šeit veidotu dziesmas, atjauniniet savu $1 uz $2 26 vai atveriet lapu datorā.",
   "30 sekundes mūzikas top apmēram $1 min.",
+  "Vienreizēja lejupielāde: $1% ($2 no aptuveni $3), atlikušas aptuveni $4 min. Neaizveriet šo cilni.",
+  "Atlikušajai lejupielādei vajag aptuveni $1 brīvas vietas.",
 ];

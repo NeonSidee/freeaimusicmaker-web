@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Mire van szükségem a használatához?",
   "Egy számítógépre Chrome-mal vagy Edge-dzsel. Egy gamer PC vagy egy újabb Mac a leggyorsabb. Az újabb telefonok is működnek, de ott egy dal néhány percig tart.",
   "Miért tart tovább az első dal?",
-  "Először egyszeri, körülbelül 4 GB-os letöltés szükséges. Utána minden dal azonnal indul.",
+  "Először egyszeri, körülbelül 2–4 GB-os letöltés szükséges. Utána minden dal azonnal indul.",
   "Használhatom az elkészült dalokat?",
   "Minden dalt letölthetsz MP3 vagy WAV formátumban, és felhasználhatod a videóidban, streamjeidben és projektjeidben. A dalaidat el is adhatod: semmilyen jogot nem formálunk rájuk. Olyan szöveget használj, amelyhez jogod van, és nézd meg a platformok szabályait, ahol közzéteszed, mert némelyiknek szabályai vannak az MI-vel készült zenére.",
   "Privát marad a szövegem?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "A videokártyád nem válaszolt, ezért a böngésző kikapcsolta. A böngésző újraindítása után megint működik.",
   "A böngésző bezárul, majd a lapjaiddal együtt újra megnyílik. Utána térj vissza erre az oldalra.",
   "Még mindig ugyanaz? Frissítsd a videokártya-illesztőprogramot, és indítsd újra a számítógépet.",
+  "Megnyitás Chrome-ban",
+  "Küldd el ezt a linket egy számítógépre:",
+  "Ott nyisd meg Chrome-ban vagy Edge-ben.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "A(z) „{1}” beállításhoz külön egyszeri letöltés kell (kb. $2 GB), ezért az első dal néhány perccel tovább tart.",
   "Frissítsd a készüléked ($1) $2 26-ra, hogy itt dalokat készíthess, vagy nyisd meg az oldalt számítógépen.",
   "30 másodpercnyi zene elkészítése körülbelül $1 percig tart.",
+  "Egyszeri letöltés: $1% ($2 / kb. $3), kb. $4 perc van hátra. Tartsd nyitva ezt a lapot.",
+  "A letöltés hátralévő részéhez kb. $1 szabad hely kell.",
 ];

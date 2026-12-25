@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Što mi treba za korištenje?",
   "Računalo s Chromeom ili Edgeom. Najbrže radi na gaming računalu ili novijem Macu. Rade i noviji mobiteli, ali tamo pjesma traje nekoliko minuta.",
   "Zašto prva pjesma traje dulje?",
-  "Prvi put je potrebno jednokratno preuzimanje od oko 4 GB. Nakon toga svaka pjesma počinje odmah.",
+  "Prvi put je potrebno jednokratno preuzimanje od oko 2–4 GB. Nakon toga svaka pjesma počinje odmah.",
   "Smijem li koristiti pjesme koje napravim?",
   "Svaku pjesmu možete preuzeti kao MP3 ili WAV i koristiti u svojim videozapisima, streamovima i projektima. Svoje pjesme možete i prodavati: ne polažemo nikakva prava na njih. Koristite tekstove za koje imate prava i provjerite pravila platformi na kojima objavljujete, jer neke imaju pravila za glazbu napravljenu AI-jem.",
   "Je li moj tekst privatan?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Vaša grafička kartica prestala je odgovarati pa ju je preglednik isključio. Nakon ponovnog pokretanja preglednika opet će raditi.",
   "Preglednik će se zatvoriti i ponovno otvoriti s vašim karticama. Zatim se vratite na ovu stranicu.",
   "I dalje isto? Ažurirajte upravljački program grafike i ponovno pokrenite računalo.",
+  "Otvori u Chromeu",
+  "Pošaljite ovu poveznicu na računalo:",
+  "Ondje je otvorite u pregledniku Chrome ili Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "„{1}” treba vlastito jednokratno preuzimanje (oko $2 GB), pa prva pjesma traje nekoliko minuta dulje.",
   "Ažurirajte svoj $1 na $2 26 da biste ovdje izrađivali pjesme ili otvorite stranicu na računalu.",
   "30 sekundi glazbe traje oko $1 min.",
+  "Jednokratno preuzimanje: $1 % ($2 od otprilike $3), još otprilike $4 min. Ostavite karticu otvorenom.",
+  "Za ostatak preuzimanja treba otprilike $1 slobodnog prostora.",
 ];

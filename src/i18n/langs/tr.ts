@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Kullanmak için neye ihtiyacım var?",
   "Chrome ya da Edge olan bir bilgisayar. En hızlısı oyun bilgisayarı ya da yeni bir Mac. Yeni telefonlar da çalışır ama orada bir şarkı birkaç dakika sürer.",
   "İlk şarkı neden daha uzun sürüyor?",
-  "İlk seferde yaklaşık 4 GB'lık tek seferlik bir indirme olur. Sonrasında her şarkı hemen başlar.",
+  "İlk seferde yaklaşık 2–4 GB'lık tek seferlik bir indirme olur. Sonrasında her şarkı hemen başlar.",
   "Yaptığım şarkıları kullanabilir miyim?",
   "Her şarkıyı MP3 ya da WAV olarak indirip videolarında, yayınlarında ve projelerinde kullanabilirsin. Şarkılarını satabilirsin de; onlar üzerinde hiçbir hak iddia etmiyoruz. Haklarına sahip olduğun sözleri kullan ve yayınladığın platformların kurallarını kontrol et; bazılarının yapay zeka müziği hakkında kuralları var.",
   "Sözlerim gizli kalıyor mu?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Ekran kartın yanıt vermeyi bıraktı, bu yüzden tarayıcı onu kapattı. Tarayıcı yeniden başlayınca tekrar çalışır.",
   "Tarayıcı kapanır ve sekmelerinle yeniden açılır. Sonra bu sayfaya geri dön.",
   "Hâlâ aynı mı? Ekran kartı sürücüsünü güncelle ve bilgisayarı yeniden başlat.",
+  "Chrome'da aç",
+  "Bu bağlantıyı bir bilgisayara gönder:",
+  "Orada Chrome veya Edge ile aç.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "“{1}” için ayrı, tek seferlik bir indirme gerekir (yaklaşık $2 GB), bu yüzden ilk şarkı birkaç dakika daha uzun sürer.",
   "Burada şarkı yapmak için $1 cihazını $2 26 sürümüne güncelle ya da bu sayfayı bir bilgisayarda aç.",
   "30 saniyelik müzik yaklaşık $1 dakika sürer.",
+  "Tek seferlik indirme: %$1 ($2 / yaklaşık $3), yaklaşık $4 dk kaldı. Bu sekmeyi açık tut.",
+  "İndirmenin kalanı için yaklaşık $1 boş alan gerekiyor.",
 ];

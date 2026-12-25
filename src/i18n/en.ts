@@ -85,7 +85,7 @@ export const EN: string[] = [
   "What do I need to use it?",
   "A computer with Chrome or Edge. A gaming PC or a recent Mac is fastest. Newer phones work too, but a song takes a few minutes there.",
   "Why does the first song take longer?",
-  "The first time, there is a one-time download of about 4 GB. After that, every song starts straight away.",
+  "The first time, there is a one-time download of about 2 to 4 GB. After that, every song starts straight away.",
   "Can I use the songs I make?",
   "You can download every song as MP3 or WAV and use it in your videos, streams and projects. You can also sell your songs, and we don't claim any rights in them. Use lyrics you have the right to use, and check the rules of any platform you publish to, as some have policies on AI-made music.",
   "Are my lyrics private?",
@@ -306,6 +306,9 @@ export const EN: string[] = [
   "Your graphics card stopped responding, so the browser switched it off. Restarting the browser turns it back on.",
   "The browser closes and opens again with your tabs. Then come back to this page.",
   "Still the same? Update your graphics driver and restart the computer.",
+  "Open in Chrome",
+  "Send this link to a computer:",
+  "Open it there in Chrome or Edge.",
 ];
 
 /** Text with numbers in it, matched in this order. */
@@ -327,4 +330,6 @@ export const EN_PATTERNS: RegExp[] = [
   /^“(.+)” needs its own one-time download \(about ([\d.]+) GB\), so its first song takes a few extra minutes\.$/,
   /^Update your (iPhone|iPad) to (iOS|iPadOS) 26 to make songs here, or open this page on a computer\.$/,
   /^30 seconds of music takes about (\d+) min\.$/,
+  /^One-time download: (\d+)% \((.+) of about (.+)\), about (\d+) min left\. Keep this tab open\.$/,
+  /^The rest of the download needs about ([\d.]+ GB) of free space\.$/,
 ];

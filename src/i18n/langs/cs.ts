@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Co k tomu potřebuji?",
   "Počítač s Chrome nebo Edge. Nejrychlejší je herní PC nebo novější Mac. Fungují i novější telefony, ale tam píseň trvá pár minut.",
   "Proč první píseň trvá déle?",
-  "Poprvé je potřeba jednorázové stažení asi 4 GB. Pak každá píseň začne hned.",
+  "Poprvé je potřeba jednorázové stažení asi 2–4 GB. Pak každá píseň začne hned.",
   "Můžu vytvořené písně používat?",
   "Každou píseň si můžete stáhnout jako MP3 nebo WAV a použít ji ve svých videích, streamech a projektech. Své písně můžete i prodávat: neděláme si na ně žádné nároky. Používejte texty, ke kterým máte práva, a zkontrolujte pravidla platforem, kde publikujete, protože některé mají pravidla pro hudbu vytvořenou AI.",
   "Je můj text soukromý?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Vaše grafická karta přestala odpovídat, a tak ji prohlížeč vypnul. Po restartu prohlížeče bude zase fungovat.",
   "Prohlížeč se zavře a znovu otevře i s vašimi kartami. Pak se vraťte na tuto stránku.",
   "Pořád stejné? Aktualizujte ovladač grafiky a restartujte počítač.",
+  "Otevřít v Chromu",
+  "Pošlete si tento odkaz do počítače:",
+  "Tam ho otevřete v prohlížeči Chrome nebo Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "„{1}“ potřebuje vlastní jednorázové stažení (asi $2 GB), takže první píseň potrvá o pár minut déle.",
   "Aktualizujte $1 na $2 26 a můžete tu vytvářet písně. Nebo otevřete stránku na počítači.",
   "30 sekund hudby trvá asi $1 min.",
+  "Jednorázové stažení: $1 % ($2 z asi $3), zbývá asi $4 min. Nechte kartu otevřenou.",
+  "Zbytek stahování potřebuje asi $1 volného místa.",
 ];

@@ -50,7 +50,7 @@ const ORDER = ["en", "es", "pt", "fr", "de", "it", "nl", "sv", "da", "no", "fi",
 const shown = [...ORDER.filter((l) => l === "en" || LANGS.includes(l as never)), ...LANGS.filter((l) => !ORDER.includes(l))];
 // A small menu in the header; the links stay plain links in the page, so search engines still find every version
 const switcher = (current: string) =>
-  `<details class="lang-menu" data-own><summary class="icon-btn" aria-label="${LABEL[current] ?? "Language"}: ${NAMES[current]}" title="${LABEL[current] ?? "Language"}">${GLOBE}<span class="lang-code">${current === "zh" ? "中文" : current.toUpperCase()}</span></summary><ul>${shown
+  `<details class="lang-menu" data-own><summary class="icon-btn" aria-label="${current === "zh" ? "中文" : current.toUpperCase()}, ${LABEL[current] ?? "Language"}: ${NAMES[current]}" title="${LABEL[current] ?? "Language"}">${GLOBE}<span class="lang-code">${current === "zh" ? "中文" : current.toUpperCase()}</span></summary><ul>${shown
     .map((l) => `<li>${l === current ? `<span aria-current="page">${NAMES[l]}</span>` : `<a href="/${l === "en" ? "" : `${l}/`}" hreflang="${code(l)}" lang="${code(l)}" data-lang="${l}">${NAMES[l]}</a>`}</li>`)
     .join("")}</ul></details>`;
 // Plain links to every version at the foot of the page, kept quiet

@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Ko reikia, kad veiktų?",
   "Kompiuterio su Chrome arba Edge. Greičiausiai veikia žaidimų kompiuteryje ar naujame Mac. Nauji telefonai irgi tinka, bet ten daina kuriama kelias minutes.",
   "Kodėl pirma daina kuriama ilgiau?",
-  "Pirmą kartą reikia vienkartinio maždaug 4 GB atsisiuntimo. Po to kiekviena daina prasideda iškart.",
+  "Pirmą kartą reikia vienkartinio maždaug 2–4 GB atsisiuntimo. Po to kiekviena daina prasideda iškart.",
   "Ar galiu naudoti sukurtas dainas?",
   "Kiekvieną dainą galite atsisiųsti MP3 arba WAV formatu ir naudoti savo vaizdo įrašuose, transliacijose ir projektuose. Savo dainas galite ir parduoti: mes nereiškiame jokių teisių į jas. Naudokite žodžius, kuriuos turite teisę naudoti, ir pasitikrinkite platformų, kuriose skelbiate, taisykles: kai kurios turi taisykles DI sukurtai muzikai.",
   "Ar mano žodžiai privatūs?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Vaizdo plokštė nustojo atsakyti, todėl naršyklė ją išjungė. Paleidus naršyklę iš naujo, ji vėl veiks.",
   "Naršyklė užsidarys ir vėl atsidarys su jūsų skirtukais. Tada grįžkite į šį puslapį.",
   "Vis dar taip pat? Atnaujinkite vaizdo plokštės tvarkyklę ir paleiskite kompiuterį iš naujo.",
+  "Atidaryti naršyklėje Chrome",
+  "Nusiųskite šią nuorodą į kompiuterį:",
+  "Ten atidarykite ją Chrome arba Edge naršyklėje.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "„{1}“ reikia atskiro vienkartinio atsisiuntimo (apie $2 GB), todėl pirma daina užtruks keliomis minutėmis ilgiau.",
   "Kad čia kurtumėte dainas, atnaujinkite savo „$1“ į $2 26 arba atidarykite puslapį kompiuteryje.",
   "30 sekundžių muzikos kuriama apie $1 min.",
+  "Vienkartinis atsisiuntimas: $1% ($2 iš maždaug $3), liko maždaug $4 min. Neuždarykite šios kortelės.",
+  "Likusiai atsisiuntimo daliai reikia maždaug $1 laisvos vietos.",
 ];

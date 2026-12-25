@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Hvad skal jeg bruge?",
   "En computer med Chrome eller Edge. En gamer-pc eller en nyere Mac er hurtigst. Nyere telefoner virker også, men der tager en sang et par minutter.",
   "Hvorfor tager den første sang længere tid?",
-  "Første gang er der en engangsdownload på omkring 4 GB. Derefter starter hver sang med det samme.",
+  "Første gang er der en engangsdownload på omkring 2–4 GB. Derefter starter hver sang med det samme.",
   "Må jeg bruge de sange, jeg laver?",
   "Du kan downloade hver sang som MP3 eller WAV og bruge den i dine videoer, streams og projekter. Du må også sælge dine sange: vi gør ikke krav på nogen rettigheder til dem. Brug tekster, du har ret til at bruge, og tjek reglerne på de platforme, du udgiver på, da nogle har regler for AI-lavet musik.",
   "Er min tekst privat?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Dit grafikkort holdt op med at svare, så browseren slog det fra. Når browseren genstartes, virker det igen.",
   "Browseren lukker og åbner igen med dine faner. Kom så tilbage til denne side.",
   "Stadig det samme? Opdater din grafikdriver, og genstart computeren.",
+  "Åbn i Chrome",
+  "Send dette link til en computer:",
+  "Åbn det dér i Chrome eller Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "”{1}” kræver sin egen engangsdownload (ca. $2 GB), så den første sang tager et par minutter ekstra.",
   "Opdater din $1 til $2 26 for at lave sange her, eller åbn siden på en computer.",
   "30 sekunders musik tager omkring $1 min.",
+  "Engangsdownload: $1 % ($2 af ca. $3), ca. $4 min. tilbage. Hold fanen åben.",
+  "Resten af downloaden kræver ca. $1 ledig plads.",
 ];

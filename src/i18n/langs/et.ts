@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Mida mul selle kasutamiseks vaja on?",
   "Arvutit Chrome'i või Edge'iga. Kõige kiiremini töötab mänguarvutis või uuemas Macis. Ka uuemad telefonid sobivad, aga seal võtab laul paar minutit.",
   "Miks esimene laul kauem aega võtab?",
-  "Esimesel korral on vaja ühekordset umbes 4 GB allalaadimist. Pärast seda algab iga laul kohe.",
+  "Esimesel korral on vaja ühekordset umbes 2–4 GB allalaadimist. Pärast seda algab iga laul kohe.",
   "Kas võin tehtud laule kasutada?",
   "Iga laulu saad alla laadida MP3 või WAV vormingus ja kasutada oma videotes, otseülekannetes ja projektides. Võid oma laule ka müüa: me ei nõua neile mingeid õigusi. Kasuta sõnu, mille kasutamiseks sul on õigus, ja kontrolli platvormide reegleid, kus avaldad: mõnel on tehisintellektiga tehtud muusika kohta reeglid.",
   "Kas mu sõnad on privaatsed?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Sinu graafikakaart lakkas vastamast, seega lülitas brauser selle välja. Pärast brauseri taaskäivitamist töötab see jälle.",
   "Brauser sulgub ja avaneb uuesti koos sinu vahelehtedega. Tule siis tagasi sellele lehele.",
   "Ikka sama? Uuenda graafikadraiverit ja taaskäivita arvuti.",
+  "Ava Chrome'is",
+  "Saada see link arvutisse:",
+  "Ava see seal Chrome'is või Edge'is.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "„{1}“ vajab eraldi ühekordset allalaadimist (umbes $2 GB), seega võtab esimene laul paar minutit kauem.",
   "Siin laulude tegemiseks uuenda oma $1 versioonile $2 26 või ava see leht arvutis.",
   "30 sekundit muusikat võtab umbes $1 min.",
+  "Ühekordne allalaadimine: $1% ($2 umbes $3-st), jäänud umbes $4 min. Hoia see vaheleht lahti.",
+  "Ülejäänud allalaadimine vajab umbes $1 vaba ruumi.",
 ];

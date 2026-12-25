@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Apa yang saya butuhkan?",
   "Komputer dengan Chrome atau Edge. PC gaming atau Mac terbaru paling cepat. Ponsel baru juga bisa, tapi satu lagu butuh beberapa menit.",
   "Kenapa lagu pertama lebih lama?",
-  "Pertama kali ada unduhan sekali saja sekitar 4 GB. Setelah itu, setiap lagu langsung dimulai.",
+  "Pertama kali ada unduhan sekali saja sekitar 2–4 GB. Setelah itu, setiap lagu langsung dimulai.",
   "Bolehkah saya memakai lagu yang saya buat?",
   "Kamu bisa mengunduh setiap lagu sebagai MP3 atau WAV dan memakainya di video, siaran, dan proyekmu. Kamu juga boleh menjual lagumu; kami tidak mengklaim hak apa pun atasnya. Gunakan lirik yang kamu punya haknya, dan cek aturan platform tempat kamu mengunggah, karena sebagian punya aturan tentang musik buatan AI.",
   "Apakah lirik saya pribadi?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Kartu grafismu berhenti merespons, jadi browser mematikannya. Kartu itu aktif lagi setelah browser dimulai ulang.",
   "Browser akan tertutup lalu terbuka lagi dengan tab-tabmu. Setelah itu, kembali ke halaman ini.",
   "Masih sama? Perbarui driver grafis dan mulai ulang komputernya.",
+  "Buka di Chrome",
+  "Kirim tautan ini ke komputer:",
+  "Buka di sana dengan Chrome atau Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "“{1}” butuh unduhan tersendiri, sekali saja (sekitar $2 GB), jadi lagu pertamanya butuh beberapa menit lebih lama.",
   "Perbarui $1 Anda ke $2 26 untuk membuat lagu di sini, atau buka halaman ini di komputer.",
   "Musik 30 detik butuh sekitar $1 menit.",
+  "Unduhan sekali saja: $1% ($2 dari sekitar $3), sekitar $4 mnt lagi. Biarkan tab ini terbuka.",
+  "Sisa unduhan membutuhkan sekitar $1 ruang kosong.",
 ];

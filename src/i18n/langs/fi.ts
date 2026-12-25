@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Mitä tarvitsen sen käyttämiseen?",
   "Tietokoneen, jossa on Chrome tai Edge. Pelitietokone tai uudehko Mac on nopein. Uudemmat puhelimet toimivat myös, mutta niissä kappale kestää muutaman minuutin.",
   "Miksi ensimmäinen kappale kestää pidempään?",
-  "Ensimmäisellä kerralla tarvitaan kertaluonteinen noin 4 Gt:n lataus. Sen jälkeen jokainen kappale alkaa heti.",
+  "Ensimmäisellä kerralla tarvitaan kertaluonteinen noin 2–4 Gt:n lataus. Sen jälkeen jokainen kappale alkaa heti.",
   "Saanko käyttää tekemiäni kappaleita?",
   "Voit ladata jokaisen kappaleen MP3- tai WAV-muodossa ja käyttää sitä videoissasi, striimeissäsi ja projekteissasi. Voit myös myydä kappaleesi: emme vaadi niihin mitään oikeuksia. Käytä sanoja, joihin sinulla on oikeus, ja tarkista julkaisualustojen säännöt, sillä joillakin on käytäntöjä tekoälyllä tehdystä musiikista.",
   "Ovatko sanani yksityisiä?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Näytönohjain lakkasi vastaamasta, joten selain poisti sen käytöstä. Se toimii taas, kun selain käynnistetään uudelleen.",
   "Selain sulkeutuu ja avautuu uudelleen välilehtineen. Palaa sitten tälle sivulle.",
   "Eikö auttanut? Päivitä näytönohjaimen ajuri ja käynnistä tietokone uudelleen.",
+  "Avaa Chromessa",
+  "Lähetä tämä linkki tietokoneelle:",
+  "Avaa se siellä Chromessa tai Edgessä.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "”{1}” tarvitsee oman kertaluonteisen latauksensa (noin $2 Gt), joten ensimmäinen kappale kestää muutaman minuutin pidempään.",
   "Päivitä $1 versioon $2 26, niin voit tehdä kappaleita täällä, tai avaa sivu tietokoneella.",
   "30 sekunnin musiikin tekeminen kestää noin $1 min.",
+  "Kertaluonteinen lataus: $1 % ($2 / noin $3), noin $4 min jäljellä. Pidä välilehti auki.",
+  "Loppu latauksesta tarvitsee noin $1 vapaata tilaa.",
 ];

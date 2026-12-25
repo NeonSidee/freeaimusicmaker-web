@@ -83,7 +83,7 @@ export const strings: string[] = [
   "Wat heb ik nodig?",
   "Een computer met Chrome of Edge. Een gaming-pc of een recente Mac is het snelst. Nieuwere telefoons werken ook, maar daar duurt een nummer een paar minuten.",
   "Waarom duurt het eerste nummer langer?",
-  "De eerste keer is er een eenmalige download van ongeveer 4 GB. Daarna start elk nummer meteen.",
+  "De eerste keer is er een eenmalige download van ongeveer 2–4 GB. Daarna start elk nummer meteen.",
   "Mag ik de nummers gebruiken die ik maak?",
   "Je kunt elk nummer downloaden als MP3 of WAV en gebruiken in je video's, streams en projecten. Je mag je nummers ook verkopen: wij claimen er geen rechten op. Gebruik teksten waarvoor je de rechten hebt en check de regels van elk platform waarop je publiceert, want sommige hebben regels voor AI-muziek.",
   "Blijft mijn tekst privé?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Je videokaart reageerde niet meer, dus de browser heeft hem uitgezet. Na een herstart van de browser staat hij weer aan.",
   "De browser sluit en opent weer met je tabbladen. Kom daarna terug naar deze pagina.",
   "Nog steeds hetzelfde? Werk je grafische driver bij en start de computer opnieuw op.",
+  "Openen in Chrome",
+  "Stuur deze link naar een computer:",
+  "Open hem daar in Chrome of Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "‘{1}’ heeft een eigen eenmalige download nodig (ongeveer $2 GB), dus het eerste nummer duurt een paar minuten langer.",
   "Werk je $1 bij naar $2 26 om hier nummers te maken, of open deze pagina op een computer.",
   "30 seconden muziek duurt ongeveer $1 min.",
+  "Eenmalige download: $1% ($2 van ongeveer $3), nog ongeveer $4 min. Houd dit tabblad open.",
+  "De rest van de download heeft ongeveer $1 vrije ruimte nodig.",
 ];

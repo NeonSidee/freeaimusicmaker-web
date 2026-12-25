@@ -83,7 +83,7 @@ export const strings: string[] = [
   "De ce am nevoie ca să-l folosesc?",
   "Un computer cu Chrome sau Edge. Cel mai rapid merge pe un PC de gaming sau pe un Mac mai nou. Merg și telefoanele mai noi, dar acolo o melodie durează câteva minute.",
   "De ce prima melodie durează mai mult?",
-  "Prima dată este nevoie de o descărcare unică de aproximativ 4 GB. După aceea, fiecare melodie pornește imediat.",
+  "Prima dată este nevoie de o descărcare unică de aproximativ 2–4 GB. După aceea, fiecare melodie pornește imediat.",
   "Pot folosi melodiile pe care le fac?",
   "Poți descărca fiecare melodie în MP3 sau WAV și o poți folosi în videoclipuri, streamuri și proiecte. Îți poți și vinde melodiile: nu revendicăm niciun drept asupra lor. Folosește versuri pe care ai dreptul să le folosești și verifică regulile platformelor unde publici, pentru că unele au reguli pentru muzica făcută cu AI.",
   "Versurile mele sunt private?",
@@ -304,6 +304,9 @@ export const strings: string[] = [
   "Placa ta video nu a mai răspuns, așa că browserul a dezactivat-o. După repornirea browserului funcționează din nou.",
   "Browserul se închide și se deschide din nou cu filele tale. Apoi revino la această pagină.",
   "Tot la fel? Actualizează driverul plăcii video și repornește calculatorul.",
+  "Deschide în Chrome",
+  "Trimite acest link pe un computer:",
+  "Deschide-l acolo în Chrome sau Edge.",
 ];
 
 export const patterns: string[] = [
@@ -324,4 +327,6 @@ export const patterns: string[] = [
   "„{1}” are nevoie de propria descărcare unică (aproximativ $2 GB), așa că prima melodie durează câteva minute în plus.",
   "Actualizează $1 la $2 26 ca să faci melodii aici sau deschide pagina pe un computer.",
   "30 de secunde de muzică durează cam $1 min.",
+  "Descărcare unică: $1% ($2 din aproximativ $3), mai durează aproximativ $4 min. Ține fila deschisă.",
+  "Restul descărcării are nevoie de aproximativ $1 de spațiu liber.",
 ];

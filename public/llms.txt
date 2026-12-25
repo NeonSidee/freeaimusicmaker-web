@@ -10,7 +10,7 @@
 - Vocals in over 30 languages. Without lyrics the song is an instrumental.
 - Songs are made on the visitor's own device, inside the browser. Lyrics and songs are not sent to a server.
 - Needed: a computer with Chrome or Edge and a graphics card. A gaming PC or a recent Mac makes a 30 second song in a few seconds. Newer phones work too (iPhones with iOS 26 or later), but a song takes a few minutes there.
-- The first song needs a one-time download of about 4 GB. After that songs start straight away.
+- The first song needs a one-time download of about 2 to 4 GB. After that songs start straight away.
 - Songs may be used in videos, streams and projects, and may be sold. The site claims no rights in them. Imitating a real singer's voice without consent is not allowed (see the terms).
 - Not offered: an API, songs over 3 minutes, separate tracks for each instrument, changing a part of a finished song, or using somebody's own recording.
 
