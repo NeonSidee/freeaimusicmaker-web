@@ -2330,6 +2330,10 @@ input[type="range"]::-moz-range-thumb {
 .subline .meta {
   transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1), opacity 300ms, filter 300ms;
 }
+/* Nothing to say under the name: the row stays, for the notes of a playing song */
+.subline .meta:empty::before {
+  content: "\00a0";
+}
 .subline.is-playing .meta {
   transform: scale(0.94);
   opacity: 0;
@@ -2484,6 +2488,23 @@ input[type="range"]::-moz-range-thumb {
   position: static;
   min-width: 36px;
   height: 32px;
+}
+/* It was not there while the song was listened to: it comes in when the words are ready */
+.song-corner .words-toggle.came {
+  animation: words-came 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes words-came {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+  to {
+    transform: none;
+  }
 }
 .song-seed {
   font-size: 11px;
@@ -3224,33 +3245,43 @@ textarea {
 .songs .song:not(.fresh) {
   animation: none;
 }
-/* The newest song has a slim row of buttons */
-.songs .song.latest .actions {
+/* The newest song has the full row of buttons, the ones under it a slim one */
+.songs .song:not(.latest) .actions {
   padding: 5px 10px;
   gap: 5px;
 }
-.songs .song.latest .actions .song-btn {
+.songs .song:not(.latest) .actions .song-btn {
   width: 32px;
   height: 32px;
   border-radius: 8px;
 }
-.songs .song.latest .actions .song-btn svg {
+.songs .song:not(.latest) .actions .song-btn svg {
   width: 16px;
   height: 16px;
 }
-.songs .song.latest .actions .song-btn .file-icon {
+.songs .song:not(.latest) .actions .song-btn .file-icon {
   width: 22px;
   height: 25px;
 }
-.songs .song.latest .actions .song-btn .share-icon {
+.songs .song:not(.latest) .actions .song-btn .share-icon {
   width: 21px;
   height: 21px;
 }
 @media (min-width: 641px) {
-  .songs .song.latest .actions .song-mid {
+  .songs .song:not(.latest) .actions .song-mid {
     flex-direction: row;
     gap: 12px;
   }
+}
+/* Pushed down by a newer song, a card's row shrinks instead of jumping */
+.songs .song .actions {
+  transition: padding 360ms cubic-bezier(0.22, 1, 0.36, 1), gap 360ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.songs .song .actions .song-btn {
+  transition: background 120ms ease, border-color 120ms ease, color 120ms ease, width 360ms cubic-bezier(0.22, 1, 0.36, 1), height 360ms cubic-bezier(0.22, 1, 0.36, 1), border-radius 360ms ease;
+}
+.songs .song .actions .song-btn svg {
+  transition: width 360ms cubic-bezier(0.22, 1, 0.36, 1), height 360ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .songs .song.making .song-credit {
   justify-self: center;
@@ -3489,7 +3520,8 @@ textarea {
   order: 0;
 }
 @media (prefers-reduced-motion: reduce) {
-  .songs .song.entering, .entering *, .songs .song.fresh .song-btn, .songs .song.fresh .song-mid, .songs .song::after { animation: none !important; }
+  .songs .song.entering, .entering *, .songs .song.fresh .song-btn, .songs .song.fresh .song-mid, .songs .song::after, .song-corner .words-toggle.came { animation: none !important; }
+  .songs .song .actions, .songs .song .actions .song-btn, .songs .song .actions .song-btn svg { transition: none; }
 }
 /* While a song is still being made, its line is grey as far as it can be played already */
 @property --b {
