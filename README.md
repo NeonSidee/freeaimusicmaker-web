@@ -14,6 +14,7 @@ The website's interface:
 - the translations into 30 languages (`src/i18n/`) and the script that writes the translated pages (`scripts/i18n.mts`)
 - a few self-contained parts of the page: the example songs, the MP3 export and the anonymous usage counter
 - icons and other static files: `public/`
+- a skill for AI assistants: `skills/free-ai-music-maker/`
 
 ## What is not
 
@@ -38,6 +39,16 @@ https://freeaimusicmaker.com/#title=TITLE&sound=SOUND&lyrics=LYRICS
 ```
 
 What stands after the `#` stays in the browser. All of it is explained in [llms.txt](https://freeaimusicmaker.com/llms.txt) and on [this page](https://freeaimusicmaker.com/make-a-song-with-chatgpt/).
+
+## The skill for AI assistants
+
+`skills/free-ai-music-maker/SKILL.md` teaches an assistant (Claude, Codex, Gemini CLI, OpenClaw and others that read agent skills) to make songs with the site. The assistant writes the lyrics and one line about the sound, then gives a link that opens the maker with both filled in. An assistant that works in the person's own browser can press the button itself. The site is free and has no account, so the skill needs no API key.
+
+```
+npx skills add NeonSidee/freeaimusicmaker-web
+```
+
+installs it. Or copy the folder `skills/free-ai-music-maker/` into your assistant's skills folder. The same file is served at https://freeaimusicmaker.com/.well-known/agent-skills/free-ai-music-maker/SKILL.md.
 
 ## Licence
 
