@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Atvērt pārlūkā Chrome",
   "Nosūtiet šo saiti uz datoru:",
   "Atveriet to tur pārlūkā Chrome vai Edge.",
+  "Nosūtiet savu dziesmu uz datoru:",
+  "Atveriet saiti tur pārlūkā Chrome vai Edge. Jūsu dziesma tur jau ir ievadīta.",
+  "Nosūtīt uz datoru",
+  "Pārlūkā Firefox tas aizņem daudz vairāk laika nekā Chrome vai Edge.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 sekundes mūzikas top apmēram $1 min.",
   "Vienreizēja lejupielāde: $1% ($2 no aptuveni $3), atlikušas aptuveni $4 min. Neaizveriet šo cilni.",
   "Atlikušajai lejupielādei vajag aptuveni $1 brīvas vietas.",
+  "Veidot dziesmu, aizņem apmēram $1 sekundes",
+  "Veidot dziesmu, aizņem apmēram $1 minūtes",
 ];

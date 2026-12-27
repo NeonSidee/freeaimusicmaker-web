@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Otvori u Chromeu",
   "Pošaljite ovu poveznicu na računalo:",
   "Ondje je otvorite u pregledniku Chrome ili Edge.",
+  "Pošaljite svoju pjesmu na računalo:",
+  "Ondje otvorite poveznicu u pregledniku Chrome ili Edge. Vaša je pjesma već upisana.",
+  "Pošalji na računalo",
+  "U Firefoxu to traje mnogo dulje nego u pregledniku Chrome ili Edge.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 sekundi glazbe traje oko $1 min.",
   "Jednokratno preuzimanje: $1 % ($2 od otprilike $3), još otprilike $4 min. Ostavite karticu otvorenom.",
   "Za ostatak preuzimanja treba otprilike $1 slobodnog prostora.",
+  "Napravi moju pjesmu, traje oko $1 sekundi",
+  "Napravi moju pjesmu, traje oko $1 min",
 ];

@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Avaa Chromessa",
   "Lähetä tämä linkki tietokoneelle:",
   "Avaa se siellä Chromessa tai Edgessä.",
+  "Lähetä kappaleesi tietokoneelle:",
+  "Avaa linkki siellä Chromessa tai Edgessä. Kappaleesi on jo täytetty valmiiksi.",
+  "Lähetä tietokoneelle",
+  "Firefoxissa tämä kestää paljon kauemmin kuin Chromessa tai Edgessä.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 sekunnin musiikin tekeminen kestää noin $1 min.",
   "Kertaluonteinen lataus: $1 % ($2 / noin $3), noin $4 min jäljellä. Pidä välilehti auki.",
   "Loppu latauksesta tarvitsee noin $1 vapaata tilaa.",
+  "Tee kappaleeni, kestää noin $1 sekuntia",
+  "Tee kappaleeni, kestää noin $1 minuuttia",
 ];

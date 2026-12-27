@@ -34,11 +34,11 @@ Example:
 
 ## Make it yourself
 
-Only in a browser on the person's own computer. A browser in the cloud has no graphics card for it.
+Only in a browser on the person's own computer. A browser in the cloud has no graphics card for it: there the notice at the top of the form holds a link with the song in it (id `song-link`) and a message to send along. Give that to the person.
 
-1. Open the link. The form (id `studio`) says in its attribute `data-state` what is going on. Wait for `ready`. When it says `blocked`, the notice at the top of the form says why and what helps.
+1. Open the link. The form (id `studio`) says in its attribute `data-state` what is going on. Wait for `ready`: `data-seconds` then says about how many seconds this song will take here, often less than a minute. When it says `blocked`, the notice at the top of the form says why and what helps.
 2. If the text under the button speaks of a one-time download, ask the person first. It is about 2 to 4 GB and only needed once.
-3. Press "Make my song" (id `make`) and keep the page open. The state goes to `downloading` or `making`, and back to `ready` when the song is there. A fast computer needs less than a minute, others some minutes.
+3. Press "Make my song" (id `make`) and keep the page open. The state goes to `downloading` or `making`, and back to `ready` when the song is there.
 4. The newest song is the first one under "Your songs". Its buttons are "Play", "Download MP3" and "Download WAV (best quality)". Ask before you download a file.
 5. Is something off, press the button again: every version comes out different, and tries are free.
 
@@ -46,8 +46,9 @@ In browsers with WebMCP the page offers the same as tools: `check_device`, `fill
 
 ## Tell the person
 
-- The song is made on their own device. It needs Chrome or Edge on a computer with a graphics card. Newer phones work too, but a song takes a few minutes there.
-- The first song needs a one-time download of about 2 to 4 GB. After that songs start straight away.
+- The song is made on their own device: a computer with a graphics card and Chrome or Edge, or a newer phone.
+- For each minute of music it takes about 10 to 40 seconds on a gaming PC or a recent Mac, and 1 to 4 minutes on other laptops and phones.
+- The very first song takes about 3 to 8 minutes in all, because of a one-time download of 2 to 4 GB. After that songs start straight away.
 - A song cannot be made in a browser in the cloud or in a virtual machine without a graphics card. Give the link instead of trying it there.
 - Songs may be used in videos and projects, and sold. Imitating a real singer's voice without consent is not allowed.
 

@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Åbn i Chrome",
   "Send dette link til en computer:",
   "Åbn det dér i Chrome eller Edge.",
+  "Send din sang til en computer:",
+  "Åbn linket dér i Chrome eller Edge. Din sang er allerede udfyldt.",
+  "Send til en computer",
+  "I Firefox tager det meget længere tid end i Chrome eller Edge.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 sekunders musik tager omkring $1 min.",
   "Engangsdownload: $1 % ($2 af ca. $3), ca. $4 min. tilbage. Hold fanen åben.",
   "Resten af downloaden kræver ca. $1 ledig plads.",
+  "Lav min sang, tager cirka $1 sekunder",
+  "Lav min sang, tager cirka $1 minutter",
 ];

@@ -56,6 +56,8 @@ export function track(type: string, props: Props = {}) {
   const clean: Record<string, string | number | boolean> = {};
   for (const [key, value] of Object.entries(props)) if (value !== undefined) clean[key] = value;
   if (isOwn()) clean.own = true;
+  // Brave says it is Chrome in everything it sends: every event has to say so, or the stats call it Chrome
+  if ((navigator as Navigator & { brave?: unknown }).brave) clean.brave = true;
   const body = JSON.stringify({ t: type, p: clean, r: type === "view" ? cameFrom() : undefined });
   try {
     // sendBeacon survives the page closing; fetch keepalive is the fallback

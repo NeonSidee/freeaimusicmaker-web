@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Openen in Chrome",
   "Stuur deze link naar een computer:",
   "Open hem daar in Chrome of Edge.",
+  "Stuur je nummer naar een computer:",
+  "Open de link daar in Chrome of Edge. Je nummer is al ingevuld.",
+  "Naar een computer sturen",
+  "In Firefox duurt dit veel langer dan in Chrome of Edge.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 seconden muziek duurt ongeveer $1 min.",
   "Eenmalige download: $1% ($2 van ongeveer $3), nog ongeveer $4 min. Houd dit tabblad open.",
   "De rest van de download heeft ongeveer $1 vrije ruimte nodig.",
+  "Maak mijn nummer, duurt ongeveer $1 seconden",
+  "Maak mijn nummer, duurt ongeveer $1 minuten",
 ];

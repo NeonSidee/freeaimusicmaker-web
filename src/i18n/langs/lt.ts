@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Atidaryti naršyklėje Chrome",
   "Nusiųskite šią nuorodą į kompiuterį:",
   "Ten atidarykite ją Chrome arba Edge naršyklėje.",
+  "Nusiųskite savo dainą į kompiuterį:",
+  "Ten atidarykite nuorodą Chrome arba Edge naršyklėje. Jūsų daina jau bus įrašyta.",
+  "Siųsti į kompiuterį",
+  "Firefox naršyklėje tai trunka daug ilgiau nei Chrome arba Edge.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 sekundžių muzikos kuriama apie $1 min.",
   "Vienkartinis atsisiuntimas: $1% ($2 iš maždaug $3), liko maždaug $4 min. Neuždarykite šios kortelės.",
   "Likusiai atsisiuntimo daliai reikia maždaug $1 laisvos vietos.",
+  "Kurti dainą, trunka apie $1 sek.",
+  "Kurti dainą, trunka apie $1 min.",
 ];

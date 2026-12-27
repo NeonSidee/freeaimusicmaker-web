@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Otevřít v Chromu",
   "Pošlete si tento odkaz do počítače:",
   "Tam ho otevřete v prohlížeči Chrome nebo Edge.",
+  "Pošlete svou píseň do počítače:",
+  "Tam odkaz otevřete v prohlížeči Chrome nebo Edge. Vaše píseň už bude vyplněná.",
+  "Poslat do počítače",
+  "Ve Firefoxu to trvá mnohem déle než v prohlížeči Chrome nebo Edge.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 sekund hudby trvá asi $1 min.",
   "Jednorázové stažení: $1 % ($2 z asi $3), zbývá asi $4 min. Nechte kartu otevřenou.",
   "Zbytek stahování potřebuje asi $1 volného místa.",
+  "Vytvořit píseň, trvá to asi $1 sekund",
+  "Vytvořit píseň, trvá to asi $1 min",
 ];

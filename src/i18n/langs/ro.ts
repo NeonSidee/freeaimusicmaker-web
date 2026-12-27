@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Deschide în Chrome",
   "Trimite acest link pe un computer:",
   "Deschide-l acolo în Chrome sau Edge.",
+  "Trimite melodia ta pe un computer:",
+  "Deschide linkul acolo în Chrome sau Edge. Melodia ta e deja completată.",
+  "Trimite pe un computer",
+  "În Firefox durează mult mai mult decât în Chrome sau Edge.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 de secunde de muzică durează cam $1 min.",
   "Descărcare unică: $1% ($2 din aproximativ $3), mai durează aproximativ $4 min. Ține fila deschisă.",
   "Restul descărcării are nevoie de aproximativ $1 de spațiu liber.",
+  "Creează melodia, durează aproximativ $1 sec.",
+  "Creează melodia, durează aproximativ $1 min.",
 ];

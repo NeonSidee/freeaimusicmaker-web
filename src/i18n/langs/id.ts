@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Buka di Chrome",
   "Kirim tautan ini ke komputer:",
   "Buka di sana dengan Chrome atau Edge.",
+  "Kirim lagumu ke komputer:",
+  "Buka tautannya di sana dengan Chrome atau Edge. Lagumu sudah terisi.",
+  "Kirim ke komputer",
+  "Di Firefox ini jauh lebih lama daripada di Chrome atau Edge.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "Musik 30 detik butuh sekitar $1 menit.",
   "Unduhan sekali saja: $1% ($2 dari sekitar $3), sekitar $4 mnt lagi. Biarkan tab ini terbuka.",
   "Sisa unduhan membutuhkan sekitar $1 ruang kosong.",
+  "Buat laguku, perlu sekitar $1 detik",
+  "Buat laguku, perlu sekitar $1 menit",
 ];

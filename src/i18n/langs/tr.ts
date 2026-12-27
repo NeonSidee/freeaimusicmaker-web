@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Chrome'da aç",
   "Bu bağlantıyı bir bilgisayara gönder:",
   "Orada Chrome veya Edge ile aç.",
+  "Şarkını bir bilgisayara gönder:",
+  "Bağlantıyı orada Chrome veya Edge ile aç. Şarkın zaten doldurulmuş olacak.",
+  "Bilgisayara gönder",
+  "Firefox'ta bu, Chrome veya Edge'e göre çok daha uzun sürer.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 saniyelik müzik yaklaşık $1 dakika sürer.",
   "Tek seferlik indirme: %$1 ($2 / yaklaşık $3), yaklaşık $4 dk kaldı. Bu sekmeyi açık tut.",
   "İndirmenin kalanı için yaklaşık $1 boş alan gerekiyor.",
+  "Şarkımı yap, yaklaşık $1 saniye sürer",
+  "Şarkımı yap, yaklaşık $1 dakika sürer",
 ];

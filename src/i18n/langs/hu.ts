@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Megnyitás Chrome-ban",
   "Küldd el ezt a linket egy számítógépre:",
   "Ott nyisd meg Chrome-ban vagy Edge-ben.",
+  "Küldd el a dalodat egy számítógépre:",
+  "Ott nyisd meg a linket Chrome-ban vagy Edge-ben. A dalod már ki lesz töltve.",
+  "Küldés számítógépre",
+  "Firefoxban ez sokkal tovább tart, mint Chrome-ban vagy Edge-ben.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 másodpercnyi zene elkészítése körülbelül $1 percig tart.",
   "Egyszeri letöltés: $1% ($2 / kb. $3), kb. $4 perc van hátra. Tartsd nyitva ezt a lapot.",
   "A letöltés hátralévő részéhez kb. $1 szabad hely kell.",
+  "Dal készítése, körülbelül $1 másodperc",
+  "Dal készítése, körülbelül $1 perc",
 ];

@@ -307,6 +307,10 @@ export const strings: string[] = [
   "Abrir no Chrome",
   "Envie este link para um computador:",
   "Abra o link lá no Chrome ou Edge.",
+  "Envie sua música para um computador:",
+  "Abra o link lá no Chrome ou Edge. Sua música já estará preenchida.",
+  "Enviar para um computador",
+  "No Firefox isso demora muito mais do que no Chrome ou Edge.",
 ];
 
 export const patterns: string[] = [
@@ -329,4 +333,6 @@ export const patterns: string[] = [
   "30 segundos de música levam cerca de $1 min.",
   "Download único: $1% ($2 de cerca de $3), faltam cerca de $4 min. Mantenha esta aba aberta.",
   "O restante do download precisa de cerca de $1 de espaço livre.",
+  "Criar minha música, leva cerca de $1 segundos",
+  "Criar minha música, leva cerca de $1 minutos",
 ];
