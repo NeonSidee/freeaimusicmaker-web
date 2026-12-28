@@ -47,7 +47,7 @@ In browsers with WebMCP the page offers the same as tools: `check_device`, `fill
 ## Tell the person
 
 - The song is made on their own device: a computer with a graphics card and Chrome or Edge, or a newer phone.
-- For each minute of music it takes about 10 to 40 seconds on a gaming PC or a recent Mac, and 1 to 4 minutes on other laptops and phones.
+- For each minute of music it takes about 10 to 40 seconds on a gaming PC, 15 seconds to 2 minutes on a recent Mac, and 1 to 4 minutes on other laptops and phones.
 - The very first song takes about 3 to 8 minutes in all, because of a one-time download of 2 to 4 GB. After that songs start straight away.
 - A song cannot be made in a browser in the cloud or in a virtual machine without a graphics card. Give the link instead of trying it there.
 - Songs may be used in videos and projects, and sold. Imitating a real singer's voice without consent is not allowed.
