@@ -1043,6 +1043,17 @@ details > summary::-webkit-details-marker {
   text-decoration: underline;
   cursor: pointer;
 }
+.hand-help {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.hand-help p {
+  margin: 0;
+}
 .make.is-blocked:not(.can-fix),
 .make.is-blocked:not(.can-fix):hover {
   background: transparent;
