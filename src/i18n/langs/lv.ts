@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Vai varu izmantot izveidotās dziesmas?",
   "Katru dziesmu varat lejupielādēt MP3 vai WAV formātā un izmantot savos video, tiešraidēs un projektos. Savas dziesmas varat arī pārdot: mēs nepretendējam uz nekādām tiesībām uz tām. Izmantojiet tekstus, kurus jums ir tiesības izmantot, un pārbaudiet to platformu noteikumus, kur publicējat: dažām ir noteikumi par MI veidotu mūziku.",
   "Vai mans teksts ir privāts?",
-  "Jā. Jūsu teksts un dziesmas nekad nepamet pārlūku un paliek tur, līdz tās izdzēšat. Lai uzlabotu vietni, anonīmi skaitām lietojumu: cik dziesmu izveidots, to garumu un izvēlēto stilu. Nav sīkdatņu, nav kontu, un mēs nekad neredzam jūsu tekstu. Ja pierakstāties Augstas kvalitātes gaidītāju sarakstam, jūsu e-pastu glabājam tikai, lai paziņotu par palaišanu.",
+  "Jā. Jūsu teksts un dziesmas nekad nepamet pārlūku un paliek tur, līdz tās izdzēšat. Lai uzlabotu vietni, anonīmi skaitām lietojumu: cik dziesmu izveidots, to garumu, izvēlēto stilu un to, no kurienes nāk apmeklētāji. Nav sīkdatņu, nav kontu, un mēs nekad neredzam jūsu tekstu. Ja pierakstāties Augstas kvalitātes gaidītāju sarakstam, jūsu e-pastu glabājam tikai, lai paziņotu par palaišanu.",
   "Dziesmas top jūsu ierīcē. Jūsu teksts un dziesmas nekad to nepamet.",
   "Licences",
   "Kā tas darbojas",

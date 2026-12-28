@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Kas võin tehtud laule kasutada?",
   "Iga laulu saad alla laadida MP3 või WAV vormingus ja kasutada oma videotes, otseülekannetes ja projektides. Võid oma laule ka müüa: me ei nõua neile mingeid õigusi. Kasuta sõnu, mille kasutamiseks sul on õigus, ja kontrolli platvormide reegleid, kus avaldad: mõnel on tehisintellektiga tehtud muusika kohta reeglid.",
   "Kas mu sõnad on privaatsed?",
-  "Jah. Sinu sõnad ja laulud ei lahku kunagi brauserist ning jäävad sinna, kuni need kustutad. Saidi parandamiseks loendame anonüümselt kasutust: mitu laulu tehti, nende pikkust ja valitud stiili. Küpsiseid ega kontosid pole ning me ei näe kunagi sinu sõnu. Kui liitud Kõrge kvaliteedi ootenimekirjaga, hoiame su e-posti ainult selleks, et anda teada, kui see valmis on.",
+  "Jah. Sinu sõnad ja laulud ei lahku kunagi brauserist ning jäävad sinna, kuni need kustutad. Saidi parandamiseks loendame anonüümselt kasutust: mitu laulu tehti, nende pikkust, valitud stiili ja seda, kust külastajad tulevad. Küpsiseid ega kontosid pole ning me ei näe kunagi sinu sõnu. Kui liitud Kõrge kvaliteedi ootenimekirjaga, hoiame su e-posti ainult selleks, et anda teada, kui see valmis on.",
   "Laulud tehakse sinu enda seadmes. Sinu sõnad ja laulud ei lahku sellest kunagi.",
   "Litsentsid",
   "Kuidas see töötab",

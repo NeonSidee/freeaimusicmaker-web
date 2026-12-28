@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Yaptığım şarkıları kullanabilir miyim?",
   "Her şarkıyı MP3 ya da WAV olarak indirip videolarında, yayınlarında ve projelerinde kullanabilirsin. Şarkılarını satabilirsin de; onlar üzerinde hiçbir hak iddia etmiyoruz. Haklarına sahip olduğun sözleri kullan ve yayınladığın platformların kurallarını kontrol et; bazılarının yapay zeka müziği hakkında kuralları var.",
   "Sözlerim gizli kalıyor mu?",
-  "Evet. Sözlerin ve şarkıların tarayıcından hiç çıkmaz ve sen silene kadar orada kalır. Siteyi geliştirmek için kullanımı anonim olarak sayarız; örneğin kaç şarkı yapıldığını, uzunluklarını ve seçilen tarzı. Çerez yok, hesap yok ve sözlerini asla görmeyiz. Yüksek Kalite bekleme listesine katılırsan, e-postanı sadece çıktığında haber vermek için saklarız.",
+  "Evet. Sözlerin ve şarkıların tarayıcından hiç çıkmaz ve sen silene kadar orada kalır. Siteyi geliştirmek için kullanımı anonim olarak sayarız; örneğin kaç şarkı yapıldığını, uzunluklarını, seçilen tarzı ve ziyaretçilerin nereden geldiğini. Çerez yok, hesap yok ve sözlerini asla görmeyiz. Yüksek Kalite bekleme listesine katılırsan, e-postanı sadece çıktığında haber vermek için saklarız.",
   "Şarkılar kendi cihazında yapılır. Sözlerin ve şarkıların oradan hiç çıkmaz.",
   "Lisanslar",
   "Nasıl çalışır",

@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Czy mogę używać stworzonych piosenek?",
   "Możesz pobrać każdą piosenkę jako MP3 lub WAV i używać jej w filmach, streamach i projektach. Możesz też sprzedawać swoje piosenki: nie rościmy sobie do nich żadnych praw. Używaj tekstów, do których masz prawa, i sprawdź zasady platform, na których publikujesz, bo niektóre mają reguły dotyczące muzyki AI.",
   "Czy mój tekst jest prywatny?",
-  "Tak. Twój tekst i piosenki nigdy nie opuszczają przeglądarki i zostają tam, dopóki ich nie usuniesz. Aby ulepszać stronę, liczymy użycie anonimowo, np. ile piosenek powstaje, ich długość i wybrany styl. Bez plików cookie, bez kont, i nigdy nie widzimy twojego tekstu. Jeśli zapiszesz się na listę Wysokiej jakości, zachowamy twój e-mail tylko po to, by dać ci znać o premierze.",
+  "Tak. Twój tekst i piosenki nigdy nie opuszczają przeglądarki i zostają tam, dopóki ich nie usuniesz. Aby ulepszać stronę, liczymy użycie anonimowo, np. ile piosenek powstaje, ich długość, wybrany styl i skąd przychodzą odwiedzający. Bez plików cookie, bez kont, i nigdy nie widzimy twojego tekstu. Jeśli zapiszesz się na listę Wysokiej jakości, zachowamy twój e-mail tylko po to, by dać ci znać o premierze.",
   "Piosenki powstają na twoim urządzeniu. Twój tekst i piosenki nigdy go nie opuszczają.",
   "Licencje",
   "Jak to działa",

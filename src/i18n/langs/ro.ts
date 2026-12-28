@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Pot folosi melodiile pe care le fac?",
   "Poți descărca fiecare melodie în MP3 sau WAV și o poți folosi în videoclipuri, streamuri și proiecte. Îți poți și vinde melodiile: nu revendicăm niciun drept asupra lor. Folosește versuri pe care ai dreptul să le folosești și verifică regulile platformelor unde publici, pentru că unele au reguli pentru muzica făcută cu AI.",
   "Versurile mele sunt private?",
-  "Da. Versurile și melodiile tale nu părăsesc niciodată browserul și rămân acolo până le ștergi. Ca să îmbunătățim site-ul, numărăm anonim utilizarea, de exemplu câte melodii se fac, durata lor și stilul ales. Nu există cookie-uri și nici conturi, iar noi nu vedem niciodată versurile tale. Dacă te înscrii pe lista de așteptare pentru Calitate înaltă, păstrăm e-mailul doar ca să te anunțăm când e gata.",
+  "Da. Versurile și melodiile tale nu părăsesc niciodată browserul și rămân acolo până le ștergi. Ca să îmbunătățim site-ul, numărăm anonim utilizarea, de exemplu câte melodii se fac, durata lor, stilul ales și de unde vin vizitatorii. Nu există cookie-uri și nici conturi, iar noi nu vedem niciodată versurile tale. Dacă te înscrii pe lista de așteptare pentru Calitate înaltă, păstrăm e-mailul doar ca să te anunțăm când e gata.",
   "Melodiile se fac pe propriul tău dispozitiv. Versurile și melodiile tale nu-l părăsesc niciodată.",
   "Licențe",
   "Cum funcționează",

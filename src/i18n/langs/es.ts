@@ -87,7 +87,7 @@ export const strings: string[] = [
   "¿Puedo usar las canciones que creo?",
   "Puedes descargar cada canción en MP3 o WAV y usarla en tus vídeos, directos y proyectos. También puedes vender tus canciones: no reclamamos ningún derecho sobre ellas. Usa letras sobre las que tengas derechos y revisa las normas de cada plataforma donde publiques, ya que algunas tienen reglas sobre la música hecha con IA.",
   "¿Mi letra es privada?",
-  "Sí. Tu letra y tus canciones nunca salen de tu navegador y se quedan ahí hasta que las borres. Para mejorar el sitio contamos el uso de forma anónima, como cuántas canciones se crean, su duración y el estilo elegido. No hay cookies ni cuentas, y nunca vemos tu letra. Si te apuntas a la lista de Alta calidad, guardamos tu correo solo para avisarte cuando esté disponible.",
+  "Sí. Tu letra y tus canciones nunca salen de tu navegador y se quedan ahí hasta que las borres. Para mejorar el sitio contamos el uso de forma anónima, como cuántas canciones se crean, su duración, el estilo elegido y de dónde vienen las visitas. No hay cookies ni cuentas, y nunca vemos tu letra. Si te apuntas a la lista de Alta calidad, guardamos tu correo solo para avisarte cuando esté disponible.",
   "Las canciones se crean en tu propio dispositivo. Tu letra y tus canciones nunca salen de él.",
   "Licencias",
   "Cómo funciona",

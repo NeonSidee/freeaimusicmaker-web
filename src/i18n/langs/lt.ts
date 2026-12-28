@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Ar galiu naudoti sukurtas dainas?",
   "Kiekvieną dainą galite atsisiųsti MP3 arba WAV formatu ir naudoti savo vaizdo įrašuose, transliacijose ir projektuose. Savo dainas galite ir parduoti: mes nereiškiame jokių teisių į jas. Naudokite žodžius, kuriuos turite teisę naudoti, ir pasitikrinkite platformų, kuriose skelbiate, taisykles: kai kurios turi taisykles DI sukurtai muzikai.",
   "Ar mano žodžiai privatūs?",
-  "Taip. Jūsų žodžiai ir dainos niekada nepalieka naršyklės ir lieka joje, kol jų neištrinsite. Kad tobulintume svetainę, anonimiškai skaičiuojame naudojimą: kiek dainų sukurta, jų ilgį ir pasirinktą stilių. Jokių slapukų, jokių paskyrų, ir mes niekada nematome jūsų žodžių. Jei užsirašysite į Aukštos kokybės laukiančiųjų sąrašą, jūsų el. paštą saugome tik tam, kad praneštume apie paleidimą.",
+  "Taip. Jūsų žodžiai ir dainos niekada nepalieka naršyklės ir lieka joje, kol jų neištrinsite. Kad tobulintume svetainę, anonimiškai skaičiuojame naudojimą: kiek dainų sukurta, jų ilgį, pasirinktą stilių ir iš kur ateina lankytojai. Jokių slapukų, jokių paskyrų, ir mes niekada nematome jūsų žodžių. Jei užsirašysite į Aukštos kokybės laukiančiųjų sąrašą, jūsų el. paštą saugome tik tam, kad praneštume apie paleidimą.",
   "Dainos kuriamos jūsų įrenginyje. Jūsų žodžiai ir dainos niekada jo nepalieka.",
   "Licencijos",
   "Kaip tai veikia",

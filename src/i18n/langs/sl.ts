@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Ali lahko uporabljam pesmi, ki jih ustvarim?",
   "Vsako pesem lahko prenesete kot MP3 ali WAV in jo uporabite v svojih videoposnetkih, prenosih v živo in projektih. Svoje pesmi lahko tudi prodajate: do njih ne uveljavljamo nobenih pravic. Uporabljajte besedila, za katera imate pravice, in preverite pravila platform, kjer objavljate, saj imajo nekatere pravila za glasbo, ustvarjeno z AI.",
   "Je moje besedilo zasebno?",
-  "Da. Vaše besedilo in pesmi nikoli ne zapustijo brskalnika in ostanejo v njem, dokler jih ne izbrišete. Za izboljšanje strani anonimno štejemo uporabo, na primer koliko pesmi nastane, njihovo dolžino in izbrani slog. Ni piškotkov in ne računov, vašega besedila pa nikoli ne vidimo. Če se vpišete na čakalni seznam za Visoko kakovost, vaš e-poštni naslov hranimo le zato, da vam sporočimo, ko bo na voljo.",
+  "Da. Vaše besedilo in pesmi nikoli ne zapustijo brskalnika in ostanejo v njem, dokler jih ne izbrišete. Za izboljšanje strani anonimno štejemo uporabo, na primer koliko pesmi nastane, njihovo dolžino, izbrani slog in od kod prihajajo obiskovalci. Ni piškotkov in ne računov, vašega besedila pa nikoli ne vidimo. Če se vpišete na čakalni seznam za Visoko kakovost, vaš e-poštni naslov hranimo le zato, da vam sporočimo, ko bo na voljo.",
   "Pesmi nastajajo na vaši napravi. Vaše besedilo in pesmi je nikoli ne zapustijo.",
   "Licence",
   "Kako deluje",

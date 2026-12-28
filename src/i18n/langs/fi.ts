@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Saanko käyttää tekemiäni kappaleita?",
   "Voit ladata jokaisen kappaleen MP3- tai WAV-muodossa ja käyttää sitä videoissasi, striimeissäsi ja projekteissasi. Voit myös myydä kappaleesi: emme vaadi niihin mitään oikeuksia. Käytä sanoja, joihin sinulla on oikeus, ja tarkista julkaisualustojen säännöt, sillä joillakin on käytäntöjä tekoälyllä tehdystä musiikista.",
   "Ovatko sanani yksityisiä?",
-  "Kyllä. Sanasi ja kappaleesi eivät koskaan poistu selaimestasi, ja ne pysyvät siellä, kunnes poistat ne. Sivuston parantamiseksi laskemme anonyymia käyttöä, kuten kuinka monta kappaletta tehdään, niiden pituuden ja valitun musiikkityylin. Evästeitä tai tilejä ei ole, emmekä koskaan näe sanojasi. Jos liityt Korkean laadun odotuslistalle, säilytämme sähköpostisi vain kertoaksemme, kun se julkaistaan.",
+  "Kyllä. Sanasi ja kappaleesi eivät koskaan poistu selaimestasi, ja ne pysyvät siellä, kunnes poistat ne. Sivuston parantamiseksi laskemme anonyymia käyttöä, kuten kuinka monta kappaletta tehdään, niiden pituuden, valitun musiikkityylin ja sen, mistä kävijät tulevat. Evästeitä tai tilejä ei ole, emmekä koskaan näe sanojasi. Jos liityt Korkean laadun odotuslistalle, säilytämme sähköpostisi vain kertoaksemme, kun se julkaistaan.",
   "Kappaleet tehdään omalla laitteellasi. Sanasi ja kappaleesi eivät koskaan poistu siitä.",
   "Lisenssit",
   "Näin se toimii",

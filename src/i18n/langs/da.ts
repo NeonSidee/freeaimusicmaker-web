@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Må jeg bruge de sange, jeg laver?",
   "Du kan downloade hver sang som MP3 eller WAV og bruge den i dine videoer, streams og projekter. Du må også sælge dine sange: vi gør ikke krav på nogen rettigheder til dem. Brug tekster, du har ret til at bruge, og tjek reglerne på de platforme, du udgiver på, da nogle har regler for AI-lavet musik.",
   "Er min tekst privat?",
-  "Ja. Din tekst og dine sange forlader aldrig din browser og bliver der, indtil du sletter dem. For at forbedre siden tæller vi anonym brug, fx hvor mange sange der laves, deres længde og den valgte musikstil. Der er ingen cookies og ingen konti, og vi ser aldrig din tekst. Hvis du skriver dig på ventelisten til Høj kvalitet, gemmer vi kun din e-mail for at fortælle dig, når den er ude.",
+  "Ja. Din tekst og dine sange forlader aldrig din browser og bliver der, indtil du sletter dem. For at forbedre siden tæller vi anonym brug, fx hvor mange sange der laves, deres længde, den valgte musikstil og hvor de besøgende kommer fra. Der er ingen cookies og ingen konti, og vi ser aldrig din tekst. Hvis du skriver dig på ventelisten til Høj kvalitet, gemmer vi kun din e-mail for at fortælle dig, når den er ude.",
   "Sangene laves på din egen enhed. Din tekst og dine sange forlader den aldrig.",
   "Licenser",
   "Sådan virker det",

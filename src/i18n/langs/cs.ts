@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Můžu vytvořené písně používat?",
   "Každou píseň si můžete stáhnout jako MP3 nebo WAV a použít ji ve svých videích, streamech a projektech. Své písně můžete i prodávat: neděláme si na ně žádné nároky. Používejte texty, ke kterým máte práva, a zkontrolujte pravidla platforem, kde publikujete, protože některé mají pravidla pro hudbu vytvořenou AI.",
   "Je můj text soukromý?",
-  "Ano. Váš text a písně nikdy neopustí prohlížeč a zůstanou v něm, dokud je nesmažete. Abychom web zlepšovali, anonymně počítáme používání, například kolik písní vznikne, jak jsou dlouhé a jaký styl byl zvolen. Nejsou tu žádné cookies ani účty a váš text nikdy nevidíme. Pokud se zapíšete na čekací listinu Vysoké kvality, uchováme váš e-mail jen proto, abychom vám dali vědět, až bude venku.",
+  "Ano. Váš text a písně nikdy neopustí prohlížeč a zůstanou v něm, dokud je nesmažete. Abychom web zlepšovali, anonymně počítáme používání, například kolik písní vznikne, jak jsou dlouhé, jaký styl byl zvolen a odkud návštěvníci přicházejí. Nejsou tu žádné cookies ani účty a váš text nikdy nevidíme. Pokud se zapíšete na čekací listinu Vysoké kvality, uchováme váš e-mail jen proto, abychom vám dali vědět, až bude venku.",
   "Písně se tvoří na vašem vlastním zařízení. Váš text a písně ho nikdy neopustí.",
   "Licence",
   "Jak to funguje",

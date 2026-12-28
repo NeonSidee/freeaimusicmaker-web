@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Bolehkah saya memakai lagu yang saya buat?",
   "Kamu bisa mengunduh setiap lagu sebagai MP3 atau WAV dan memakainya di video, siaran, dan proyekmu. Kamu juga boleh menjual lagumu; kami tidak mengklaim hak apa pun atasnya. Gunakan lirik yang kamu punya haknya, dan cek aturan platform tempat kamu mengunggah, karena sebagian punya aturan tentang musik buatan AI.",
   "Apakah lirik saya pribadi?",
-  "Ya. Lirik dan lagumu tidak pernah keluar dari browser dan tetap di sana sampai kamu hapus. Untuk memperbaiki situs, kami menghitung penggunaan secara anonim, seperti berapa lagu dibuat, durasinya, dan gaya yang dipilih. Tanpa cookie, tanpa akun, dan kami tidak pernah melihat liriknya. Kalau kamu ikut daftar tunggu Kualitas Tinggi, email hanya kami simpan untuk memberi kabar saat rilis.",
+  "Ya. Lirik dan lagumu tidak pernah keluar dari browser dan tetap di sana sampai kamu hapus. Untuk memperbaiki situs, kami menghitung penggunaan secara anonim, seperti berapa lagu dibuat, durasinya, gaya yang dipilih, dan dari mana pengunjung datang. Tanpa cookie, tanpa akun, dan kami tidak pernah melihat liriknya. Kalau kamu ikut daftar tunggu Kualitas Tinggi, email hanya kami simpan untuk memberi kabar saat rilis.",
   "Lagu dibuat di perangkatmu sendiri. Lirik dan lagumu tidak pernah keluar dari sana.",
   "Lisensi",
   "Cara kerjanya",

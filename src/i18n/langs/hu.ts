@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Használhatom az elkészült dalokat?",
   "Minden dalt letölthetsz MP3 vagy WAV formátumban, és felhasználhatod a videóidban, streamjeidben és projektjeidben. A dalaidat el is adhatod: semmilyen jogot nem formálunk rájuk. Olyan szöveget használj, amelyhez jogod van, és nézd meg a platformok szabályait, ahol közzéteszed, mert némelyiknek szabályai vannak az MI-vel készült zenére.",
   "Privát marad a szövegem?",
-  "Igen. A szöveged és a dalaid soha nem hagyják el a böngésződet, és ott maradnak, amíg nem törlöd őket. Az oldal fejlesztéséhez névtelenül számoljuk a használatot, például hány dal készül, milyen hosszúak és milyen stílust választottak. Nincsenek sütik és fiókok, és soha nem látjuk a szövegedet. Ha feliratkozol a Magas minőség várólistájára, az e-mail-címedet csak azért őrizzük meg, hogy szóljunk, amikor elérhető.",
+  "Igen. A szöveged és a dalaid soha nem hagyják el a böngésződet, és ott maradnak, amíg nem törlöd őket. Az oldal fejlesztéséhez névtelenül számoljuk a használatot, például hány dal készül, milyen hosszúak, milyen stílust választottak, és honnan jönnek a látogatók. Nincsenek sütik és fiókok, és soha nem látjuk a szövegedet. Ha feliratkozol a Magas minőség várólistájára, az e-mail-címedet csak azért őrizzük meg, hogy szóljunk, amikor elérhető.",
   "A dalok a saját eszközödön készülnek. A szöveged és a dalaid soha nem hagyják el.",
   "Licencek",
   "Hogyan működik",

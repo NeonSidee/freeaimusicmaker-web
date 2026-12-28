@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Darf ich meine Songs verwenden?",
   "Du kannst jeden Song als MP3 oder WAV herunterladen und in Videos, Streams und Projekten nutzen. Du kannst deine Songs auch verkaufen, wir beanspruchen keine Rechte daran. Verwende Texte, an denen du die Rechte hast, und prüf die Regeln jeder Plattform, auf der du veröffentlichst – manche haben Vorgaben für KI-Musik.",
   "Bleibt mein Text privat?",
-  "Ja. Dein Text und deine Songs verlassen nie deinen Browser und bleiben dort, bis du sie löschst. Um die Seite zu verbessern, zählen wir die Nutzung anonym, etwa wie viele Songs entstehen, ihre Länge und den gewählten Stil. Keine Cookies, keine Konten, und wir sehen deinen Text nie. Wenn du dich für die Warteliste von High Quality einträgst, nutzen wir deine E-Mail nur, um dir Bescheid zu geben.",
+  "Ja. Dein Text und deine Songs verlassen nie deinen Browser und bleiben dort, bis du sie löschst. Um die Seite zu verbessern, zählen wir die Nutzung anonym, etwa wie viele Songs entstehen, ihre Länge, den gewählten Stil und woher die Besucher kommen. Keine Cookies, keine Konten, und wir sehen deinen Text nie. Wenn du dich für die Warteliste von High Quality einträgst, nutzen wir deine E-Mail nur, um dir Bescheid zu geben.",
   "Songs entstehen auf deinem eigenen Gerät. Dein Text und deine Songs verlassen es nie.",
   "Lizenzen",
   "So funktioniert's",

@@ -89,7 +89,7 @@ export const EN: string[] = [
   "Can I use the songs I make?",
   "You can download every song as MP3 or WAV and use it in your videos, streams and projects. You can also sell your songs, and we don't claim any rights in them. Use lyrics you have the right to use, and check the rules of any platform you publish to, as some have policies on AI-made music.",
   "Are my lyrics private?",
-  "Yes. Your lyrics and songs never leave your browser, and they stay there until you delete them. To improve the site we count anonymous usage, such as how many songs are made, their length and the music style picked. There are no cookies and no accounts, and we never see your lyrics. If you join the waitlist for High quality, we keep your email only to tell you when it is out.",
+  "Yes. Your lyrics and songs never leave your browser, and they stay there until you delete them. To improve the site we count anonymous usage, such as how many songs are made, their length, the music style asked for and where visitors come from. There are no cookies and no accounts, and we never see your lyrics. If you join the waitlist for High quality, we keep your email only to tell you when it is out.",
   "Songs are made on your own device. Your lyrics and songs never leave it.",
   "Licences",
   "How it works",

@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Mag ik de nummers gebruiken die ik maak?",
   "Je kunt elk nummer downloaden als MP3 of WAV en gebruiken in je video's, streams en projecten. Je mag je nummers ook verkopen: wij claimen er geen rechten op. Gebruik teksten waarvoor je de rechten hebt en check de regels van elk platform waarop je publiceert, want sommige hebben regels voor AI-muziek.",
   "Blijft mijn tekst privé?",
-  "Ja. Je tekst en nummers verlaten nooit je browser en blijven daar tot je ze verwijdert. Om de site te verbeteren tellen we anoniem gebruik, zoals hoeveel nummers er gemaakt worden, de lengte en de gekozen stijl. Geen cookies, geen accounts, en we zien je tekst nooit. Als je je aanmeldt voor de wachtlijst van Hoge kwaliteit, bewaren we je e-mail alleen om je te laten weten wanneer het er is.",
+  "Ja. Je tekst en nummers verlaten nooit je browser en blijven daar tot je ze verwijdert. Om de site te verbeteren tellen we anoniem gebruik, zoals hoeveel nummers er gemaakt worden, de lengte, de gekozen stijl en waar bezoekers vandaan komen. Geen cookies, geen accounts, en we zien je tekst nooit. Als je je aanmeldt voor de wachtlijst van Hoge kwaliteit, bewaren we je e-mail alleen om je te laten weten wanneer het er is.",
   "Nummers worden op je eigen apparaat gemaakt. Je tekst en nummers verlaten het nooit.",
   "Licenties",
   "Hoe het werkt",

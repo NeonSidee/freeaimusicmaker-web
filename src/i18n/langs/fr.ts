@@ -87,7 +87,7 @@ export const strings: string[] = [
   "Puis-je utiliser les chansons que je crée ?",
   "Vous pouvez télécharger chaque chanson en MP3 ou WAV et l'utiliser dans vos vidéos, streams et projets. Vous pouvez aussi vendre vos chansons : nous ne revendiquons aucun droit dessus. Utilisez des paroles dont vous avez les droits, et vérifiez les règles des plateformes où vous publiez : certaines encadrent la musique faite par IA.",
   "Mes paroles restent-elles privées ?",
-  "Oui. Vos paroles et vos chansons ne quittent jamais votre navigateur et y restent jusqu'à ce que vous les supprimiez. Pour améliorer le site, nous comptons l'usage de façon anonyme : nombre de chansons, durée et style choisi. Pas de cookies, pas de comptes, et nous ne voyons jamais vos paroles. Si vous rejoignez la liste d'attente Haute qualité, nous gardons votre e-mail uniquement pour vous prévenir de sa sortie.",
+  "Oui. Vos paroles et vos chansons ne quittent jamais votre navigateur et y restent jusqu'à ce que vous les supprimiez. Pour améliorer le site, nous comptons l'usage de façon anonyme : nombre de chansons, durée, style choisi et provenance des visites. Pas de cookies, pas de comptes, et nous ne voyons jamais vos paroles. Si vous rejoignez la liste d'attente Haute qualité, nous gardons votre e-mail uniquement pour vous prévenir de sa sortie.",
   "Les chansons sont créées sur votre propre appareil. Vos paroles et vos chansons ne le quittent jamais.",
   "Licences",
   "Comment ça marche",
