@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Várakozás a szöveg feldolgozására…",
   "A szöveg feldolgozása…",
   "Nem sikerült a szöveget ehhez a dalhoz illeszteni.",
-  "Ezt a szót nem hallottuk a dalban",
   "Az MP3-at nem sikerült elkészíteni. A WAV letöltése továbbra is működik.",
   "Ennek a böngészőnek nincs megosztás menüje, ezért letöltöttük az MP3-at, hogy elküldhesd.",
   "Valami váratlanul leállt. Töltsd újra az oldalt, és próbáld újra.",

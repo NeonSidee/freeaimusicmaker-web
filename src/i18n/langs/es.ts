@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Esperando para procesar la letra…",
   "Procesando la letra…",
   "No pudimos sincronizar la letra con esta canción.",
-  "No oímos esta palabra en la canción",
   "No se pudo crear el MP3. La descarga WAV sigue funcionando.",
   "Este navegador no tiene menú para compartir, así que el MP3 se ha descargado para que lo envíes.",
   "Algo se detuvo inesperadamente. Recarga la página e inténtalo de nuevo.",

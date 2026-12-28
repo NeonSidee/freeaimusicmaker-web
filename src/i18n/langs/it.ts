@@ -139,7 +139,6 @@ export const strings: string[] = [
   "In attesa di elaborare il testo…",
   "Elaborazione del testo…",
   "Non siamo riusciti ad abbinare il testo a questa canzone.",
-  "Non abbiamo sentito questa parola nella canzone",
   "Non è stato possibile creare l'MP3. Il download WAV funziona comunque.",
   "Questo browser non ha un menu di condivisione, quindi l'MP3 è stato scaricato per inviarlo.",
   "Qualcosa si è interrotto. Ricarica la pagina e riprova.",

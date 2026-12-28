@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Väntar på att bearbeta texten…",
   "Bearbetar texten…",
   "Vi kunde inte matcha texten med den här låten.",
-  "Vi kunde inte höra det här ordet i låten",
   "MP3-filen kunde inte skapas. WAV-nedladdningen fungerar fortfarande.",
   "Den här webbläsaren har ingen delningsmeny, så MP3-filen laddades ner så att du kan skicka den.",
   "Något stannade oväntat. Ladda om sidan och försök igen.",

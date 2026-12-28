@@ -43,7 +43,7 @@ Built into the Flash WebAssembly files. https://github.com/ggml-org/llama.cpp
 https://github.com/ace-step/ACE-Step-1.5
 
 == ONNX Runtime Web (MIT), Copyright (c) Microsoft Corporation ==
-Runs the two models that listen to a finished song, for the lyrics that light up. https://github.com/microsoft/onnxruntime
+Runs the two models that listen to a finished song, for the lyrics that follow the song. https://github.com/microsoft/onnxruntime
 
 == Whisper large-v3-turbo (MIT), Copyright (c) 2022 OpenAI ==
 https://github.com/openai/whisper. Browser-ready files: https://huggingface.co/onnx-community/whisper-large-v3-turbo_timestamped
@@ -57,7 +57,7 @@ The man who dances while a song is made is one of its avatars, with other colour
 The MIT terms printed above for @zeon.net/ace-step-webgpu are the same for every entry marked (MIT).
 
 == Open Chinese Convert dictionary (Apache-2.0) ==
-A small part of its table of signs, so that lyrics in either Chinese script light up. https://github.com/BYVoid/OpenCC
+A small part of its table of signs, so that lyrics in either Chinese script follow the song. https://github.com/BYVoid/OpenCC
 Licence text (Apache-2.0): /flash/LICENSE-ace-open-music.txt
 
 == @breezystack/lamejs (LGPL-3.0) ==

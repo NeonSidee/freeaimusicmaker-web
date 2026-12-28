@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Laukiama žodžių apdorojimo…",
   "Apdorojami žodžiai…",
   "Nepavyko suderinti žodžių su šia daina.",
-  "Šio žodžio dainoje neišgirdome",
   "Nepavyko sukurti MP3. WAV atsisiuntimas vis tiek veikia.",
   "Šioje naršyklėje nėra dalijimosi meniu, todėl MP3 atsisiųstas, kad galėtumėte jį išsiųsti.",
   "Kažkas netikėtai sustojo. Perkraukite puslapį ir bandykite dar kartą.",

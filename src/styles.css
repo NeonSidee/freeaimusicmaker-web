@@ -2111,7 +2111,7 @@ input[type="range"]::-moz-range-thumb {
   opacity: 0.45;
 }
 
-/* ---------- words lit up as they're sung ---------- */
+/* ---------- lyrics that follow the song ---------- */
 .song-info {
   position: relative;
 }
@@ -2215,10 +2215,6 @@ input[type="range"]::-moz-range-thumb {
   margin: 0;
   font-size: var(--lyric, 15px); /* a little smaller where lines nearly fit: see fit() in main.ts */
   text-wrap: balance;
-  color: var(--muted);
-  transition: color 200ms;
-}
-.words-line.active {
   color: var(--ink);
 }
 .words-sheet.measuring .words-line {
@@ -2234,23 +2230,9 @@ input[type="range"]::-moz-range-thumb {
 .words-tag:first-child {
   margin-top: 0;
 }
+/* A click on a word goes to its place in the song */
 .is-timed .word {
   cursor: pointer;
-  border-radius: 4px;
-  padding: 0 1px;
-  margin: 0 -1px; /* the highlight's edge takes no room, so a line is as long as its words */
-  transition: color 120ms, background-color 120ms;
-}
-.is-timed .word.done {
-  color: var(--ink);
-}
-.is-timed .word.now {
-  color: #fff;
-  background: var(--brand);
-}
-.is-timed .word.missed {
-  opacity: 0.4;
-  cursor: default;
 }
 .words-status {
   margin: 8px 0 0;
@@ -2258,9 +2240,6 @@ input[type="range"]::-moz-range-thumb {
 }
 .words-status:empty {
   display: none;
-}
-@media (prefers-reduced-motion: reduce) {
-  .words-line, .is-timed .word { transition: none; }
 }
 
 /* ---------- High quality: coming soon, with a waitlist ---------- */
@@ -2666,8 +2645,8 @@ textarea {
     padding: 10px 18px;
     font-size: 15px;
   }
-  /* The song's lyrics unfold in full rather than scroll inside the card */
-  .words-sheet {
+  /* Lyrics that don't follow the song unfold in full rather than scroll inside the card */
+  .song-words:not(.is-timed) .words-sheet {
     max-height: none;
     overflow: visible;
   }

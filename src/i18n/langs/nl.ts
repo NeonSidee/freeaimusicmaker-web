@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Wachten op tekstverwerking…",
   "Tekst verwerken…",
   "We konden de tekst niet aan dit nummer koppelen.",
-  "Dit woord hoorden we niet in het nummer",
   "De MP3 kon niet gemaakt worden. De WAV-download werkt nog wel.",
   "Deze browser heeft geen deelmenu, dus de MP3 is gedownload zodat je hem kunt versturen.",
   "Er stopte iets onverwacht. Herlaad de pagina en probeer het opnieuw.",

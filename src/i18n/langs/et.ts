@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Ootan sõnade töötlemist…",
   "Töötlen sõnu…",
   "Sõnu ei õnnestunud selle lauluga sobitada.",
-  "Me ei kuulnud seda sõna laulus",
   "MP3-faili ei õnnestunud teha. WAV allalaadimine töötab endiselt.",
   "Sellel brauseril pole jagamismenüüd, seega MP3 laaditi alla, et saaksid selle saata.",
   "Midagi peatus ootamatult. Laadi leht uuesti ja proovi veel kord.",

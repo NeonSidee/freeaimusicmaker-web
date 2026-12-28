@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Gaida teksta apstrādi…",
   "Apstrādā tekstu…",
   "Neizdevās saskaņot tekstu ar šo dziesmu.",
-  "Šo vārdu dziesmā nesadzirdējām",
   "Neizdevās izveidot MP3. WAV lejupielāde joprojām darbojas.",
   "Šajā pārlūkā nav kopīgošanas izvēlnes, tāpēc MP3 tika lejupielādēts, lai varat to nosūtīt.",
   "Kaut kas negaidīti apstājās. Pārlādējiet lapu un mēģiniet vēlreiz.",

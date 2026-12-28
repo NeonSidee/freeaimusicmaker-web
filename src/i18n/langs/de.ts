@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Warte auf Textverarbeitung…",
   "Text wird verarbeitet…",
   "Wir konnten den Text diesem Song nicht zuordnen.",
-  "Dieses Wort war im Song nicht zu hören",
   "Die MP3 konnte nicht erstellt werden. Der WAV-Download funktioniert weiterhin.",
   "Dieser Browser hat kein Teilen-Menü, deshalb wurde die MP3 zum Versenden heruntergeladen.",
   "Etwas wurde unerwartet beendet. Lade die Seite neu und versuch es noch mal.",

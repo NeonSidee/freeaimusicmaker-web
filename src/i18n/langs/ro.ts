@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Se așteaptă procesarea versurilor…",
   "Se procesează versurile…",
   "Nu am putut potrivi versurile cu această melodie.",
-  "Nu am auzit acest cuvânt în melodie",
   "MP3-ul nu a putut fi creat. Descărcarea WAV funcționează în continuare.",
   "Acest browser nu are meniu de distribuire, așa că MP3-ul a fost descărcat ca să-l poți trimite.",
   "Ceva s-a oprit neașteptat. Reîncarcă pagina și încearcă din nou.",

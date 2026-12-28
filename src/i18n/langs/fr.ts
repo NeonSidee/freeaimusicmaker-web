@@ -139,7 +139,6 @@ export const strings: string[] = [
   "En attente du traitement des paroles…",
   "Traitement des paroles…",
   "Impossible de synchroniser les paroles avec cette chanson.",
-  "Ce mot n'a pas été entendu dans la chanson",
   "Le MP3 n'a pas pu être créé. Le téléchargement WAV fonctionne toujours.",
   "Ce navigateur n'a pas de menu de partage : le MP3 a été téléchargé pour que vous l'envoyiez.",
   "Quelque chose s'est arrêté. Rechargez la page et réessayez.",

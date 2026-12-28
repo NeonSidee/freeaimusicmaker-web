@@ -141,7 +141,6 @@ export const EN: string[] = [
   "Waiting to process lyrics…",
   "Processing lyrics…",
   "We couldn't match the lyrics to this song.",
-  "We couldn't hear this word in the song",
   "The MP3 couldn't be made. The WAV download still works.",
   "This browser has no share menu, so the MP3 was downloaded for you to send.",
   "Something stopped unexpectedly. Reload the page and try again.",

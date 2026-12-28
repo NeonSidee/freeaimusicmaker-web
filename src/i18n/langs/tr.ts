@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Sözlerin işlenmesi bekleniyor…",
   "Sözler işleniyor…",
   "Sözleri bu şarkıyla eşleştiremedik.",
-  "Bu kelimeyi şarkıda duymadık",
   "MP3 oluşturulamadı. WAV indirme hâlâ çalışıyor.",
   "Bu tarayıcıda paylaşım menüsü yok, bu yüzden MP3 göndermen için indirildi.",
   "Bir şey beklenmedik şekilde durdu. Sayfayı yenile ve tekrar dene.",

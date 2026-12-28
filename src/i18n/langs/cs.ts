@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Čekám na zpracování textu…",
   "Zpracovávám text…",
   "Text se nepodařilo spárovat s touto písní.",
-  "Toto slovo jsme v písni neslyšeli",
   "MP3 se nepodařilo vytvořit. Stažení WAV stále funguje.",
   "Tento prohlížeč nemá nabídku sdílení, takže MP3 byla stažena, abyste ji mohli poslat.",
   "Něco se nečekaně zastavilo. Obnovte stránku a zkuste to znovu.",

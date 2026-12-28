@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Odotetaan sanojen käsittelyä…",
   "Käsitellään sanoja…",
   "Emme saaneet sovitettua sanoja tähän kappaleeseen.",
-  "Emme kuulleet tätä sanaa kappaleessa",
   "MP3-tiedostoa ei voitu tehdä. WAV-lataus toimii edelleen.",
   "Tässä selaimessa ei ole jakovalikkoa, joten MP3 ladattiin, jotta voit lähettää sen.",
   "Jokin pysähtyi odottamatta. Lataa sivu uudelleen ja yritä uudestaan.",

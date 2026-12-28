@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Menunggu pemrosesan lirik…",
   "Memproses lirik…",
   "Kami tidak bisa mencocokkan lirik dengan lagu ini.",
-  "Kami tidak mendengar kata ini di lagu",
   "MP3 tidak bisa dibuat. Unduhan WAV tetap bisa.",
   "Browser ini tidak punya menu bagikan, jadi MP3 diunduh agar bisa kamu kirim.",
   "Ada yang berhenti tiba-tiba. Muat ulang halaman dan coba lagi.",

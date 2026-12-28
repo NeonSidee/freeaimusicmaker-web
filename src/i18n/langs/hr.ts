@@ -139,7 +139,6 @@ export const strings: string[] = [
   "Čekam obradu teksta…",
   "Obrađujem tekst…",
   "Tekst nismo uspjeli uskladiti s ovom pjesmom.",
-  "Ovu riječ nismo čuli u pjesmi",
   "MP3 se nije mogao napraviti. Preuzimanje WAV-a i dalje radi.",
   "Ovaj preglednik nema izbornik za dijeljenje, pa je MP3 preuzet da ga možete poslati.",
   "Nešto se neočekivano zaustavilo. Ponovno učitajte stranicu i pokušajte opet.",
