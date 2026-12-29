@@ -1866,6 +1866,37 @@ input[type="range"]::-moz-range-thumb {
   padding: 6px 12px;
 }
 
+/* Touch screens: the bin asks first, in the place of the buttons and just as high (measured from the card's lower edge:
+   on phones the seed in this row is placed from the card as well) */
+.song .actions.asking .song-btn {
+  visibility: hidden;
+}
+.ask-delete {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: inherit;
+  animation: ask-in 160ms ease-out;
+}
+.song .actions .ask-delete button {
+  border-radius: 10px;
+  background: var(--brand-soft);
+  color: var(--ink);
+  font-weight: 600;
+}
+.song .actions .ask-delete .yes {
+  background: var(--danger);
+  color: var(--card);
+}
+@keyframes ask-in {
+  from {
+    opacity: 0;
+  }
+}
+
 /* For people who have the page read to them */
 .sr-only {
   position: absolute;
