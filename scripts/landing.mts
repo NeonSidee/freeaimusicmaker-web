@@ -32,7 +32,7 @@ const schema = (page: Landing, url: string) => ({
       url: `${SITE}/`,
       logo: { "@type": "ImageObject", url: `${SITE}/icon-512.png`, width: 512, height: 512 },
     },
-    { "@type": "WebSite", "@id": `${SITE}/#website`, url: `${SITE}/`, name: "Free AI Music Maker", publisher: { "@id": `${SITE}/#org` } },
+    { "@type": "WebSite", "@id": `${SITE}/#website`, url: `${SITE}/`, name: "FreeAIMusicMaker", alternateName: ["Free AI Music Maker", "freeaimusicmaker.com"], publisher: { "@id": `${SITE}/#org` } },
     {
       "@type": "WebApplication",
       "@id": `${url}#app`,
