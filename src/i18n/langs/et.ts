@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Hingestatud hääl",
   "Hingav hääl",
   "Kähe hääl",
-  "Sosin",
   "Kõrge hääl",
   "Võimas hääl",
   "Rühmalaul",

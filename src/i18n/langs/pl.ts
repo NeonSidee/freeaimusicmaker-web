@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Soulowy głos",
   "Zmysłowy szept",
   "Zachrypnięty głos",
-  "Szeptem",
   "Wysoki głos",
   "Mocny głos",
   "Śpiew grupowy",

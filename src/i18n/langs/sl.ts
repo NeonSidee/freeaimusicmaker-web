@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Čustven glas",
   "Zračen glas",
   "Hripav glas",
-  "Šepetaje",
   "Visok glas",
   "Močan glas",
   "Skupinsko petje",

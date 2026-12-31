@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Suara penuh jiwa",
   "Suara mendesah",
   "Suara serak",
-  "Berbisik",
   "Suara tinggi",
   "Suara kuat",
   "Nyanyi bersama",

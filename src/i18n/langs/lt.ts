@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Jausmingas balsas",
   "Švelnus, dūsaujantis balsas",
   "Kimus balsas",
-  "Pašnibždomis",
   "Aukštas balsas",
   "Galingas balsas",
   "Grupinis dainavimas",

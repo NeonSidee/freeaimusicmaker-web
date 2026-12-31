@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Sjælfuld stemme",
   "Luftig stemme",
   "Hæs stemme",
-  "Hviskende",
   "Høj stemme",
   "Kraftfuld stemme",
   "Gruppesang",

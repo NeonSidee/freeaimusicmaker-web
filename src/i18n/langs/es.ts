@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Voz con alma",
   "Voz susurrante",
   "Voz rasgada",
-  "Susurrada",
   "Voz aguda",
   "Voz potente",
   "Canto en grupo",

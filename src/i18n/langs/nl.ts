@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Soulvolle stem",
   "Hese, zachte stem",
   "Rauwe stem",
-  "Fluisterend",
   "Hoge stem",
   "Krachtige stem",
   "Groepszang",

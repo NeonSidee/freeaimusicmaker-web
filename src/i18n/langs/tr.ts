@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Duygulu ses",
   "Nefesli ses",
   "Kısık ses",
-  "Fısıltı",
   "İnce ses",
   "Güçlü ses",
   "Grup vokali",

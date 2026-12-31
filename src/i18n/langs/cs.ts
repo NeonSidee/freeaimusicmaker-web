@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Procítěný hlas",
   "Zadýchaný hlas",
   "Chraplavý hlas",
-  "Šeptem",
   "Vysoký hlas",
   "Silný hlas",
   "Skupinový zpěv",

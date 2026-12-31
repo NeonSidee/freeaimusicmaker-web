@@ -238,7 +238,6 @@ export const EN: string[] = [
   "Soulful voice",
   "Breathy voice",
   "Raspy voice",
-  "Whispered",
   "High voice",
   "Powerful voice",
   "Group singing",

@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Sielukas ääni",
   "Hengittävä ääni",
   "Käheä ääni",
-  "Kuiskaus",
   "Korkea ääni",
   "Voimakas ääni",
   "Ryhmälaulu",

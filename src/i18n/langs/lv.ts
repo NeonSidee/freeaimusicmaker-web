@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Dvēseliska balss",
   "Elpojoša balss",
   "Piesmakusi balss",
-  "Čukstus",
   "Augsta balss",
   "Spēcīga balss",
   "Grupas dziedāšana",

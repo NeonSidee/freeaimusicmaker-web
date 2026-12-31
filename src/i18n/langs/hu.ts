@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Lelkes soulhang",
   "Leheletfinom hang",
   "Rekedtes hang",
-  "Suttogva",
   "Magas hang",
   "Erőteljes hang",
   "Csoportos ének",

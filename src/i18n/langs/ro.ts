@@ -236,7 +236,6 @@ export const strings: string[] = [
   "Voce plină de suflet",
   "Voce suflată",
   "Voce răgușită",
-  "Șoptit",
   "Voce înaltă",
   "Voce puternică",
   "Cântat în grup",
