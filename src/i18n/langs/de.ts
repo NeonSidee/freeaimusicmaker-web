@@ -309,6 +309,8 @@ export const strings: string[] = [
   "Öffne den Link dort in Chrome oder Edge. Dein Song ist schon eingetragen.",
   "An einen Computer schicken",
   "In Firefox dauert das viel länger als in Chrome oder Edge.",
+  "Genau",
+  "Hält sich enger an deinen Text",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "Der Rest des Downloads braucht etwa $1 freien Speicherplatz.",
   "Meinen Song erstellen, dauert etwa $1 Sekunden",
   "Meinen Song erstellen, dauert etwa $1 Minuten",
+  "„Genau“ braucht einen zusätzlichen einmaligen Download (etwa $1 GB), und Songs dauern damit ein Vielfaches länger.",
 ];

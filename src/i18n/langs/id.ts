@@ -309,6 +309,8 @@ export const strings: string[] = [
   "Buka tautannya di sana dengan Chrome atau Edge. Lagumu sudah terisi.",
   "Kirim ke komputer",
   "Di Firefox ini jauh lebih lama daripada di Chrome atau Edge.",
+  "Ketat",
+  "Lebih setia mengikuti lirikmu",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "Sisa unduhan membutuhkan sekitar $1 ruang kosong.",
   "Buat laguku, perlu sekitar $1 detik",
   "Buat laguku, perlu sekitar $1 menit",
+  "“Ketat” butuh unduhan tambahan sekali saja (sekitar $1 GB), dan lagu butuh waktu beberapa kali lebih lama.",
 ];

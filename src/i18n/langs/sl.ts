@@ -309,6 +309,8 @@ export const strings: string[] = [
   "Tam odprite povezavo v brskalniku Chrome ali Edge. Vaša pesem bo že vpisana.",
   "Pošlji v računalnik",
   "V Firefoxu to traja veliko dlje kot v brskalniku Chrome ali Edge.",
+  "Natančno",
+  "Natančneje sledi vašemu besedilu",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "Preostanek prenosa potrebuje približno $1 prostega prostora.",
   "Ustvari mojo pesem, traja približno $1 sekund",
   "Ustvari mojo pesem, traja približno $1 min",
+  "»Natančno« potrebuje dodaten enkraten prenos (približno $1 GB), pesmi s tem pa nastajajo nekajkrat dlje.",
 ];

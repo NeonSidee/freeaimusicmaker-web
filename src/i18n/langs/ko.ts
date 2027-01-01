@@ -309,6 +309,8 @@ export const strings: string[] = [
   "컴퓨터의 Chrome 또는 Edge에서 여세요. 노래가 이미 입력되어 있습니다.",
   "컴퓨터로 보내기",
   "Firefox에서는 Chrome이나 Edge보다 훨씬 오래 걸립니다.",
+  "가사 충실",
+  "가사를 더 충실하게 따릅니다",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "남은 다운로드에는 약 $1의 여유 공간이 필요합니다.",
   "노래 만들기, 약 $1초 걸림",
   "노래 만들기, 약 $1분 걸림",
+  "‘가사 충실’에는 한 번 추가 다운로드가 필요하고 (약 $1 GB), 노래를 만드는 데 몇 배 더 걸립니다.",
 ];

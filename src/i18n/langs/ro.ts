@@ -309,6 +309,8 @@ export const strings: string[] = [
   "Deschide linkul acolo în Chrome sau Edge. Melodia ta e deja completată.",
   "Trimite pe un computer",
   "În Firefox durează mult mai mult decât în Chrome sau Edge.",
+  "Strict",
+  "Urmează versurile mai fidel",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "Restul descărcării are nevoie de aproximativ $1 de spațiu liber.",
   "Creează melodia, durează aproximativ $1 sec.",
   "Creează melodia, durează aproximativ $1 min.",
+  "„Strict” are nevoie de o descărcare suplimentară unică (aproximativ $1 GB), iar melodiile cu el durează de câteva ori mai mult.",
 ];

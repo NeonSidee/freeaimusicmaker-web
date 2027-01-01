@@ -309,6 +309,8 @@ export const strings: string[] = [
   "在电脑上用 Chrome 或 Edge 打开。你的歌已经填好了。",
   "发送到电脑",
   "在 Firefox 中，这比在 Chrome 或 Edge 中慢得多。",
+  "严格",
+  "更贴近你的歌词",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "剩余的下载还需要约 $1 的可用空间。",
   "生成我的歌，大约需要 $1 秒",
   "生成我的歌，大约需要 $1 分钟",
+  "“严格”需要额外的一次性下载（约 $1 GB），生成时间会长好几倍。",
 ];

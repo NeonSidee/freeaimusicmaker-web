@@ -309,6 +309,8 @@ export const strings: string[] = [
   "Open de link daar in Chrome of Edge. Je nummer is al ingevuld.",
   "Naar een computer sturen",
   "In Firefox duurt dit veel langer dan in Chrome of Edge.",
+  "Strikt",
+  "Volgt je tekst nauwkeuriger",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "De rest van de download heeft ongeveer $1 vrije ruimte nodig.",
   "Maak mijn nummer, duurt ongeveer $1 seconden",
   "Maak mijn nummer, duurt ongeveer $1 minuten",
+  "‘Strikt’ heeft een extra eenmalige download nodig (ongeveer $1 GB), en nummers duren een stuk langer.",
 ];

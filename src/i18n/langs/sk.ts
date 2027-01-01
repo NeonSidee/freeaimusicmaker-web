@@ -309,6 +309,8 @@ export const strings: string[] = [
   "Tam odkaz otvorte v prehliadači Chrome alebo Edge. Vaša pieseň už bude vyplnená.",
   "Poslať do počítača",
   "Vo Firefoxe to trvá oveľa dlhšie ako v prehliadači Chrome alebo Edge.",
+  "Presne",
+  "Drží sa vášho textu presnejšie",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "Zvyšok sťahovania potrebuje asi $1 voľného miesta.",
   "Vytvoriť pieseň, trvá to asi $1 sekúnd",
   "Vytvoriť pieseň, trvá to asi $1 min",
+  "„Presne“ potrebuje jednorazové stiahnutie navyše (asi $1 GB) a piesne s tým trvajú niekoľkokrát dlhšie.",
 ];

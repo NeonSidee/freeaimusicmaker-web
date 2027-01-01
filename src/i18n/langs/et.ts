@@ -309,6 +309,8 @@ export const strings: string[] = [
   "Ava link seal Chrome'is või Edge'is. Sinu laul on seal juba sisestatud.",
   "Saada arvutisse",
   "Firefoxis võtab see palju kauem aega kui Chrome'is või Edge'is.",
+  "Täpne",
+  "Järgib su sõnu täpsemalt",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "Ülejäänud allalaadimine vajab umbes $1 vaba ruumi.",
   "Tee mu laul, võtab umbes $1 sekundit",
   "Tee mu laul, võtab umbes $1 minutit",
+  "„Täpne“ vajab ühekordset lisaallalaadimist (umbes $1 GB) ja laulud valmivad sellega mitu korda kauem.",
 ];

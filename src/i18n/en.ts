@@ -311,6 +311,8 @@ export const EN: string[] = [
   "Open it there in Chrome or Edge. Your song is filled in already.",
   "Send to a computer",
   "In Firefox this takes much longer than in Chrome or Edge.",
+  "Strict",
+  "Follows your lyrics closer",
 ];
 
 /** Text with numbers in it, matched in this order. */
@@ -336,4 +338,5 @@ export const EN_PATTERNS: RegExp[] = [
   /^The rest of the download needs about ([\d.]+ GB) of free space\.$/,
   /^Make my song, takes about (\d+) seconds$/,
   /^Make my song, takes about (\d+) minutes$/,
+  /^"Strict" needs an additional one-time download \(about ([\d.]+) GB\), and songs with it take a few times longer to make\.$/,
 ];

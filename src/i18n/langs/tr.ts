@@ -309,6 +309,8 @@ export const strings: string[] = [
   "Bağlantıyı orada Chrome veya Edge ile aç. Şarkın zaten doldurulmuş olacak.",
   "Bilgisayara gönder",
   "Firefox'ta bu, Chrome veya Edge'e göre çok daha uzun sürer.",
+  "Birebir",
+  "Sözlerine daha sadık kalır",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "İndirmenin kalanı için yaklaşık $1 boş alan gerekiyor.",
   "Şarkımı yap, yaklaşık $1 saniye sürer",
   "Şarkımı yap, yaklaşık $1 dakika sürer",
+  "“Birebir” tek seferlik ek bir indirme gerektirir (yaklaşık $1 GB) ve şarkılar birkaç kat daha uzun sürer.",
 ];

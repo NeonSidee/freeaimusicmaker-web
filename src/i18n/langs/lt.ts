@@ -309,6 +309,8 @@ export const strings: string[] = [
   "Ten atidarykite nuorodą Chrome arba Edge naršyklėje. Jūsų daina jau bus įrašyta.",
   "Siųsti į kompiuterį",
   "Firefox naršyklėje tai trunka daug ilgiau nei Chrome arba Edge.",
+  "Tiksliai",
+  "Tiksliau laikosi jūsų žodžių",
 ];
 
 export const patterns: string[] = [
@@ -333,4 +335,5 @@ export const patterns: string[] = [
   "Likusiai atsisiuntimo daliai reikia maždaug $1 laisvos vietos.",
   "Kurti dainą, trunka apie $1 sek.",
   "Kurti dainą, trunka apie $1 min.",
+  "„Tiksliai“ reikia papildomo vienkartinio atsisiuntimo (apie $1 GB), o dainos kuriamos kelis kartus ilgiau.",
 ];

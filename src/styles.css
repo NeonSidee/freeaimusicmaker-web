@@ -3817,3 +3817,74 @@ input.seek.growing::-webkit-slider-runnable-track {
     transition: none;
   }
 }
+
+/* ---------- the switch under the lyrics, only where it is needed ---------- */
+.strict-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+.strict-switch[hidden] {
+  display: none;
+}
+.strict-switch input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.strict-knob {
+  flex: none;
+  box-sizing: border-box;
+  width: 42px;
+  height: 24px;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--line-strong);
+  transition: background-color 150ms;
+}
+.strict-knob::before {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(21, 23, 43, 0.25);
+  transition: transform 150ms;
+}
+.strict-switch input:checked + .strict-knob {
+  background: var(--brand);
+}
+.strict-switch input:checked + .strict-knob::before {
+  transform: translateX(18px);
+}
+.strict-switch input:focus-visible + .strict-knob {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.strict-text {
+  display: grid;
+  line-height: 1.25;
+  text-align: left;
+}
+.strict-text strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+.strict-text span {
+  font-size: 13px;
+  color: var(--muted);
+}
+@media (prefers-reduced-motion: reduce) {
+  .strict-knob,
+  .strict-knob::before {
+    transition: none;
+  }
+}
