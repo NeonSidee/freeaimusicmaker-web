@@ -1204,6 +1204,18 @@ details > summary::-webkit-details-marker {
   font-weight: 500;
   font-size: 15px;
 }
+@media (prefers-reduced-motion: no-preference) {
+  #error.look:not([hidden]) {
+    animation: error-look 1.6s ease-out;
+  }
+}
+@keyframes error-look {
+  0%,
+  35% {
+    border-color: var(--danger);
+    background: color-mix(in srgb, var(--danger) 14%, transparent);
+  }
+}
 
 /* Songs */
 .songs {
